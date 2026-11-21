@@ -18,6 +18,9 @@ Taylor Taranto, a Navy Veteran and January 6 rioter, [livestreamed](https://www.
 ### United Healthcare CEO Murdered (December 4)
 Brian Thompson, the CEO of UnitedHealth's insurance unit, is [killed]((https://www.reuters.com/world/us/unitedhealthcare-ceo-fatally-shot-ny-post-reports-2024-12-04/) outside a Midtown Manhattan hotel in what police described as a targeted attack by a gunman lying in wait for him. Suspect [Luigi Mangione](https://www.reuters.com/world/us/unitedhealth-executive-murder-suspect-appear-court-over-new-york-extradition-2024-12-19/) was arrested in Altoona on Dec. 9, five days after Thompson was fatally shot. In September 2025, the two terrorism-related charges against Mangione were dismissed. About two dozen members of the public - [mostly young women](https://www.reuters.com/legal/government/luigi-mangione-wins-dismissal-terrorism-counts-us-insurance-executives-killing-2025-09-16/) - secured seats in the back of the courtroom to watch the proceedings, one wearing a t-shirt that said "Free Luigi." In August 2026, Mangione admitted killing insurance CEO, [pleads guilty](https://www.reuters.com/legal/government/luigi-mangione-accused-insurance-ceo-killer-due-court-amid-plea-deal-reports-2026-08-14/) in federal case.
 # 2025
+### Palisade fires
+In November 2026, Rinderknecht was [convicted](https://www.reuters.com/world/suspect-los-angeles-deadly-palisades-fire-convicted-arson-retrial-2026-11-20/) of federal arson charges.
+
 # 2026
 
 ## Mass Shootings

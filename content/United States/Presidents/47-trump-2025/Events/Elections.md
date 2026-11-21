@@ -85,6 +85,9 @@ In October 2026, ahead of the midterms the Trump DOJ [sued](https://storage.cour
 - Republican response:
 	- Following the ‌loss, House Speaker [Johnson ​said he will not run for election](https://www.reuters.com/world/us/us-house-speaker-johnson-will-not-seek-minority-leadership-post-2026-11-04/) as House minority leader.
 	- [DOJ exodus](https://www.reuters.com/legal/government/two-top-justice-department-officials-resign-post-election-exodus-accelerates-2026-11-06/): John Eisenberg, who headed the DOJ's National Security Division, and Jason Reding Quiñones, who pursued probes into past criminal investigations of Trump, and civil rights unit chief Harmeet Dhillon.
+	- Limiting Democratic oversight
+		- White House Counsel Will Scharf issues directive requiring federal agencies to [obtain White House approval](https://www.reuters.com/legal/government/white-house-tells-democrats-that-investigating-trump-administration-could-be-2026-11-11/) before employees agree to testify before Congress.
+		- Trump signed EO ordering companies with federal contracts to [alert the ‌White House](https://www.reuters.com/world/trump-order-says-contractors-must-notify-white-house-congressional-probes-2026-11-21/) before sharing information with Congress and withhold material the administration deems confidential, in an effort to limit congressional oversight before Democrats take control of Congress in January.
 
 
 

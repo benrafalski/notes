@@ -24,210 +24,166 @@
 
 [My News](https://www.reuters.com/my-news/feed/)
 
-[](https://www.reuters.com/account/sign-in/?website=reuters&redirect=https%3A%2F%2Fwww.reuters.com%2Fsports%2Ftrump-pardons-late-baseball-legend-pete-rose-tax-crimes-2026-11-19%2F)[](https://www.reuters.com/account/subscribe/offer/?website=reuters&redirect=https%3A%2F%2Fwww.reuters.com%2Fsports%2Ftrump-pardons-late-baseball-legend-pete-rose-tax-crimes-2026-11-19%2F&referrer=subscription_button&journeyStart=navigation)
+[](https://www.reuters.com/account/sign-in/?website=reuters&redirect=https%3A%2F%2Fwww.reuters.com%2Fworld%2Fsuspect-los-angeles-deadly-palisades-fire-convicted-arson-retrial-2026-11-20%2F)[](https://www.reuters.com/account/subscribe/offer/?website=reuters&redirect=https%3A%2F%2Fwww.reuters.com%2Fworld%2Fsuspect-los-angeles-deadly-palisades-fire-convicted-arson-retrial-2026-11-20%2F&referrer=subscription_button&journeyStart=navigation)
 
-# Trump pardons late baseball legend Pete Rose for tax crimes
+# Ex ride-share driver convicted of arson in Los Angeles' deadly Palisades fire
 
-By [Jacob Bogage](https://www.reuters.com/authors/jacob-bogage/)
+By [Steve Gorman](https://www.reuters.com/authors/steve-gorman/)
 
-November 19, 20264:57 PM MSTUpdated 14 hours ago
+November 20, 20264:30 PM MSTUpdated 13 hours ago
 
-Item 1 of 2 Former Cincinnati Reds player and manager Pete Rose waves to the crowd during the 5th inning of play against the St. Louis Cardinals in their MLB baseball game at Great American Ball Park in Cincinnati, Ohio, June 10, 2008. REUTERS/John Sommers II/File Photo
+![Jonathan Rinderknecht is posed after his arrest on charges that he intentionally ignited the Pacific Palisades Fire in Los Angeles](https://www.reuters.com/resizer/v2/EZBNQHTUYVLGVCLM7S5NDESRXE.jpg?auth=0901c47f3560a1942657912eb2ae765a86e03017ac93f198d69599864c523f9f&width=1920&quality=80)
 
-**[1/2]**Former Cincinnati Reds player and manager Pete Rose waves to the crowd during the 5th inning of play against the St. Louis Cardinals in their MLB baseball game at Great American Ball Park in Cincinnati, Ohio, June 10, 2008. REUTERS/John Sommers II/File Photo [Purchase Licensing Rights, opens new tab](https://www.reutersconnect.com/item/trump-pardons-late-baseball-legend-pete-rose-for-tax-crimes/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1JDMkJST0FaN1c0SQ%3D%3D/?utm_medium=rcom-article-media&utm_campaign=rcom-rcp-lead)
+Jonathan Rinderknecht, 29, is posed after his arrest on charges that he intentionally ignited the Pacific Palisades Fire in Los Angeles, before his first court appearance in Orlando, Florida, U.S. October 8, 2025. Department of Justice/Handout via REUTERS/File Photo [Purchase Licensing Rights, opens new tab](https://www.reutersconnect.com/item/jonathan-rinderknecht-is-posed-after-his-arrest-on-charges-that-he-intentionally-ignited-the-pacific-palisades-fire-in-los-angeles/dGFnOnJldXRlcnMuY29tLDIwMjU6bmV3c21sX1JDMkw3SEE4RE03Rg%3D%3D/?utm_medium=rcom-article-media&utm_campaign=rcom-rcp-lead)
 
 - Summary
 
-- Trump praises Rose in social media post announcing pardon
-- Rose pleaded guilty in 1990 to two false tax return charges
-- Rose amassed 4,256 hits in his career, more than any other MLB player
+- Prosecutors cast Jonathan Rinderknecht as angry loner
+- Defendant found guilty on both counts in retrial of case
+- Guilty verdict comes five months after earlier jury deadlocked
+- US attorney credits more focused case with winning conviction
 
-WASHINGTON, Nov 19 (Reuters) - President Donald Trump said on Thursday he had pardoned ​late baseball legend Pete Rose for tax crimes, the latest part of an effort to rehabilitate the reputation of ‌Major League Baseball's all-time leader in hits.
+LOS ANGELES, Nov 20 (Reuters) - A former ride-share driver accused of deliberately ​setting the blaze that grew into one of the deadliest, most destructive wildfires in Los Angeles history was convicted on Friday of federal arson charges ‌in a retrial of the case.
 
-Rose, who amassed 4,256 hits over a 24-year career that spanned from 1963 to 1986, was banished from the game for decades after he was found to have wagered on baseball, including games in which he took part as a manager.
+Five months after jurors deadlocked in his first trial, a second US District Court jury found Jonathan Rinderknecht, 30, guilty of destroying property by means of fire, and arson affecting interstate commerce in the 2025 Palisades fire. The verdict came on the third day of deliberations.
 
-The Reuters Inside Track newsletter is your essential guide to global sports news. Sign up [here.](https://www.reuters.com/newsletters/inside-track/?location=article-paragraph&redirectUrl=%2Fsports%2Ftrump-pardons-late-baseball-legend-pete-rose-tax-crimes-2026-11-19%2F)
+The Misinformation Monitor newsletter rounds up international misinformation narratives, with a "Real or Fake?" quiz in every edition. Sign up [here.](https://www.reuters.com/newsletters/misinformation-monitor/?location=article-paragraph&redirectUrl=%2Fworld%2Fsuspect-los-angeles-deadly-palisades-fire-convicted-arson-retrial-2026-11-20%2F)
 
-Nicknamed “Charlie Hustle” for his relentless style ​of play, he amassed a major fan following even after the career ban that meant he was not eligible for ​admission to National Baseball Hall of Fame and could not play or coach in the big leagues.
+Rinderknecht will be sentenced on March 17, and First Assistant US Attorney Bill Essayli told reporters that the defendant could face up to ​40 years in prison.
 
-Trump announced ⁠the pardon in a social media post.
+Prosecutors streamlined their case in the second trial, focusing more on evidence that Rinderknecht was "the only person who could have reasonably, possibly" started the fire and that ruled ​out other causes, Essayli said.
 
-The Hall of Fame did not respond to a request for comment. An MLB spokesman declined ​to comment.
+They characterized Rinderknecht, a former Uber driver of US and French citizenship, at both trials as a dejected loner ⁠who bore deep resentment against society, particularly the wealthy, and channeled his rage into an act of arson.
 
-Rose, who spent much of his career with the Cincinnati Reds, blamed the ban for financial struggles and said he relied on ​memorabilia signings and public appearances to make a living.
+## FIRST TRIAL ENDED IN HUNG JURY
 
-He pleaded guilty in 1990 to two charges of filing false tax returns, which did not show income he received from those signings, and also did not list winnings from horse-racing wagers. He served a five-month sentence in a minimum-security prison and paid hundreds ​of thousands of dollars in fines and back taxes.
+He was accused of "maliciously" starting a brush ​fire on January 1, 2025, that was quickly suppressed but smoldered underground for days. Reignited at the surface nearly a week later, the flames were whipped by fierce winds into a conflagration ​that killed 12 people and laid waste to the seaside enclave of Pacific Palisades.
 
-"His absolute dedication to baseball and his intensity was what made him one of ​the greatest players of all time," attorney Jeffrey Lenkov, who has represented the Rose family in its attempt to win reinstatement, told Reuters. "I don’t think ‌Pete was ⁠prepared for the ramifications on his life when that was taken away."
+Some 6,800 homes and other structures went up in flames, with property losses estimated at $150 billion.
 
-Rose died in 2024 at age 83. The next year, MLB Commissioner Rob Manfred posthumously lifted his ban from the sport after prodding from Trump, who has repeatedly called for him to be enshrined in the Hall of Fame.
+Rinderknecht's defense attorney maintained his client was wrongly accused, suggesting the hilltop New Year's Day blaze was triggered by holiday fireworks and the massive Palisades inferno a week later was a separate fire set by someone else.
 
-Lenkov called the pardon a "benevolent gesture" by Trump, "but it would have been better to have occurred when he was alive."
+The opposing narratives of the ​disaster left the 12 jurors in the first trial deadlocked 10-2 in favor of acquittal and unable to reach a unanimous verdict on any of the three original charges.
 
-The ​hall has said that anyone removed ​from MLB's permanently ineligible list ⁠would [be eligible](https://www.reuters.com/sports/baseball/hall-fame-door-opens-pete-rose-after-removal-mlbs-ineligible-list-2025-05-13/) for Hall of Fame consideration. The group that votes on the hall's Classic Baseball Era ballot will meet next in December 2027.
+Judge Anne Hwang ​declared a mistrial on June 26.
 
-Lenkov said his appeal to Hall of Fame voters would mostly ​concern Rose's on-field achievement and the notion that he "paid back any debt" for both his baseball ​and legal transgressions.
+Prosecutors retried the defendant under a new grand jury indictment that dropped one charge altogether and modified the two remaining counts.
 
-"The ⁠impact on the Hall is difficult to surmise," Lenkov said. "Pete is very polarizing."
+## SIMULTANEOUS DISASTERS
 
-Earlier in November, Trump said he would consider a pardon for Rose. In his Thursday social media post announcing the pardon, Trump called Rose “a true Baseball SUPERSTAR & LEGEND.”
+The Palisades disaster coincided with another catastrophic ‌wind-driven wildfire that ⁠erupted almost simultaneously in Eaton Canyon, about 30 miles (48 km) to the east, killing 19 people and ravaging the Los Angeles suburb of Altadena. Fire investigators later concluded that sparks from an electrical transmission tower ignited the Eaton fire.
 
-He also advocated for retired pitcher Roger Clemens, the ⁠only seven-time ​winner of the Cy Young Award for the top pitcher in each league. Allegations ​of steroid use have kept Clemens from the Hall of Fame. Clemens has denied using performance-enhancing drugs and was acquitted at trial on charges of lying to Congress ​about the subject.
+Rinderknecht was the only person criminally charged in connection with either of the two January 7 blazes, which together rank as the deadliest wildfire calamity ever in Los Angeles County, surpassing the 29 lives lost in the Griffith Park fire of 1933.
 
-“Politics, I guess!” Trump wrote in his post on Truth Social.
+Defense attorney Steve Haney had argued at trial that prosecutors lacked sufficient physical ​evidence or records to prove their case.
 
-Reporting by Jacob Bogage; Editing by Sergio Non and Sonali Paul
+In ​court documents and public statements about the ⁠case, Haney also suggested that his client was being scapegoated for failures of the Los Angeles Fire Department.
+
+Essayli said the judge barred the defense from presenting evidence that would have put the fire department on trial, a ruling that kept the focus on the defendant.
+
+Prosecutors said security camera ​footage and location data from Rinderknecht's cellphone showed he was the only person in the vicinity of the January 1 blaze ​when it began near a ⁠trail in the Santa Monica Mountains National Recreation Area.
+
+Rinderknecht, a onetime Pacific Palisades resident himself who has remained in custody since he was arrested in Florida in October 2025, declined to testify in his own defense during either trial.
+
+But he professed his innocence in a court declaration filed in March, denying he had willfully started any fire.
+
+He acknowledged witnessing the outbreak of the ⁠January 1 fire ​from the vantage point of a hill he had climbed to watch New Year's fireworks. But Rinderknecht ​said he immediately called emergency 911 to report the blaze and remained at the scene until firefighters arrived and offered to help them.
+
+Prosecutors have alleged that while placing his 911 call, Rinderknecht asked the AI app ChatGPT ​on his phone whether someone could be found at fault for lighting a fire "because of your cigarettes," to which ChatGPT replied, "Yes."
+
+Reporting by Steve Gorman in Los Angeles; Editing by Cynthia Osterman
 
 Our Standards: [The Thomson Reuters Trust Principles., opens new tab](https://www.thomsonreuters.com/en/about-us/trust-principles.html)
 
 - Suggested Topics:
-- [](https://www.reuters.com/sports/)
-- [](https://www.reuters.com/legal/tax/)
-- [](https://www.reuters.com/legal/white-collar-crime/)
+- [](https://www.reuters.com/world/us/)
 
 [](https://www.reutersagency.com/en/licensereuterscontent/?utm_medium=rcom-article-media&utm_campaign=rcom-rcp-lead)
 
-[
-
-![Jacob Bogage](https://www.reuters.com/resizer/v2/https%3A%2F%2Fauthor-service-images-prod-us-east-1.publishing.aws.arc.pub%2Freuters%2FAF72PZJPVFDNBDOE4TURNZEHWY.png?auth=76ed1a20fc6897781899924e1be0caa5617fd9697a7d3183bb3523f7f7de9061&height=120&width=120&quality=80&smart=true)
-
-
-
-](https://www.reuters.com/authors/jacob-bogage/)
-
-[Jacob Bogage](https://www.reuters.com/authors/jacob-bogage/)
-
-Thomson Reuters
-
-Jacob Bogage covers the White House at Reuters, where he’s worked since 2026, and writes about U.S. economic policy. He previously worked at The Washington Post, covering the White House and Congress. Contact: jacob.bogage@tr.com, or jacobbogage.87 on Signal.
-
-- [](mailto:Jacob.Bogage@thomsonreuters.com)
-- [](https://x.com/jacobbogage)
-- [](https://www.linkedin.com/in/jacobbogage/)
-
 ## Read Next
 
-- [Formula 1category](https://www.reuters.com/sports/formula1/)
+- [Legalcategory](https://www.reuters.com/legal/)
     
-    [Russell tops second practice at Las Vegas Grand Prix](https://www.reuters.com/sports/formula1/no-timed-laps-las-vegas-f1-practice-rain-hits-track-2026-11-20/)
-    
-    [
-    
-    ![Las Vegas Grand Prix](https://www.reuters.com/resizer/v2/CKPMBEC525MM5ECK2G4DQGFZPE.jpg?auth=ce1dbb81ff79b47cdb46b53079ba16744101b2609ea2cd5bc14f7eae08c6ed5c&width=1200&quality=80)
-    
-    
-    
-    ](https://www.reuters.com/sports/formula1/no-timed-laps-las-vegas-f1-practice-rain-hits-track-2026-11-20/)
-    
-- Cricket
-    
-    [Government urges Sandpapergate forum transparency as Cricket Australia faces backlash](https://www.reuters.com/sports/cricket/government-urges-sandpapergate-forum-transparency-cricket-australia-faces-2026-11-20/)
+    [Democrats won big in the midterms. So now what?](https://www.reuters.com/legal/government/democrats-won-big-midterms-so-now-what-2026-11-21/)
     
     [
     
-    ![Pat Cummins Press Conference](https://www.reuters.com/resizer/v2/UUQSQRXA4ZM67CWKL3IHTSCBFY.jpg?auth=10f749cba070231ce6db79a2e9c04096c785ca163198b8dfaf577219aa8319c9&width=1200&quality=80)
+    ](https://www.reuters.com/legal/government/democrats-won-big-midterms-so-now-what-2026-11-21/)
     
+- [United Statescategory](https://www.reuters.com/world/us/)
     
-    
-    ](https://www.reuters.com/sports/cricket/government-urges-sandpapergate-forum-transparency-cricket-australia-faces-2026-11-20/)
-    
-- Soccer
-    
-    [Tashima says Balogun red-card row at World Cup pushed him to run for FIFA presidency](https://www.reuters.com/sports/soccer/tashima-says-balogun-red-card-row-world-cup-pushed-him-run-fifa-presidency-2026-11-20/)
+    [Black Democrats joining Congress are the largest class in more than 30 years](https://www.reuters.com/world/us/most-new-black-democrats-decades-join-us-congress-set-sway-policy-party-2026-11-21/)
     
     [
     
-    ![Japan Football Association Honorary President Kozo Tashima holds a press conference](https://www.reuters.com/resizer/v2/636BNKLQXRJC5BOY2UMVGVWGI4.jpg?auth=d5860ff9e5b5ea3f48b7fa3167335869fee9d987fb154b118ff9a926b422e343&width=1200&quality=80)
+    ](https://www.reuters.com/world/us/most-new-black-democrats-decades-join-us-congress-set-sway-policy-party-2026-11-21/)
     
+- [United Statescategory](https://www.reuters.com/world/us/)
     
+    [As e-bike battery fires mount, New York weighs tougher restrictions](https://www.reuters.com/world/us/e-bike-battery-fires-mount-new-york-weighs-tougher-restrictions-2026-11-21/)
     
-    ](https://www.reuters.com/sports/soccer/tashima-says-balogun-red-card-row-world-cup-pushed-him-run-fifa-presidency-2026-11-20/)
+    [
     
-
-- [
-    
-    ](https://www.reuters.com/sports/soccer/mexican-federation-confident-maintaining-closed-system-after-cas-hearing-2026-11-20/)
+    ](https://www.reuters.com/world/us/e-bike-battery-fires-mount-new-york-weighs-tougher-restrictions-2026-11-21/)
     
 - [
     
-    ](https://www.reuters.com/sports/julius-price-leads-another-stanford-comeback-win-over-sacramento-state--flm-2026-11-20/)
+    ](https://www.reuters.com/world/us-secs-nvidia-probe-is-examining-potential-accounting-issues-sources-say-2026-11-20/)
+    
+- [
+    
+    ](https://www.reuters.com/legal/transactional/congress-struggles-avert-us-shutdown-iran-war-divides-lawmakers-2026-11-20/)
+    
+- [
+    
+    ](https://www.reuters.com/world/us/southern-california-port-employers-watchmen-union-reach-tentative-deal-2026-11-21/)
     
 
 [](https://www.lseg.com/en/data-analytics/products/workspace?utm_source=reuters.com&utm_medium=articlebanner&utm_campaign=Reuters_ProductPage_Links)
 
-## [Sports](https://www.reuters.com/sports/)
+## [World](https://www.reuters.com/world/)
 
 - [
     
-    ![Reuters logo](https://www.reuters.com/resizer/v2/466BJJQ7PVGY5O53NZ3KL65MHM.png?auth=b9c3bf166c40a6778eb5672993fde7c30a15f48329026674eff92afd8da1d0ca&width=1200&quality=80)
+    ](https://www.reuters.com/world/middle-east/qatari-delegation-visits-tehran-talks-iranian-official-says-2026-11-21/)
     
+    ### [Qatari delegation visits Tehran for talks, Iranian official says](https://www.reuters.com/world/middle-east/qatari-delegation-visits-tehran-talks-iranian-official-says-2026-11-21/)
     
+    [Middle Eastcategory](https://www.reuters.com/world/middle-east/) · November 21, 2026 · 8:00 AM MST · 12 mins ago
     
-    
-    
-    ](https://www.reuters.com/sports/basketball/nc-state-seton-hall-continue-learning-process-ahead-title-game--flm-2026-11-20/)
-    
-    ### [NC State, Seton Hall continue learning process ahead of title game](https://www.reuters.com/sports/basketball/nc-state-seton-hall-continue-learning-process-ahead-title-game--flm-2026-11-20/)
-    
-    [Basketballcategory](https://www.reuters.com/sports/basketball/) · November 20, 2026 · 7:38 AM MST · 7 mins ago
-    
-    Three-point shooting has been a signature of North Carolina State through the first five games of the season.
+    A Qatari delegation held talks in Tehran on Friday night, an Iranian official said, ​as diplomatic efforts continued to end the war triggered ‌by US and Israeli attacks on Iran in February that has destabilised the Middle East and disrupted global energy ​markets.
     
 - [
     
-    ![Reuters logo](https://www.reuters.com/resizer/v2/466BJJQ7PVGY5O53NZ3KL65MHM.png?auth=b9c3bf166c40a6778eb5672993fde7c30a15f48329026674eff92afd8da1d0ca&width=960&quality=80)
+    ](https://www.reuters.com/world/europe/trump-told-european-leaders-they-were-spending-lot-ukraine-zelenskiy-says-2026-11-21/)
     
+    [Europecategory](https://www.reuters.com/world/europe/)[Trump told European leaders they were spending a lot on Ukraine, Zelenskiy says](https://www.reuters.com/world/europe/trump-told-european-leaders-they-were-spending-lot-ukraine-zelenskiy-says-2026-11-21/)
     
-    
-    
-    
-    ](https://www.reuters.com/sports/basketball/murray-state-wisconsin-vie-consolation-prize-bahamas--flm-2026-11-20/)
-    
-    [Basketballcategory](https://www.reuters.com/sports/basketball/)[Murray State, Wisconsin vie for consolation prize in Bahamas](https://www.reuters.com/sports/basketball/murray-state-wisconsin-vie-consolation-prize-bahamas--flm-2026-11-20/)
-    
-    7:19 AM MST
+    7:51 AM MST
     
 - [
     
-    ![New Zealand tour of South Africa - South Africa v New Zealand](https://www.reuters.com/resizer/v2/WWFE5WPIL5O7VNNECDQLA4NUR4.jpg?auth=bc501d76ad24d65ca5b8d69dd40871b96c285131da1d0fa5c12a0403e2064d64&width=960&quality=80)
+    ](https://www.reuters.com/world/americas/mexico-captures-top-drug-lord-el-chapo-isidro-latest-string-captures-2026-11-21/)
     
+    [Americascategory](https://www.reuters.com/world/americas/)[Mexico captures top drug lord "El Chapo Isidro," latest in string of captures](https://www.reuters.com/world/americas/mexico-captures-top-drug-lord-el-chapo-isidro-latest-string-captures-2026-11-21/)
     
-    
-    
-    
-    ](https://www.reuters.com/sports/bristling-springboks-wont-be-broken-by-erasmus-ban-2026-11-20/)
-    
-    Rugby[Bristling Springboks won't be 'broken' by Erasmus ban](https://www.reuters.com/sports/bristling-springboks-wont-be-broken-by-erasmus-ban-2026-11-20/)
-    
-    7:17 AM MST
+    7:50 AM MST
     
 - [
     
-    ![Reuters logo](https://www.reuters.com/resizer/v2/466BJJQ7PVGY5O53NZ3KL65MHM.png?auth=b9c3bf166c40a6778eb5672993fde7c30a15f48329026674eff92afd8da1d0ca&width=960&quality=80)
+    ](https://www.reuters.com/legal/government/canada-defense-minister-says-no-shift-us-military-ties-2026-11-21/)
     
+    [Legalcategory](https://www.reuters.com/legal/)[Canada defense minister says no shift in US military ties](https://www.reuters.com/legal/government/canada-defense-minister-says-no-shift-us-military-ties-2026-11-21/)
     
-    
-    
-    
-    ](https://www.reuters.com/sports/basketball/lakers-look-rebound-rare-misstep-host-reeling-kings--flm-2026-11-20/)
-    
-    [Basketballcategory](https://www.reuters.com/sports/basketball/)[Lakers look to rebound from rare misstep, host reeling Kings](https://www.reuters.com/sports/basketball/lakers-look-rebound-rare-misstep-host-reeling-kings--flm-2026-11-20/)
-    
-    6:56 AM MST
+    7:37 AM MST
     
 - [
     
-    ![Premier League - Brighton & Hove Albion v Brentford](https://www.reuters.com/resizer/v2/BO6YKM3MTFIKRASTNVXPDLBPDQ.jpg?auth=01bd30a2009cc266805eed5fd1ac20b9278bbe61d1e189c94780289baf1d336d&width=960&quality=80)
+    ](https://www.reuters.com/sustainability/cop/cop31-climate-summit-risks-failure-talks-go-deep-into-overtime-2026-11-21/)
     
+    [Sustainabilitycategory](https://www.reuters.com/sustainability/)[COP31 summit risks failure as talks go deep into overtime](https://www.reuters.com/sustainability/cop/cop31-climate-summit-risks-failure-talks-go-deep-into-overtime-2026-11-21/)
     
-    
-    
-    
-    ](https://www.reuters.com/sports/soccer/huerzeler-keeps-brighton-grounded-amid-growing-title-buzz-2026-11-20/)
-    
-    Soccer[Huerzeler keeps Brighton grounded amid growing title buzz](https://www.reuters.com/sports/soccer/huerzeler-keeps-brighton-grounded-amid-growing-title-buzz-2026-11-20/)
-    
-    6:29 AM MST
+    7:36 AM MST
     
 
 ### Site Index

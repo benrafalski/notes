@@ -111,20 +111,21 @@ In August 2026, the Trump admin designated Palestine Action as a [terrorist grou
 # Weaponizing Federal Funding
 
 ## FEMA Anti-Terrorism Funds
-In July 2026 Trump [required states](https://www.reuters.com/world/trump-administration-require-states-adopt-election-security-measures-receive-2026-07-10/) to use USCIS system to verify citizenship of people on voter database to receive FEMA anti-terrorism grant funds (else the admin with withhold 20% of grants totaling $1.1 billion). DHS also required states to transition away from electronic voting systems that use bar codes.
+In July 2026 Trump [required states](https://www.reuters.com/world/trump-administration-require-states-adopt-election-security-measures-receive-2026-07-10/) to use USCIS system to verify citizenship of people on voter database to receive FEMA anti-terrorism grant funds (else the admin with withhold 20% of grants totaling $1.1 billion). DHS also required states to transition away from electronic voting systems that use bar codes. 
 ### Lawsuit
 - Case
 - Judge: Washington-based US District Judge Amir Ali
 - Timeline
 	- [September 28, 2026](https://www.reuters.com/world/judge-blocks-trump-tying-anti-terrorism-grants-election-changes-2026-09-28/): Judge Ali blocks Trump from conditioning counterterrorism funds to state and local governments on changes to election administration.
 ## Housing Grants
-Congress created the Continuum of Care program in 1987 to provide resources for homeless people. Trump criticized the programs housing-first approach, and HUD in November 2025 said it was overhauling the grant program to focus on transitional housing initiatives with work requirements and other conditions.
+Congress created the Continuum of Care program in 1987 to provide resources for homeless people. Trump criticized the programs housing-first approach, and HUD in November 2025 said it was overhauling the grant program to focus on transitional housing initiatives with work requirements and other conditions. HUD planned to set aside $1.3 billion of the more than $4 ​billion that Congress appropriated for fiscal year 2026 for transitional housing and supportive service-only grants.
 ### Lawsuit
 - Case:
 - Judge: Mary McElroy in Providence, Trump appointee initially nominated by Obama
 - Timeline
 	- [December 19, 2025](https://www.reuters.com/world/us-judge-blocks-trump-administration-from-altering-homelessness-funding-2025-12-19/): Judge Mary McElroy in Providence issues preliminary injunction blocking Trump's HUD from implementing new homelessness grant conditions. 
-	- [September 16, 2026](https://www.reuters.com/legal/government/trump-administration-can-proceed-with-homelessness-program-overhaul-us-court-2026-09-16/): Boston-based 1st US Circuit Court of Appeals put on hold McElroy's injunction, saying Trump was likely to win appeal. 
+	- [September 16, 2026](https://www.reuters.com/legal/government/trump-administration-can-proceed-with-homelessness-program-overhaul-us-court-2026-09-16/): Boston-based 1st US Circuit Court of Appeals put on hold McElroy's injunction, saying Trump was likely to win appeal.
+	- [November 20](https://www.reuters.com/legal/government/us-judge-rejects-trump-administrations-homelessness-program-revamp-2026-11-20/): Judge McElroy rules Trump unlawfully attempted to overhaul the program, but on different grounds under a renewed lawsuit (focused on HUD's plan to set aside $1.3 billion).
 ## New York highway funds
 In ​April 2026, USDOT withheld $73.5 million in highway funding from New York ‌over the state's refusal to revoke some commercial driver licenses issued to foreign drivers, citing an audit that found New York had ​been routinely issuing commercial driver licenses to foreign drivers illegally.
 ### Lawsuit

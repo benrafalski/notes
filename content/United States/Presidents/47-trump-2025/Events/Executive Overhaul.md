@@ -52,12 +52,17 @@ Under Agriculture Secretary Brooke Rollins, The USDA aimed to move about half of
 	- [November 14](https://www.reuters.com/legal/government/us-judge-again-blocks-trumps-makeover-plan-dc-golf-course-2026-11-15/): Reyes issues TRO blocking Trump's renovations
 
 ## Trump Arch
- In November 2026, the National Capital Planning Commission voted 8-4 to approve the project after it heard from about 100 opponents, including Democratic lawmakers. The Trump administration contends Congress approved the arch more than 100 ​years ago when it also authorized construction of a bridge across the Potomac River.
-### Lawsuit
+ In November 2026, the National Capital Planning Commission voted 8-4 to approve the project after it heard from about 100 opponents, including Democratic lawmakers. The Trump administration contends Congress approved the arch more than 100 ​years ago when it also authorized construction of a bridge across the Potomac River. Nine family members of the Kennedy political dynasty sought to stop the project, saying it would obstruct views and cast ⁠shadows over ​their relatives' grave sites.
+### Lawsuit 1
 - Judge: US District Judge Tanya Chutkan 
 - Timeline:
 	- [October 5, 2026](https://www.reuters.com/world/us/trumps-washington-arch-poised-approval-judge-weighs-bid-block-construction-2026-11-05/): Judge Chutkan issues 14 day TRO blocking Trump from constructing his arch.
 	- [November 18](https://www.reuters.com/legal/government/us-judge-extends-block-construction-trumps-triumphal-arch-2026-11-18/): Judge Chutkan extends TRO for 14 days.
+### Lawsuit 2
+- Judge: US District Judge Leonie Brinkema in Alexandria, Virginia (Clinton appointee)
+- Timeline:
+	- [November 20, 2026](https://www.reuters.com/world/virginia-judge-blocks-construction-trumps-triumphal-arch-project-2026-11-20/): Judge Brinkema becomes second judge to issue injunction blocking Trump's arch saying it was a "rushed job" that lacked a legal basis
+	
 # Renaming Things
 ## Lake Ontario
 In August 2026, amid a trade and tariff spat with Canada, Trump signed an order renaming Lake Ontario to 'Lake America.' Soon after,  Google and Apple maps changed the name of Lake Ontario to "Lake America," illustrating how [U.S. tech companies](https://www.reuters.com/world/us/apple-maps-changes-name-lake-ontario-lake-america-2026-09-01/) are being pulled into geopolitical disputes as Trump pressures them to comply with executive orders that allies and international bodies ​have rejected. 
