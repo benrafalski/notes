@@ -104,3 +104,10 @@ Glamorous, elitist, and charismatic. Jacqueline Kennedy’s beauty and fashion s
 
 # Post-presidency
 - N/A since he was assassinated during mid-term
+
+# Legacy
+- Was an immensely popular president, at home and abroad.
+- Encouraged better physical fitness, improving the morale of government workers, bringing brilliant advisers to the White House, and beautifying Washington, D.C. 
+- His wife joined him as an advocate for American culture and their two young children, Caroline Bouvier and John F., Jr., were familiar throughout the country.
+- The charm and optimism of the Kennedy family sparked the idealism of a generation for whom the Kennedy White House became, in journalist Theodore White’s famous analogy, Camelot.
+- But if the first family had become American royalty, its image of perfection would be tainted years later by allegations of marital infidelity by the president (most notably, an affair with motion-picture icon Marilyn Monroe) and of his association with members of organized crime.
