@@ -1,3 +1,5 @@
+# Crypto
+- In November 2026, Trump held a [3rd gala](https://www.reuters.com/legal/government/trump-welcome-investors-gala-his-plunging-meme-coin-2026-11-22/) for the top owners of his meme coin. 
 # Anti-weaponization Fund
 ## Trump Sues IRS
 - Timeline:
