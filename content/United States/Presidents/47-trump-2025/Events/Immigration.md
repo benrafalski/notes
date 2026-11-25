@@ -25,6 +25,9 @@ In October 2026, US District Judge Julia Kobick in Boston issued in order [putti
 ## Militarization
 - [Shock Gloves](https://www.reuters.com/world/us-immigration-agency-plans-buy-electric-shock-gloves-raising-alarm-among-rights-2026-08-13/): AP reports that ICE plans to buy electric shock gloves for officers in the field. ICE granted a $16.7 million contract to buy [​6,000 pairs of electric shock gloves](https://www.reuters.com/world/us-ice-grants-167-million-contract-buy-thousands-electric-shock-gloves-2026-08-28/) soon after the AP report.
 ## Deportations
+### CECOT
+### Kilmar Abrego ​Garcia
+- November 25, 2026: Kilmar Abrego Garcia self deports to Spain under deal with US authorities. Abrego Garcia's lawyers said they moved to Spain was temporary, Highlighting that their client would not get a fair shake under the Trump administration.
 ### US Military Family Members
 By August 2026, the Trump admin had deported [seven spouses or parents](https://www.reuters.com/legal/government/wife-active-duty-us-army-sergeant-is-deported-2026-08-25/) of active-duty ⁠U.S. military service members under his expanded immigration crackdown during his second term. 
 ### Milo Yiannapoulos
