@@ -24,104 +24,123 @@
 
 [My News](https://www.reuters.com/my-news/feed/)
 
-[](https://www.reuters.com/account/sign-in/?website=reuters&redirect=https%3A%2F%2Fwww.reuters.com%2Fworld%2Famericas%2Fsalvadoran-migrant-kilmar-abrego-garcia-lands-spain-after-us-departure-deal-2026-11-25%2F)[](https://www.reuters.com/account/subscribe/offer/?website=reuters&redirect=https%3A%2F%2Fwww.reuters.com%2Fworld%2Famericas%2Fsalvadoran-migrant-kilmar-abrego-garcia-lands-spain-after-us-departure-deal-2026-11-25%2F&referrer=subscription_button&journeyStart=navigation)
+[](https://www.reuters.com/account/sign-in/?website=reuters&redirect=https%3A%2F%2Fwww.reuters.com%2Fworld%2Fus%2Ftrump-administration-set-unveil-new-tariffs-after-probe-on-excess-factory-2026-11-24%2F)[](https://www.reuters.com/account/subscribe/offer/?website=reuters&redirect=https%3A%2F%2Fwww.reuters.com%2Fworld%2Fus%2Ftrump-administration-set-unveil-new-tariffs-after-probe-on-excess-factory-2026-11-24%2F&referrer=subscription_button&journeyStart=navigation)
 
-# Salvadoran migrant Kilmar Abrego Garcia lands in Spain after US departure deal
+# Trump set to add new sweeping tariffs, undeterred by midterms defeat
 
-By Reuters
+By [David Lawder](https://www.reuters.com/authors/david-lawder/) and [Andrea Shalal](https://www.reuters.com/authors/andrea-shalal/)
 
-November 25, 20266:30 AM MSTUpdated 40 mins ago
+November 24, 20269:19 AM MSTUpdated 21 hours ago
 
-Item 1 of 3 Salvadoran migrant Kilmar Abrego Garcia, whose wrongful deportation to El Salvador made him a symbol for critics of US President Donald Trump's immigration crackdown, arrives at Adolfo Suarez Madrid-Barajas Airport, in Madrid, Spain, November 25, 2026. REUTERS/Susana Vera
-
-**[1/3]**Salvadoran migrant Kilmar Abrego Garcia, whose wrongful deportation to El Salvador made him a symbol for critics of US President Donald Trump's immigration crackdown, arrives at Adolfo Suarez Madrid-Barajas Airport, in Madrid, Spain, November 25, 2026. REUTERS/Susana Vera [Purchase Licensing Rights, opens new tab](https://www.reutersconnect.com/item/salvadoran-migrant-kilmar-abrego-garcia-arrives-in-spain/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1JDMjBWT0FFV1JGTg%3D%3D/?utm_medium=rcom-article-media&utm_campaign=rcom-rcp-lead)
+![New tariffs could be on the way despite clear midterms signal to Trump](https://ajo.prod.reuters.tv/api/v2/img/6b06b78de4b0151e818f6fc4-1795602535065?width=1080&quality=80)
 
 - Summary
 
-- Arrival in Spain ends legal battle that reached US Supreme Court
-- US authorities deported Abrego Garcia to El Salvador in March 2025 despite court order
-- Lawyer says move to Spain is temporary
+- White House cites excess industrial capacity in 16 partners
+- Tariff rates to vary, trade deal caps to be honored, source says
+- New tariffs could complicate US-China trade truce
+- Beijing says overcapacity is a 'false issue'
 
-MADRID, Nov 25 (Reuters) - Salvadoran migrant Kilmar Abrego ​Garcia, whose wrongful deportation to El Salvador made him a focus for critics of President ‌Donald Trump's [immigration crackdown](https://www.reuters.com/legal/government/unprecedented-errors-are-eroding-credibility-trumps-justice-department-2025-12-17/), arrived in Spain on Wednesday after [leaving the US](https://www.reuters.com/world/americas/salvadoran-migrant-kilmar-abrego-garcia-leave-us-voluntarily-us-media-reports-2026-11-24/) under a deal with the authorities.
+WASHINGTON, Nov 25 (Reuters) - US President Donald Trump is set to reignite global trade tensions with new tariffs on major trading partners, sources said, undeterred ​in his protectionist push by major losses by his Republican Party in US midterm elections.
 
-Reuters witnesses saw Abrego Garcia, 31, who was wearing a Chicago Bulls cap and sunglasses, leave the airport building and board a car, without making ​any comment.
+The Trump administration's announcement, expected imminently, will address what it has argued is ‌excess industrial capacity in 16 major US trading partners, three people with knowledge of the matter said on Tuesday.
 
-The Misinformation Monitor newsletter rounds up international misinformation narratives, with a "Real or Fake?" quiz in every edition. Sign up [here.](https://www.reuters.com/newsletters/misinformation-monitor/?location=article-paragraph&redirectUrl=%2Fworld%2Famericas%2Fsalvadoran-migrant-kilmar-abrego-garcia-lands-spain-after-us-departure-deal-2026-11-25%2F)
+The Misinformation Monitor newsletter rounds up international misinformation narratives, with a "Real or Fake?" quiz in every edition. Sign up [here.](https://www.reuters.com/newsletters/misinformation-monitor/?location=article-paragraph&redirectUrl=%2Fworld%2Fus%2Ftrump-administration-set-unveil-new-tariffs-after-probe-on-excess-factory-2026-11-24%2F)
 
-Abrego Garcia's arrival in Spain brings to a close a legal battle that reached the ​US Supreme Court after authorities deported him to a megaprison in El Salvador in ⁠March 2025 despite a court order barring his return there because of the risk of persecution.
+They include China, which is poised to rack up a record trade surplus of well over $1 trillion in 2026, though the tariff level is expected to remain within the range agreed under the current truce between Trump and his counterpart Xi Jinping.
 
-His lawyer, Simon ​Sandoval-Moshenberg, told reporters in Madrid his client's departure from the US, as a free man to the country ​of his choice on a commercial flight, was a victory because it was what he had been seeking since August 2025.
+The prospect of new US tariffs was a further factor weighing on [global stock markets](https://www.reuters.com/world/china/global-markets-global-markets-2026-11-25/) on Wednesday as a tech-led ​rally continued to run out of steam, with Nasdaq futures down over 2%.
 
-## LAWYER SAYS MOVE TO SPAIN IS TEMPORARY
+"It is another reminder that while the legal justification for tariffs keeps changing, US protectionism is becoming increasingly ​difficult to unwind," ING analysts wrote in a note.
 
-The lawyer has said the move to Spain is temporary and that Abrego Garcia could have ​legal avenues to return to the US under a future administration.
+On Wednesday, Beijing reiterated its opposition to "trade wars" and once again dismissed the notion of overcapacity, but ⁠stopped short of threatening retaliation.
 
-"We understand that under the Trump administration, he's ​never going to get a fair shake," the lawyer said.
+"The so-called 'overcapacity' is a false issue, and China opposes using it as an excuse for political manipulation," foreign ministry spokesperson Guo Jiakun said.
 
-"Kilmar Abrego Garcia is going to last a lot longer than ‌Donald Trump, ⁠and he will be back in the United States as a lawful permanent resident under the next administration."
+"Both China and the United States should ​jointly implement the important consensus reached by their heads of state and maintain the stable development of bilateral economic and trade relations," Guo said.
 
-Spain has been a target of criticism by the Trump administration over the Socialist-led government's decision to regularise hundreds of thousands of illegal migrants. The criticism intensified after a [mass crossing](https://www.reuters.com/world/europe/thousands-migrants-cross-into-spains-ceuta-foot-efe-reports-2026-07-30/) by over 80,000 migrants to its North ​African enclave of Ceuta in ​late July.
+## TARIFF WALL
 
-The US Department ⁠of Homeland Security said in a post on X Abrego Garcia had "self-deported" to Spain, adding that it was unsurprised by his choice of "a country that earlier this ​year was invaded by tens of thousands of illegal aliens".
+Analysts say, however, higher US trade barriers against China and ​other economies are the direction of travel, even if the Democratic Party — which won majorities in both houses of Congress earlier this month — tried to curb Trump's tariff impulses.
 
-"Spain’s radical open-border policies have ​made the ⁠once-great country a breeding ground for illegal migrants," it said.
+The tariffs have in part contributed to higher prices on consumer goods in the US, a major source of discontent among voters.
 
-US officials had called Abrego Garcia's removal to El Salvador an "administrative error", but for months said they could not bring him back.
+"Without the two-thirds majority needed to override a presidential veto, Democrats' ability to dismantle the tariff wall will remain limited," ING analysts said in a note.
 
-Ordered by the US Supreme Court to facilitate ⁠Abrego Garcia's ​return, the Trump administration ultimately brought him back to the US ​in June 2025. It later attempted to deport him to Liberia on a human smuggling charge that was dismissed by a US ​judge.
+"Either way, ​we don't think the blue wave will mark a return to free trade. The Biden years already showed that tariffs in strategically important sectors enjoy support across political camps."
 
-Reporting by Mireia Merino and Guillermo Martinez, additional reporting by Meriem Tourabi; Editing by Andrei Khalip and Alison Williams
+A cargo ship full of shipping containers is seen at the port of Oakland, California, U.S., August 4, 2025. REUTERS/Carlos Barria/File Photo [Purchase Licensing Rights, opens new tab](https://www.reutersconnect.com/item/a-cargo-ship-full-of-shipping-containers-is-seen-at-the-port-of-oakland-california/dGFnOnJldXRlcnMuY29tLDIwMjU6bmV3c21sX1JDMlEwR0FWMDJJVA%3D%3D/?utm_medium=rcom-article-media&utm_campaign=rcom-rcp-lead)
+
+The US-China truce runs until ​January 10, but many expect it to be extended — potentially as early as next month when Trump and Xi are set to meet again at a G20 gathering in Miami — given the major impact a re-escalation of ‌tit-for-tat hikes ⁠similar to those seen in 2025 would have on both economies.
+
+The agreement caps Trump's second-term tariffs on Chinese goods at 20%, in addition to duties of about 25% imposed during his first term. The US has already imposed a 12.5% anti-forced labor duty on all Chinese imports, leaving only 7.5% to reach the 20% cap.
+
+The US and China also are working to cut tariffs on $30 billion of non-strategic imports from each side.
+
+## TAILORED RATES
+
+One of the people said that the duties would be specifically tailored to each country, with goods from Mexico and Norway unlikely to see any immediate levies.
+
+The White House is expected ​to honor capped tariff rates that were included ​in finalized US trade deals with partner ⁠countries, this person said. These include duty ceilings of 15% on goods from the EU, Japan and South Korea and 19% for Malaysia.
+
+The US also is expected to honor the 20% cap on Trump's second-term tariffs on goods from China, as long as a trade truce with Beijing is extended. ​If it expires, the Chinese excess capacity rate would rise to a higher level.
+
+The USTR and the White House did not respond to Reuters ​queries about the pending announcement.
+
+## REPLACEMENT ⁠TARIFFS
+
+The trading partners included in the probe are China, India, Japan, South Korea, Mexico, Vietnam, Taiwan, Thailand, Malaysia, Indonesia, Switzerland, Norway, Singapore, Bangladesh and Cambodia, along with the European Union.
+
+USTR launched the excess capacity probe in March, under Section 301 of the Trade Act of 1974, along with a separate investigation into weak or lax enforcement of anti-forced labor laws in 59 countries and the European Union. Together, the duties are ⁠meant to rebuild ​Trump's global "Liberation Day" tariffs that were [struck down](https://www.reuters.com/legal/government/us-supreme-court-rejects-trumps-global-tariffs-2026-02-20/) by the US Supreme Court in February.
+
+The Trump administration has singled out China ​as the biggest source of excess industrial capacity, which it says is flooding global markets with steel, aluminum, electric vehicles, appliances, solar products and other goods. China says its exports reflect competitive advantages.
+
+The probe is also partly directed at Chinese investment ​in Southeast Asian countries, including Vietnam, Indonesia and Cambodia, to manufacture goods for the US market and avoid prior US tariffs.
+
+Reporting by David Lawder and Andrea Shalal; editing by David Gaffen and Tomasz Janowski
 
 Our Standards: [The Thomson Reuters Trust Principles., opens new tab](https://www.thomsonreuters.com/en/about-us/trust-principles.html)
 
 - Suggested Topics:
-- [](https://www.reuters.com/world/americas/)
-- [](https://www.reuters.com/legal/immigration/)
+- [](https://www.reuters.com/markets/commodities/)
+- [](https://www.reuters.com/business/autos-transportation/sustainable-ev-supply-chain/)
+- [](https://www.reuters.com/business/autos-transportation/regulatory-policy/)
+- [](https://www.reuters.com/legal/tax/)
+- [](https://www.reuters.com/legal/public-policy/)
 
 [](https://www.reutersagency.com/en/licensereuterscontent/?utm_medium=rcom-article-media&utm_campaign=rcom-rcp-lead)
 
 ## Read Next
 
-- [Americascategory](https://www.reuters.com/world/americas/)
-    
-    [Canada's foreign student restrictions test Carney's push to attract research talent](https://www.reuters.com/world/americas/canadas-foreign-student-restrictions-test-carneys-push-attract-research-talent-2026-11-25/)
+- [China Railway Resources Group plans $600 million investment in Zimbabwe gold mines](https://www.reuters.com/world/africa/china-railway-resources-group-plans-600-million-investment-zimbabwe-gold-mines-2026-11-26/)
     
     [
     
-    ![Canada aims to attract top US scholars with government funding boost](https://www.reuters.com/resizer/v2/ZHWCZN5DSBKZ7LLSWGH2RV4OXI.jpg?auth=6ab64e56846b46e7b4186b942f8f30ff14fd8eab6d369d3a018fb365d851ba79&width=1200&quality=80)
+    ](https://www.reuters.com/world/africa/china-railway-resources-group-plans-600-million-investment-zimbabwe-gold-mines-2026-11-26/)
     
-    
-    
-    ](https://www.reuters.com/world/americas/canadas-foreign-student-restrictions-test-carneys-push-attract-research-talent-2026-11-25/)
-    
-- [Americascategory](https://www.reuters.com/world/americas/)
-    
-    [Colombian security forces rescue hostages in supermarket siege](https://www.reuters.com/world/americas/colombias-cartagena-airport-briefly-suspends-landings-due-security-incident-2026-11-24/)
+- [OPEC+ likely to roll over oil output targets for Q1 as capacity disputes persist, sources say](https://www.reuters.com/business/energy/opec-may-roll-over-current-oil-output-targets-sunday-meeting-sources-say-2026-11-26/)
     
     [
     
-    ![Police respond to reported hostage situation at an Exito supermarket in Cartagena, Colombia](https://www.reuters.com/resizer/v2/KUAZP64JOVLEBLBA5LJV7VF4IE.jpg?auth=802eaeaa5d56b3c527b1805db05e9852a9ad037d668232ffc8cc512869f6780c&width=1200&quality=80)
+    ](https://www.reuters.com/business/energy/opec-may-roll-over-current-oil-output-targets-sunday-meeting-sources-say-2026-11-26/)
     
-    
-    
-    ](https://www.reuters.com/world/americas/colombias-cartagena-airport-briefly-suspends-landings-due-security-incident-2026-11-24/)
-    
-- [Businesscategory](https://www.reuters.com/business/)
-    
-    [US proposes higher tariffs on Brazil imports, including 10% duty on aircraft](https://www.reuters.com/business/aerospace-defense/us-proposes-higher-tariffs-brazil-imports-including-10-duty-aircraft-2026-11-25/)
+- [Thailand's Bangchak shuts all units at Bangkok refinery after fire, says 9 workers injured](https://www.reuters.com/business/energy/thailands-bangchak-shuts-all-units-bangkok-refinery-after-fire-2026-11-26/)
     
     [
     
-    ![A view shows the shipping container yard, in Guaruja](https://www.reuters.com/resizer/v2/WXZCMQSHUBLHVJMW5VK2RJIYQI.jpg?auth=40f06c0cf3665185f0a731418bc44fc7455a7f47500674a7419f0bc25f5ce01b&width=1200&quality=80)
+    ](https://www.reuters.com/business/energy/thailands-bangchak-shuts-all-units-bangkok-refinery-after-fire-2026-11-26/)
     
-    
-    
-    ](https://www.reuters.com/business/aerospace-defense/us-proposes-higher-tariffs-brazil-imports-including-10-duty-aircraft-2026-11-25/)
-    
-
 - [
     
-    ](https://www.reuters.com/business/environment/elderly-alzheimers-patient-found-after-11-days-lost-amazon-2026-11-25/)
+    ](https://www.reuters.com/business/energy/australia-set-pass-law-lng-exporters-reserve-more-gas-domestic-use-2026-11-26/)
+    
+- [
+    
+    ](https://www.reuters.com/world/eu-leaders-wrestle-with-seven-year-budget-ukraine-financing-they-seek-december-2026-11-26/)
+    
+- [
+    
+    ](https://www.reuters.com/business/energy/crew-member-dies-after-diesel-tanker-sinks-off-ibiza-spain-launches-pollution-2026-11-26/)
     
 
 [](https://www.lseg.com/en/data-analytics/products/workspace?utm_source=reuters.com&utm_medium=articlebanner&utm_campaign=Reuters_ProductPage_Links)
@@ -130,75 +149,45 @@ Our Standards: [The Thomson Reuters Trust Principles., opens new tab](https://ww
 
 - [
     
-    !["EU Enlargement Forum: Wider Europe-Stronger Europe" conference in Brussels](https://www.reuters.com/resizer/v2/HLK3KFKMCZP2JKR3F272DXFAFM.jpg?auth=917b0490ef502b53a430a83f05f536ae7a352f12f89c6edfeecbfec7d15efb03&width=1200&quality=80)
+    ](https://www.reuters.com/business/finance/ecb-turns-crisis-veteran-de-cos-new-strains-loom-2026-11-26/)
     
+    ### [ECB turns to crisis veteran De Cos as new strains loom](https://www.reuters.com/business/finance/ecb-turns-crisis-veteran-de-cos-new-strains-loom-2026-11-26/)
     
+    [Businesscategory](https://www.reuters.com/business/) · November 26, 2026 · 7:56 AM MST · 7 mins ago
     
-    
-    
-    ](https://www.reuters.com/world/eu-antitrust-regulators-fine-3-global-fragrance-makers-5165-million-taking-part-2026-11-25/)
-    
-    ### [EU antitrust regulators fine 3 global fragrance makers $516.5 million for taking part in cartel](https://www.reuters.com/world/eu-antitrust-regulators-fine-3-global-fragrance-makers-5165-million-taking-part-2026-11-25/)
-    
-    [Worldcategory](https://www.reuters.com/world/) · November 25, 2026 · 7:27 AM MST · 7 mins ago
-    
-    EU antitrust regulators fined global fragrance ​makers Firmenich, Givaudan and International ‌Flavors & Fragrances (IFF) a total of €471.9 million ($516.5 million) on Wednesday ​for taking part ​in a cartel across Europe.
+    A career technocrat steeped in monetary policy, Pablo Hernández de Cos was known to ​few outside the central banking world before being picked on Thursday to succeed Christine Lagarde as president of the European Central Bank.
     
 - [
     
-    ![Construction workers on the job at a residential project in California](https://www.reuters.com/resizer/v2/FAD56GJTBFOG3CNHVVSCTDI2GU.jpg?auth=36a5857eda1058c67842efae0bde0dc865d46c8ce66007ba1b3baa26f5929190&width=960&quality=80)
+    ](https://www.reuters.com/world/china/nato-intern-suspected-spying-remain-jail-belgium-after-appeal-2026-11-26/)
     
+    [Chinacategory](https://www.reuters.com/world/china/)[NATO intern suspected of spying to remain in jail in Belgium after appeal](https://www.reuters.com/world/china/nato-intern-suspected-spying-remain-jail-belgium-after-appeal-2026-11-26/)
     
-    
-    
-    
-    ](https://www.reuters.com/business/finance/us-third-quarter-gdp-growth-revised-sharply-higher-2026-11-25/)
-    
-    [Businesscategory](https://www.reuters.com/business/)[US third-quarter GDP growth revised sharply higher](https://www.reuters.com/business/finance/us-third-quarter-gdp-growth-revised-sharply-higher-2026-11-25/)
-    
-    7:25 AM MST
+    7:39 AM MST
     
 - [
     
-    ![British PM Burnham meets veterans of national nuclear testing programme at Downing Street](https://www.reuters.com/resizer/v2/SK64TYD67BKYXH4CBKHTSI722Y.jpg?auth=9deedfb2bc45b1df2bc04a9f3b3dd68cb07b5cd4064d7e6caa270ebe4f3f31ed&width=960&quality=80)
+    ](https://www.reuters.com/business/energy/russian-oil-refinery-krasnodar-region-fire-after-drone-attack-2026-11-26/)
     
+    [category](https://www.reuters.com/business/)[Russian oil refinery in Krasnodar region on fire after drone attack](https://www.reuters.com/business/energy/russian-oil-refinery-krasnodar-region-fire-after-drone-attack-2026-11-26/)
     
+    7:33 AM MST
     
+- [
     
+    ](https://www.reuters.com/business/finance/deputy-head-polish-central-bank-says-probe-governor-could-damage-economy-2026-11-26/)
     
-    ](https://www.reuters.com/world/uk/uk-pm-burnham-defends-influencer-engagement-after-criticism-downing-street-2026-11-25/)
-    
-    [United Kingdomcategory](https://www.reuters.com/world/uk/)[UK PM Burnham defends influencer engagement after criticism of Downing Street videos](https://www.reuters.com/world/uk/uk-pm-burnham-defends-influencer-engagement-after-criticism-downing-street-2026-11-25/)
+    [Businesscategory](https://www.reuters.com/business/)[Deputy head of Polish central bank says probe of governor could damage economy](https://www.reuters.com/business/finance/deputy-head-polish-central-bank-says-probe-governor-could-damage-economy-2026-11-26/)
     
     7:23 AM MST
     
 - [
     
-    ![Poundland store in London](https://www.reuters.com/resizer/v2/CPEPUPV5N5M67LUB4U3R53OUYA.jpg?auth=47f9da915148695280a2ed106ece897fbd48ddecceca4fbb6f22d3d172abb46a&width=960&quality=80)
+    ](https://www.reuters.com/world/europe/spains-de-cos-set-be-nominated-by-eu-leaders-new-head-ecb-2026-11-26/)
     
+    [Europecategory](https://www.reuters.com/world/europe/)[Spain's De Cos set to be nominated by EU countries as next head of ECB](https://www.reuters.com/world/europe/spains-de-cos-set-be-nominated-by-eu-leaders-new-head-ecb-2026-11-26/)
     
-    
-    
-    
-    ](https://www.reuters.com/business/retail-consumer/uk-retailer-poundland-preparing-administration-sky-news-says-2026-11-25/)
-    
-    [Businesscategory](https://www.reuters.com/business/)[UK retailer Poundland preparing for administration, Sky News says](https://www.reuters.com/business/retail-consumer/uk-retailer-poundland-preparing-administration-sky-news-says-2026-11-25/)
-    
-    7:19 AM MST
-    
-- [
-    
-    ![Interview with Polish Deputy Defence Minister Tomczyk in Warsaw](https://www.reuters.com/resizer/v2/KLT4VIJXUNPIFD5TXKXUEODIHY.jpg?auth=6c72fddca304ee17ea9b831741592b713099ee9a4f6704add7b601822e5488ff&width=960&quality=80)
-    
-    
-    
-    
-    
-    ](https://www.reuters.com/business/aerospace-defense/polish-defence-official-calls-regional-border-no-fly-zones-2026-11-25/)
-    
-    [category](https://www.reuters.com/business/)[Polish defence official calls for regional border no-fly zones](https://www.reuters.com/business/aerospace-defense/polish-defence-official-calls-regional-border-no-fly-zones-2026-11-25/)
-    
-    7:01 AM MST
+    7:14 AM MST
     
 
 ### Site Index
@@ -293,7 +282,6 @@ Reuters, the news and media division of Thomson Reuters, is the world’s larges
 - [Corrections](https://www.reuters.com/info-pages/contact-us/)
 - [Data Disclosure and Sources, opens new tab](https://www.reuters.com/info-pages/data-disclosure-and-sources/)
 - [Site Feedback, opens new tab](https://trdigital.iad1.qualtrics.com/jfe/form/SV_8kte8gArGyCGVhz)
-- Manage Cookies
 
 All quotes delayed a minimum of 15 minutes. [See here for a list of exchanges and delays.](https://www.reuters.com/info-pages/disclaimer/)
 

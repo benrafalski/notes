@@ -27,7 +27,7 @@ In October 2026, US District Judge Julia Kobick in Boston issued in order [putti
 ## Deportations
 ### CECOT
 ### Kilmar Abrego ​Garcia
-- November 25, 2026: Kilmar Abrego Garcia self deports to Spain under deal with US authorities. Abrego Garcia's lawyers said they moved to Spain was temporary, Highlighting that their client would not get a fair shake under the Trump administration.
+- November 25, 2026: Kilmar Abrego Garcia [self deports to Spain](https://www.reuters.com/world/americas/salvadoran-migrant-kilmar-abrego-garcia-lands-spain-after-us-departure-deal-2026-11-25/) under deal with US authorities. Abrego Garcia's lawyers said they moved to Spain was temporary, Highlighting that their client would not get a fair shake under the Trump administration.
 ### US Military Family Members
 By August 2026, the Trump admin had deported [seven spouses or parents](https://www.reuters.com/legal/government/wife-active-duty-us-army-sergeant-is-deported-2026-08-25/) of active-duty ⁠U.S. military service members under his expanded immigration crackdown during his second term. 
 ### Milo Yiannapoulos
