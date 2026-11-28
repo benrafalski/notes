@@ -24,125 +24,194 @@
 
 [My News](https://www.reuters.com/my-news/feed/)
 
-[](https://www.reuters.com/account/sign-in/?website=reuters&redirect=https%3A%2F%2Fwww.reuters.com%2Fworld%2Fus%2Ftrump-uses-thanksgiving-message-lash-out-political-foes-immigrants-federal-2026-11-26%2F)[](https://www.reuters.com/account/subscribe/offer/?website=reuters&redirect=https%3A%2F%2Fwww.reuters.com%2Fworld%2Fus%2Ftrump-uses-thanksgiving-message-lash-out-political-foes-immigrants-federal-2026-11-26%2F&referrer=subscription_button&journeyStart=navigation)
+[](https://www.reuters.com/account/sign-in/?website=reuters&redirect=https%3A%2F%2Fwww.reuters.com%2Fmarkets%2Fus%2Fus-famine-monitor-halt-reporting-funding-shortfall-hits-staff-sources-say-2026-11-25%2F)[](https://www.reuters.com/account/subscribe/offer/?website=reuters&redirect=https%3A%2F%2Fwww.reuters.com%2Fmarkets%2Fus%2Fus-famine-monitor-halt-reporting-funding-shortfall-hits-staff-sources-say-2026-11-25%2F&referrer=subscription_button&journeyStart=navigation)
 
-# Trump uses Thanksgiving message to lash out at political foes, immigrants, federal government
+EXCLUSIVE
 
-By Reuters
+# US famine monitor to halt reporting as funding shortfall hits staff, sources say
 
-November 26, 202611:02 AM MSTUpdated 6 hours ago
+By [Ammu Kannampilly](https://www.reuters.com/authors/ammu-kannampilly/)
 
-Nov 26 (Reuters) - As American families gathered to celebrate one of the biggest holidays of the year, US President [Donald Trump](https://www.reuters.com/world/us/donald-trump/) on ​Thursday used the occasion of Thanksgiving to attack liberals, ‌immigrants and a federal agency.
+November 25, 20261:15 PM MSTUpdated November 26, 2026
 
-In a message on his Truth Social platform, Trump offered holiday greetings to people he accused of fraud, error ​or criminality.
+Item 1 of 2 An aerial view shows camps for internally displaced people in Baidoa, Somalia, August 11, 2026. REUTERS/Feisal Omar/File Photo
 
-The Misinformation Monitor newsletter rounds up international misinformation narratives, with a "Real or Fake?" quiz in every edition. Sign up [here.](https://www.reuters.com/newsletters/misinformation-monitor/?location=article-paragraph&redirectUrl=%2Fworld%2Fus%2Ftrump-uses-thanksgiving-message-lash-out-political-foes-immigrants-federal-2026-11-26%2F)
+**[1/2]**An aerial view shows camps for internally displaced people in Baidoa, Somalia, August 11, 2026. REUTERS/Feisal Omar/File Photo [Purchase Licensing Rights, opens new tab](https://www.reutersconnect.com/item/child-malnutrition-soars-in-baidoa/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1JDMjZXTUE5SjBJRA%3D%3D/?utm_medium=rcom-article-media&utm_campaign=rcom-rcp-lead)
 
-"I would like to wish a very Happy ​Thanksgiving to all of those people that have worked ⁠so hard to bring our Country to the Radical ​Far Left," Trump said in the 461-word post.
+- Summary
 
-The message was issued ​while the Republican president spent the family-oriented holiday at his Trump International Golf Club in West Palm Beach, Florida. He was expected to ​call US service members later on Thursday from his Mar-a-Lago ​estate.
+- More than 50% of field staff to receive termination notices, sources say
+- Monitor cannot publish December food security update without fresh funding
+- Chemonics sent State Department a plan to wind down operations, people with knowledge of the issue say
 
-Item 1 of 15 First lady Melania Trump applauds as President Donald Trump pardons one of two turkeys from West Virginia, named Freedom and Feathers, in an annual Thanksgiving tradition, at the White House in Washington, DC, November 24, 2026. REUTERS/Evelyn Hockstein
+NAIROBI, Nov 25 (Reuters) - More than half the field workers at the US government's famine monitor will lose their jobs by the end of the year due to ​a lack of funding, six people told Reuters, leaving it unable to help fend off [famines](https://www.reuters.com/world/iran-war-is-latest-blow-somalias-malnourished-children-2026-04-28/) made more likely by [El Nino and aid cuts](https://www.reuters.com/business/environment/new-famine-risk-haunts-war-torn-sudan-with-el-nio-driven-drought-2026-10-23/).
 
-**[1/15]**First lady Melania Trump applauds as President Donald Trump pardons one of two turkeys from West Virginia, named Freedom and Feathers, in an annual Thanksgiving tradition, at the White House in Washington, DC, November 24, 2026. REUTERS/Evelyn Hockstein [Purchase Licensing Rights, opens new tab](https://www.reutersconnect.com/item/us-president-donald-trump-and-first-lady-melania-trump-host-the-annual-thanksgiving-turkey-pardoning/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1JDMkpVT0FLMTJISg%3D%3D/?utm_medium=rcom-article-media&utm_campaign=rcom-rcp-lead)
+December 1 30-day termination notices to dozens of employees ‌of the Famine Early Warning Systems Network (FEWS NET) mean it will be unable to produce its next food security update, three of the people, all with direct knowledge of the issue, said.
 
-In the holiday greeting, Trump accused his own government of falsifying [US economic ‌data](https://www.reuters.com/world/us/trump-demands-probe-gdp-data-released-before-midterms-2026-11-26/). ⁠He warned of efforts by unnamed people to implement Muslim religious law and forcibly redistribute private property. He also described large numbers of [US immigrants](https://www.reuters.com/legal/government/trump-online-burst-anti-somali-anti-muslim-rhetoric-2026-10-09/) and people of Somali descent as ​jobless or criminal.
+Get a look at the day ahead in U.S. and global markets with the Morning Bid U.S. newsletter. Sign up [here.](https://www.reuters.com/newsletters/morning-bid-us/?location=article-paragraph&redirectUrl=%2Fmarkets%2Fus%2Fus-famine-monitor-halt-reporting-funding-shortfall-hits-staff-sources-say-2026-11-25%2F)
 
-Trump ​offered no evidence ⁠for any of the claims, some of which repeated longtime talking points. The US Commerce ​Department's Bureau of Economic Analysis did not immediately ​respond ⁠to a request for comment.
+An email from the monitor to aid officials sent on Tuesday and seen by Reuters said the December update would not be published because the US State Department had not confirmed funding for the fiscal year that began in October, forcing staff to "initiate contingency closeout actions".
 
-The US president also defended his [White House renovation projects](https://www.reuters.com/world/us/trump-undertakes-sweeping-makeover-white-house-washington-2026-10-06/), saying reporters and citizens had misunderstood them.
+The update is crucial for [countries on the brink of famine](https://www.reuters.com/world/middle-east/record-numbers-going-hungry-yemen-amid-escalating-conflict-wfp-says-2026-10-02/) such as ​Sudan, Yemen, South Sudan and Somalia, since it was expected to include details of the areas hit hardest by drastic food shortages. [Early indications of a famine](https://www.reuters.com/world/halt-us-aid-cripples-global-efforts-relieve-hunger-2025-02-06/) help humanitarian agencies and policymakers assess and deploy ​lifesaving relief measures to prevent further deaths from hunger.
 
-Trump's Republican ⁠Party ​suffered heavy losses in the November ​3 [midterm elections](https://www.reuters.com/world/us/elections/) and will cede control of both chambers of Congress in January.
+"We will endeavor to remain as engaged as possible during this period of disruption and anticipate that we will soon ⁠be able to confirm funding and restart full operations," the email said.
 
-Reporting ​by Reuters Washington bureau; Editing by Sergio Non and Bill Berkrot
+The anticipated terminations and the fact that the December report – one of three such updates produced in a year – will not be published have not been reported before. ​The people Reuters spoke to said they had no details of how and when funding and reporting might resume or whether any jobs might be reinstated.
+
+A spokesperson for FEWS NET asked Reuters to direct all questions regarding its ​funding to the State Department.
+
+## NO PLAN TO CLOSE DOWN MONITOR
+
+A State Department spokesperson told Reuters that they did "not intend to close down FEWS NET or reduce its deliverables, which are funded through April 2027.”
+
+The spokesperson did not respond to questions about the prospect of funding for the full fiscal year, which ends on September 30, 2027.
+
+Washington-based FEWS NET is one of just two global hunger monitors — the other being the UN-backed Integrated Food Security Phase Classification or IPC — and works in more than 30 countries.
+
+Around 200 people ​of many different nationalities, most of them field staff based in regional hubs or country offices, work on data collection and analysis for FEWS NET. Additional staff run the website and information storage.
+
+In October, termination notices had ​already been sent to 20% of FEWS NET staff following months of uncertainty about the monitor's financial future, the six people said.
+
+Four of the people said staff at the hunger monitor warned the State Department as recently as last week that ‌its operations would ⁠have to cease without financial guarantees. An internal email dated July 24 and seen by Reuters ordered a pause on travel and recruitment, citing a cash crunch.
+
+In the past, funding for the hunger monitor, which was part of the [now-shuttered US Agency for International Development](https://www.reuters.com/world/us/us-aid-workers-lobbied-weeks-save-food-stocks-destruction-after-trump-cuts-2025-07-16/), would have been approved before the fiscal year began on October 1, the people said.
+
+They added they did not know whether the lack of funding was due to internal bottlenecks and poor management or if it reflected a deliberate decision by the Trump administration to downsize or close FEWS NET.
+
+## CONTRACTOR DRAWS UP CLOSEOUT PLAN
+
+Aid workers have [struggled to respond](https://www.reuters.com/business/healthcare-pharmaceuticals/us-aid-cuts-disrupt-life-saving-treatment-starving-children-kenya-2025-12-12/) to surging needs after widespread funding cuts by governments including the United States, long ​the world's largest donor, forced organisations to cut their ​workforce and operations.
+
+The spending for FEWS NET's field ⁠operations is channelled through private contractor Chemonics, which traditionally pays the monitor's expenses upfront before being reimbursed by the US government.
+
+The six people said that Chemonics has continued to cover FEWS NET expenses for months while it awaited funding approval from the State Department. The contractor sent a closeout plan to the State Department earlier this month, ​with a view to winding down operations, they said.
+
+Chemonics did not respond immediately to a request for comment.
+
+## QUESTIONS FROM CONGRESS
+
+The monitor, which aims to forecast hunger crises 6 ​to 12 months in advance, ⁠was established in 1985 following a deadly famine in Ethiopia that shocked the world and highlighted the need for early warning systems.
+
+Since beginning operations during former President Ronald Reagan's second term, it had received bipartisan support until last year, when the shutdown of USAID took it offline for five months. It resumed work in late June last year.
+
+Earlier this year, the State Department ordered the monitor to stop publishing reports about crisis-hit Somalia, Yemen and Afghanistan, without offering any explanation, according ⁠to the July ​24 internal email seen by Reuters.
+
+The suspension of the reports, lifted in September, prompted criticism from Gregory Meeks, the top-ranking Democrat on ​the House of Representatives' Foreign Affairs Committee.
+
+Meeks told Reuters that the State Department was putting "millions of lives at risk as it delays funding for FEWS NET".
+
+"The Department should stop stalling and allow FEWS NET to do what it does best — provide analysis to prevent famine abroad,” he ​said.
+
+The State Department did not respond to a request for comment on the remarks by Meeks.
+
+Reporting by Ammu Kannampilly; additional reporting by Giulia Paravicini in Nairobi and Robbie Corey-Boulet in Dakar; editing by Philippa Fletcher and Stephen Coates
 
 Our Standards: [The Thomson Reuters Trust Principles., opens new tab](https://www.thomsonreuters.com/en/about-us/trust-principles.html)
 
 - Suggested Topics:
-- [](https://www.reuters.com/world/us/)
+- [](https://www.reuters.com/markets/econ-world/)
+- [](https://www.reuters.com/legal/employee-benefits-executive-compensation/)
+- [](https://www.reuters.com/legal/public-policy/)
+- [](https://www.reuters.com/legal/employment/)
 
 [](https://www.reutersagency.com/en/licensereuterscontent/?utm_medium=rcom-article-media&utm_campaign=rcom-rcp-lead)
 
+[
+
+](https://www.reuters.com/authors/ammu-kannampilly/)
+
+[Ammu Kannampilly](https://www.reuters.com/authors/ammu-kannampilly/)
+
+Thomson Reuters
+
+Ammu Kannampilly joined Reuters in 2024 and manages news coverage of 14 countries across East Africa and the Indian Ocean. Her stories include a cover-up of protester killings by Kenyan police and an exclusive on U.S. aid cuts leaving food for millions mouldering in warehouses around the world. Prior to joining Reuters, she worked at AFP for 14 years and ABC News before that. She holds a doctorate from the University of Oxford in British poetry of the First World War but still struggles to write a good headline. Contact: ammu.kannampilly@thomsonreuters.com
+
+- [](mailto:Ammu.Kannampilly@thomsonreuters.com)
+- [](https://x.com/akannampilly)
+- [](https://www.linkedin.com/in/ammukannampilly/)
+
 ## Read Next
 
-- [Worldcategory](https://www.reuters.com/world/)
+- [Businesscategory](https://www.reuters.com/business/)
     
-    EXCLUSIVE
-    
-    [Hackers breach US Air Force flagship Cloud One computing platform](https://www.reuters.com/world/hackers-breach-us-air-force-flagship-cloud-one-computing-platform-2026-11-27/)
+    [Black Friday online shopping rises to $13.1 billion in the US, Adobe Analytics data shows](https://www.reuters.com/business/retail-consumer/black-friday-online-shopping-rises-131-billion-us-adobe-analytics-data-shows-2026-11-28/)
     
     [
     
-    ](https://www.reuters.com/world/hackers-breach-us-air-force-flagship-cloud-one-computing-platform-2026-11-27/)
+    ](https://www.reuters.com/business/retail-consumer/black-friday-online-shopping-rises-131-billion-us-adobe-analytics-data-shows-2026-11-28/)
     
-- [Legalcategory](https://www.reuters.com/legal/)
-    
-    [Alaska seized his seaplane over some beers. He is asking the US Supreme Court for help](https://www.reuters.com/legal/government/alaska-seized-his-seaplane-over-some-beers-he-is-asking-us-supreme-court-help-2026-11-27/)
+- [S&P lifts South Africa ratings on improving fiscal position](https://www.reuters.com/world/africa/sp-lifts-south-africa-ratings-improving-fiscal-position-2026-11-27/)
     
     [
     
-    ](https://www.reuters.com/legal/government/alaska-seized-his-seaplane-over-some-beers-he-is-asking-us-supreme-court-help-2026-11-27/)
+    ](https://www.reuters.com/world/africa/sp-lifts-south-africa-ratings-improving-fiscal-position-2026-11-27/)
     
-- [Thanksgiving storm knocks out power, disrupts flights on US East Coast](https://www.reuters.com/business/environment/thanksgiving-storm-knocks-out-power-disrupts-flights-us-east-coast-2026-11-26/)
+- [Currenciescategory](https://www.reuters.com/markets/currencies/)
+    
+    [S&P cuts France outlook to negative on budget, politics](https://www.reuters.com/markets/currencies/sp-revises-france-outlook-negative-mounting-budget-pressures-weak-growth-2026-11-27/)
     
     [
     
-    ](https://www.reuters.com/business/environment/thanksgiving-storm-knocks-out-power-disrupts-flights-us-east-coast-2026-11-26/)
+    ](https://www.reuters.com/markets/currencies/sp-revises-france-outlook-negative-mounting-budget-pressures-weak-growth-2026-11-27/)
     
 - [
     
-    ](https://www.reuters.com/world/china/trumps-new-tariffs-aim-prise-global-trade-chinas-grip-2026-11-26/)
+    ](https://www.reuters.com/world/americas/brazilian-markets-rally-after-lula-taps-bradesco-chairman-finance-chief-2026-11-27/)
     
 - [
     
-    ](https://www.reuters.com/world/us/trump-demands-probe-gdp-data-released-before-midterms-2026-11-26/)
-    
-
-[](https://www.lseg.com/en/data-analytics/products/workspace?utm_source=reuters.com&utm_medium=articlebanner&utm_campaign=Reuters_ProductPage_Links)
-
-## [World](https://www.reuters.com/world/)
-
-- [
-    
-    ](https://www.reuters.com/world/africa/kenyan-starvation-cult-leader-guilty-manslaughter-123-deaths-latest-conviction-2026-11-27/)
-    
-    ### [Kenyan starvation cult leader guilty of manslaughter for 123 deaths in latest conviction](https://www.reuters.com/world/africa/kenyan-starvation-cult-leader-guilty-manslaughter-123-deaths-latest-conviction-2026-11-27/)
-    
-    [Africacategory](https://www.reuters.com/world/africa/) · November 27, 2026 · 7:27 AM MST · 29 mins ago
-    
-    A Kenyan court found starvation cult leader Paul Mackenzie guilty of manslaughter on Friday for the deaths of 123 of ​his followers, the latest conviction over one of the ‌deadliest cult-related massacres in modern times.
-    
-- [
-    
-    ](https://www.reuters.com/world/middle-east/son-hamas-chief-survives-israeli-strike-hamas-says-2026-11-27/)
-    
-    [Middle Eastcategory](https://www.reuters.com/world/middle-east/)[Son of Hamas chief survives Israeli strike, Hamas says](https://www.reuters.com/world/middle-east/son-hamas-chief-survives-israeli-strike-hamas-says-2026-11-27/)
-    
-    7:23 AM MST
-    
-- [
-    
-    ](https://www.reuters.com/technology/dutch-pm-discuss-match-act-chipmaking-export-controls-with-trump-g20-2026-11-27/)
-    
-    [Technologycategory](https://www.reuters.com/technology/)[Dutch PM to discuss MATCH Act chipmaking export controls with Trump at G20](https://www.reuters.com/technology/dutch-pm-discuss-match-act-chipmaking-export-controls-with-trump-g20-2026-11-27/)
-    
-    7:07 AM MST
-    
-- [
-    
-    ](https://www.reuters.com/world/uk-pensions-minister-says-no-evidence-personal-data-comprised-cyber-incident-2026-11-27/)
-    
-    [Worldcategory](https://www.reuters.com/world/)[UK pensions minister says no evidence personal data comprised in cyber incident](https://www.reuters.com/world/uk-pensions-minister-says-no-evidence-personal-data-comprised-cyber-incident-2026-11-27/)
-    
-    6:52 AM MST
+    ](https://www.reuters.com/world/americas/mexico-weighs-limits-politically-popular-wage-strategy-2026-11-27/)
     
 - [
     
     ](https://www.reuters.com/markets/commodities/french-sugar-groups-offer-drought-hit-farmers-aid-secure-plantings-2026-11-27/)
     
-    [category](https://www.reuters.com/markets/)[French sugar groups offer drought-hit farmers aid to secure plantings](https://www.reuters.com/markets/commodities/french-sugar-groups-offer-drought-hit-farmers-aid-secure-plantings-2026-11-27/)
+
+[](https://www.lseg.com/en/data-analytics/products/workspace?utm_source=reuters.com&utm_medium=articlebanner&utm_campaign=Reuters_ProductPage_Links)
+
+## [Markets](https://www.reuters.com/markets/)
+
+- [
     
-    6:48 AM MST
+    ](https://www.reuters.com/live/reuters-next-new-york-live-global-leaders-set-speak-politics-ai-future-2026-11-26/)
+    
+    ### [Reuters NEXT New York live: Global leaders set to speak on politics, AI and the future of investment](https://www.reuters.com/live/reuters-next-new-york-live-global-leaders-set-speak-politics-ai-future-2026-11-26/)
+    
+    [Livecategory](https://www.reuters.com/live/) · November 26, 2026
+    
+    Reuters journalists will put the hard questions to global policymakers, business leaders and investors at the annual Reuters NEXT summit in New York on December 1 and 2.
+    
+- [
+    
+    ](https://www.reuters.com/markets/commodities/lme-tightens-rules-response-aluminium-squeeze-2026-11-25/)
+    
+    [Commoditiescategory](https://www.reuters.com/markets/commodities/)[LME tightens rules in response to aluminium squeeze](https://www.reuters.com/markets/commodities/lme-tightens-rules-response-aluminium-squeeze-2026-11-25/)
+    
+    November 25, 2026
+    
+- [
+    
+    ](https://www.reuters.com/business/buy-stock-dip-options-market-signals-say-wait-2026-11-25/)
+    
+    ANALYSIS[Buy the stock dip? Options market signals say wait](https://www.reuters.com/business/buy-stock-dip-options-market-signals-say-wait-2026-11-25/)
+    
+    November 25, 2026
+    
+- [
+    
+    ](https://www.reuters.com/markets/us/global-markets-technicals-graphics-2026-11-23/)
+    
+    [U.S. Marketscategory](https://www.reuters.com/markets/us/)[Mapping the Market: More losses could be ahead for beaten-down S&P 500](https://www.reuters.com/markets/us/global-markets-technicals-graphics-2026-11-23/)
+    
+    November 23, 2026
+    
+- [
+    
+    ](https://www.reuters.com/live/anthropic-ipo-live-claude-maker-goes-public-nasdaq-after-record-share-offering-2026-11-19/)
+    
+    [Livecategory](https://www.reuters.com/live/)[Anthropic's market debut fails to revive AI fervor after becoming world's biggest IPO - as it happened](https://www.reuters.com/live/anthropic-ipo-live-claude-maker-goes-public-nasdaq-after-record-share-offering-2026-11-19/)
+    
+    November 23, 2026
     
 
 ### Site Index
@@ -237,7 +306,6 @@ Reuters, the news and media division of Thomson Reuters, is the world’s larges
 - [Corrections](https://www.reuters.com/info-pages/contact-us/)
 - [Data Disclosure and Sources, opens new tab](https://www.reuters.com/info-pages/data-disclosure-and-sources/)
 - [Site Feedback, opens new tab](https://trdigital.iad1.qualtrics.com/jfe/form/SV_8kte8gArGyCGVhz)
-- Manage Cookies
 
 All quotes delayed a minimum of 15 minutes. [See here for a list of exchanges and delays.](https://www.reuters.com/info-pages/disclaimer/)
 

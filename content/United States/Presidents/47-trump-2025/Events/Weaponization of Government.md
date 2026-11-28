@@ -23,7 +23,11 @@ The Trump admin also subpoenaed the records of Matthew Cole, a freelance journal
 ## FCC 
 ### ABC
 #### Broadcast License Lawsuit
-In August 2026, Disney and its ABC unit [sued the FCC](https://www.reuters.com/world/disney-abc-sue-us-regulator-over-threats-broadcast-licenses-2026-08-18/) over threats to broadcast licenses, saying it threatened their free speech rights.
+In August 2026, Disney and its ABC unit [sued the FCC](https://www.reuters.com/world/disney-abc-sue-us-regulator-over-threats-broadcast-licenses-2026-08-18/) over threats to broadcast licenses, saying it threatened their free speech rights. Carr ordered reviews of licenses ​for the eight stations in April, a day after Trump urged ABC to fire late-night host Jimmy Kimmel, even though the renewals were ​not due to be considered until October 2028 at the earliest. The FCC had not ordered an early review in more than 50 years before April.
+- Case
+- Judge: US District Judge Loren AliKhan
+- Timeline
+	- [November 25](https://www.reuters.com/world/judge-bars-us-fcc-taking-steps-threaten-abcs-broadcast-license-2026-11-26/): Judge AliKhan grants Disney's request for a preliminary injunction, barring FCC from putting the licenses up for early review. AliKhan said the FCC appeared to be carrying out a retaliatory campaign driven by Trump that threatened the broadcaster's free-speech rights.
 ### NBC
 #### Kristen Welker
 In August 2026, Trump made a Truth post saying NBC reporter [Kristen Welker will be reported to the FCC](https://www.reuters.com/business/media-telecom/trump-says-nbcs-welker-will-be-reported-fcc-2026-08-30/) for "rebuke or punishment," after she noted that Trump's success in endorsing political candidates has been mixed.
