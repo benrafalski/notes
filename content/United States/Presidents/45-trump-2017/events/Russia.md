@@ -1,7 +1,7 @@
 # Hacking groups
-- GRU Unit 26165 (APT28 / Fancy Bear): Credential theft, DNC/DCCC intrusions, stealing documents in spring 2016
-- GRU Unit 74455 (Sandworm): Supporting the broader operation, including dissemination of stolen material
-- APT29 (Cozy Bear): entered the Democratic Party systems earlier, in 2015.
+- **GRU Unit 26165 (APT28 / Fancy Bear)**: Credential theft, DNC/DCCC intrusions, stealing documents in spring 2016
+- **GRU Unit 74455 (APT44 / Sandworm)**: Supporting the broader operation, including dissemination of stolen material
+- **SVR Unit ??? (APT29 / Cozy Bear)**: entered the Democratic Party systems earlier, in 2015.
 
 # Sources
 1. [DOJ – Indictment of 12 Russian GRU officers (July 2018)](https://www.justice.gov/archives/opa/pr/grand-jury-indicts-12-russian-intelligence-officers-hacking-offenses-related-2016-election?utm_source=chatgpt.com).
@@ -11,15 +11,61 @@
 
 # Russian evidence
 ## DOJ indictment of 12 Russians
-- July 13, 2018
+- Names:
+	- "Organization 1" = Wikileaks
+- Defendants: 
+	1. Viktor Borisovich Netyksho (Unit 26165 - Commanding officer)
+	2. Boris Alekseyevich Antonov (Unit 26165 - Phishing department supervisor)
+	3. Dmitriy Sergeyevich Badin (Unit 26165 - Assistant Supervisor to Antonov)
+	4. Ivan Sergeyevich Yermakov (Unit 26165 - Hacker in Antonov's department)
+		1. Alternative names: Kate S. Milton, James McMorgans,and Karen W. Millen
+		2. Hacks
+			1. March 2016: hacked two email accounts, stole campaign documents released through DCLeaks
+			2. May 2016: stole DNC emails released through Wikileaks
+	5. Aleksey Viktorovich Lukashev (Unit 26165 - Hacker in Antonov's department)
+		1. Alternative names: Den Katenberg and Yuliana Martynova
+		2. Hacks
+			1. In 2016: sent spearphishing emails to Clinton Campaign
+	6. Sergey Aleksandrovich Morgachev (Unit 26165 - Malware department supervisor)
+	7. Nikolay Yuryevich Kozachek
+	8. Pavel Vyacheslavovich Yershov
+	9. Artem Andreyevich Malyshev
+	10. Aleksandr Vladimirovich Osadchuk
+	11. Aleksey Aleksandrovich Potemkin
+	12. Anatoliy Sergeyevich Kovalev
+- Laws: 18 U.S.C. §§ 2, 371, 1030, 1028A, 1956 and 3551 et seq.
+	- 18 U.S.C. § 2: Aiding and Abetting
+	- 18 U.S.C. § 371: Conspiracy
+	- 18 U.S.C. § 1030: Computer Fraud and Abuse Act - CFAA
+	- 18 U.S.C. § 1028A: Aggravated Identity Theft
+	- 18 U.S.C. § 1956: Money Laundering
+	- 18 U.S.C. § 3551: General Sentencing Provisions
+- Date: July 13, 2018
 - Operation:
-	- Spear phished Democratic campaign employees and volunteers.
-	- Stole usernames and passwords.
-	- Compromised DCCC and DNC networks.
-	- Installed malware to capture keystrokes and monitor computers.
-	- Stole emails and other documents.
-	- Created fake online identities to distribute the stolen material.
-	- Used cryptocurrency and international proxy infrastructure to conceal their identities.
+	- **Who**: 
+		- Hackers
+			- Fancy Bear: "had primary responsibility for hacking the DCCC and DNC, as well as the email accounts of individuals affiliated with the Clinton Campaign"
+			- Sandworm
+		- Victims
+			- Volunteers and employees of the "Clinton Campaign"
+			- DCCC/DNC
+	- **Goal**: steal documents and stage releases of the stolen documents to interfere with the 2016 U.S. presidential election
+	- **When**: 
+		- Clinton Campaign hack: "Starting in at least March 2016"
+		- DCCC/DNC Hack: "By in or around April 2016"
+		- First document release: "Beginning in or around June 2016"
+		- Continued operations: "through in or around November 2016"
+	- Document releases
+		- Used fictitious online personas, including DCLeaks and Guccifer 2.0.
+		
+	- Notes:
+		- Spear phished Democratic campaign employees and volunteers.
+		- Stole usernames and passwords.
+		- Compromised DCCC and DNC networks.
+		- Installed malware to capture keystrokes and monitor computers.
+		- Stole emails and other documents.
+		- Created fake online identities to distribute the stolen material.
+		- Used cryptocurrency and international proxy infrastructure to conceal their identities.
 ## GRIZZLY STEPPE
 - December 2016 joint analysis report
 ## Mueller investigation
