@@ -27,10 +27,18 @@
 		2. Hacks
 			1. In 2016: sent spearphishing emails to Clinton Campaign
 	6. Sergey Aleksandrovich Morgachev (Unit 26165 - Malware department supervisor)
-	7. Nikolay Yuryevich Kozachek
-	8. Pavel Vyacheslavovich Yershov
-	9. Artem Andreyevich Malyshev
-	10. Aleksandr Vladimirovich Osadchuk
+	7. Nikolay Yuryevich Kozachek (Unit 26165 - Hacker in Morgachev's department)
+		1. Alternative names: "kazak" and "blablabla1234565"
+		2. Hacks
+			1. April 2016: X-Agent malware developer
+	8. Pavel Vyacheslavovich Yershov (Unit 26165 - Hacker in Morgachev's department)
+		1. Hacks
+			1. 2016: X-Agent tester
+	9. Artem Andreyevich Malyshev (Unit 26165 - Hacker in Morgachev's department)
+		1. Alternative names: 'djangomagicdev' and 'realblatr'
+		2. Hacks
+			1. 2016: monitored X-Agent malware on DCCC/DNC networks
+	10. Aleksandr Vladimirovich Osadchuk (Unit 74455 - Commanding officer)
 	11. Aleksey Aleksandrovich Potemkin
 	12. Anatoliy Sergeyevich Kovalev
 - Laws: 18 U.S.C. §§ 2, 371, 1030, 1028A, 1956 and 3551 et seq.

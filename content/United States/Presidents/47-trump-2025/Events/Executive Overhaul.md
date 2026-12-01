@@ -238,6 +238,14 @@ On March 9, 2025, Columbia grad student and Palestinian refugee with permanent U
 - May 21: Farbiarz ordered that Khalil [must be allowed to meet with his wife](https://www.reuters.com/world/us/detained-columbia-student-protester-must-be-allowed-meet-with-wife-judge-rules-2025-05-21/), after ICE denied her access to her husband when she tried to have him see their first born child for the first time.
 - May 28, Farbiarz ruled that Khalil's detention was [likely unconstitutional](https://www.reuters.com/world/us/trump-bid-deport-columbia-activist-khalil-likely-unconstitutional-judge-says-2025-05-28/) and that the law Trump was using, known as Section 1227, was vague because people would have no way of knowing what might get them deported.
 
+### Georgetown student arrested
+- On [Mar 19, 2025](https://www.reuters.com/world/us/us-seeks-deport-pro-palestinian-georgetown-university-student-2025-03-20/), Trump's admin detained an Indian man, Badar Khan Suri, studying at Georgetown University, seeking to deport him after deeming him a harm to U.S. foreign policy. The DHS accused Suri of ties to Hamas and spreading Hamas propaganda and antisemitism on social media. Suri is living in the US on a student visa and is married to an American citizen, who is a woman from Gaza. 
+- On [Mar 20, 2025](https://www.reuters.com/world/us/judge-bars-trump-administration-deporting-pro-palestinian-student-2025-03-20/), US District Judge Patricia Giles ordered Suri not to be deported. 
+- On [May 14, 2025](https://www.reuters.com/world/us/pro-palestinian-georgetown-student-ordered-released-us-custody-2025-05-14/), Giles ordered that Suri be released from detention.
+- On [July 1](https://www.reuters.com/legal/government/pro-palestinian-georgetown-student-can-remain-free-us-appeals-court-rules-2025-07-01/), an appeals court ruled 2-1 that Suri can remain free while deportation efforts proceed, rejecting Trump's bid to overturn Giles' order.
+- [July 23, 2026](https://www.reuters.com/legal/government/court-rejects-trump-administrations-bid-re-detain-pro-palestinian-georgetown-2026-07-23/): Virginia-based 4th U.S. Circuit Court of Appeals rules 2-1 rejects Trump effort to re-detain Suri.
+- [November 30](https://www.reuters.com/legal/government/us-immigration-judge-rules-pro-palestinian-scholar-georgetown-can-be-deported-2026-11-30/): Immigration judge rules that Suri can be deported
+
 
 
 ### Targeting Students for Speech
