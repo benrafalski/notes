@@ -39,7 +39,7 @@
 		2. Hacks
 			1. 2016: monitored X-Agent malware on DCCC/DNC networks
 	10. Aleksandr Vladimirovich Osadchuk (Unit 74455 - Commanding officer)
-	11. Aleksey Aleksandrovich Potemkin
+	11. Aleksey Aleksandrovich Potemkin (Unit 74455 - Network admin and infrastructure department supervisor)
 	12. Anatoliy Sergeyevich Kovalev
 - Laws: 18 U.S.C. §§ 2, 371, 1030, 1028A, 1956 and 3551 et seq.
 	- 18 U.S.C. § 2: Aiding and Abetting
@@ -53,7 +53,7 @@
 	- **Who**: 
 		- Hackers
 			- Fancy Bear: "had primary responsibility for hacking the DCCC and DNC, as well as the email accounts of individuals affiliated with the Clinton Campaign"
-			- Sandworm
+			- Sandworm: "assisted in the release of stolen documents through the DCLeaks and Guccifer 2.0 personas, the promotion of those releases, and the publication of anti-Clinton content on social media accounts operated by the GRU"
 		- Victims
 			- Volunteers and employees of the "Clinton Campaign"
 			- DCCC/DNC
