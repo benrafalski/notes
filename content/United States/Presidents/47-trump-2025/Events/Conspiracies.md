@@ -481,3 +481,10 @@
 - In October 2026 New Mexico filed a civil lawsuit to [block payments from Epstein's estate](https://www.reuters.com/legal/government/new-mexico-sues-jeffrey-epsteins-former-lawyer-accountant-2026-10-21/) to his personal attorney Darren Indyke and accountant Richard Kahn and he recovered damages for survivors of his alleged abuse. The lawsuit ​alleges Indyke and Kahn facilitated, financed, and concealed Epstein's sex trafficking operation, including at his New Mexico ranch.
 ## WSJ
 - October 31, 2026: District Judge Judge Darrin P. Gayles [dismisses Trump defamation lawsuit](https://www.reuters.com/world/us-judge-dismisses-trumps-lawsuit-against-wall-street-journal-with-prejudice-2026-10-31/) against Wall Street Journal over Epstein reporting saying that Trump did not show actual malice. Gayles dismissed the $10 billion suit with prejudice making so it can't be brought again.
+## Epstein Congress Bills
+- Epstein Files Transparency Act II
+	- House: 419-4
+	- Senate: unanimous consent
+	- [Summary](https://www.reuters.com/legal/government/us-senate-democrats-seek-swift-move-force-release-more-epstein-files-2026-12-02/): 
+		- Would allow state attorneys general, Epstein victims and members of Congress to challenge DOJ decisions to withhold records. Would also ​give Epstein victims the right to obtain ​full, unredacted records concerning themselves or the ⁠harm they suffered, including certain FBI reports. 
+		- Republican Representative Thomas Massie of Kentucky says the Justice Department unlawfully withheld some 3 million files and heavily redacted many it released. 
