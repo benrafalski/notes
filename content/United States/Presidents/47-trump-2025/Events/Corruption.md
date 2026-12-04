@@ -29,7 +29,7 @@
 Peizer, a former healthcare executive, sold more than $20 million of Ontrak stock between ​May and August 2021 while in possession of material non-public ​negative information related to the company's largest customer. He was convicted of ‌insider ⁠trading by a federal jury in Los Angeles in 2024 and sentenced to 3.5 ​years in prison in 2025. Trump [pardoned](https://www.reuters.com/legal/government/sec-drops-insider-trading-suit-against-ex-healthcare-executive-pardoned-by-trump-2026-08-08/) Peizer in January 2026 and later that August, his SEC moved to dismiss the insider trading case against ​the former executive. 
 ## Emory Jones
 Jones served nearly ​16 years in federal prison on [​drug charges](https://www.reuters.com/world/us/trump-grants-clemency-30-people-white-house-pardon-czar-says-2026-09-05/) and was released in 2010 after Jay-Z ​wrote a letter to a judge ​on his behalf, seeking a sentence reduction. Jones has ‌worked ⁠as an executive at Jay-Z's Roc Nation entertainment company and co-founded the Paper Planes clothing brand.
-## MLB players
+## Sports players
 ### Pete Rose
 - In November 2026, Trump [pardoned](https://www.reuters.com/sports/trump-pardons-late-baseball-legend-pete-rose-tax-crimes-2026-11-19/) late baseball legend Pete Rose for tax crimes. 
 - Rose is the MLB's all time leader in hits. 
@@ -37,6 +37,8 @@ Jones served nearly ​16 years in federal prison on [​drug charges](https://w
 - In 1990, Rose pled guilty to two charges of filing false tax returns, which did not show income he received from memorabilia signings and also did not list winnings from horse racing wagers. 
 - He served five months in a minimum security prison and paid hundreds of thousands of dollars in fines and backs taxes. 
 - The Hall of Fame said anyone removed from the MLB's permanently ineligible list would be eligible for consideration.
+### Joe Louis
+- In December 2026 Trump gave a posthumous [pardon](https://www.reuters.com/world/us/trump-says-he-is-giving-full-complete-pardon-boxer-joe-louis-tax-offenses-2026-12-03/) to legendary boxer Joe Louis for tax offenses.
  
 
 
