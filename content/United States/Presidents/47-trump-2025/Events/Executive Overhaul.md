@@ -56,6 +56,7 @@ Under Agriculture Secretary Brooke Rollins, The USDA aimed to move about half of
 - June 13: Trump's name [removed](https://www.reuters.com/world/judge-keeps-order-place-remove-trumps-name-kennedy-center-2026-06-12/) from Kennedy Center after removal work began around 1:20 a.m. after a missed two-week-old deadline from the court order due to "bad weather". The removal was forced after both Judge Cooper and a federal appeals court both rejected Trump's bid to pause the removal order.
 - [September 14](https://www.reuters.com/world/us/kennedy-center-board-vote-venues-future-says-trump-name-critical-survival-2026-09-15/): U.S. District Judge Christopher Cooper in Washington issued an order temporarily halting the center's latest proposal to put Trump's name on the building. 
 - [September 17](https://www.reuters.com/legal/government/court-filing-cites-trump-comments-photo-reading-kennedy-center-demolished-2026-09-17/): Cooper orders Trump to provide at least 30 days' notice before taking any steps to demolish the ‌Kennedy Center.
+- [December 4](https://www.reuters.com/world/us-judge-allows-kennedy-center-closure-renovations-2026-12-04/): Judge Cooper allows Trump to close Kennedy Center for renovations.
 ### Cancelled Performances
    - Following the move, both the Christmas and New Year's Eve concerts were cancelled after several performers withdrew in protest. 
    - In January 2026, the [Washington National Opera](https://www.reuters.com/world/us/washington-national-opera-latest-leave-kennedy-center-after-trump-takeover-2026-01-10/) left the Kennedy Center after a collapse in box office revenue and "shattered" donor confidence in the wake of Trump's takeover.
@@ -93,6 +94,8 @@ Under Agriculture Secretary Brooke Rollins, The USDA aimed to move about half of
 # Renaming Things
 ## Lake Ontario
 In August 2026, amid a trade and tariff spat with Canada, Trump signed an order renaming Lake Ontario to 'Lake America.' Soon after,  Google and Apple maps changed the name of Lake Ontario to "Lake America," illustrating how [U.S. tech companies](https://www.reuters.com/world/us/apple-maps-changes-name-lake-ontario-lake-america-2026-09-01/) are being pulled into geopolitical disputes as Trump pressures them to comply with executive orders that allies and international bodies ​have rejected. 
+## John Wayne
+In December 2026, Trump renamed San Bernardino National Forest (in California) to John Wayne National Forest and also renamed Santiago Peak (in Orange County) to John Wayne Peak. Trump's order came amid a [dispute with California](https://www.reuters.com/world/us/trump-signs-orders-renaming-california-forest-peak-after-john-wayne-airport-2026-12-05/), after they stripped John Wayne's name from a Southern California airport amid renewed scrutiny of Wayne's remarks in a 1971 Playboy magazine interview, where he expressed support for white supremacy and made racist comments about black people and Native Americans.
 # Remaking Education
 ## Higher Education
 ### Indirect Research
