@@ -11,36 +11,38 @@
 
 # Russian evidence
 ## DOJ indictment of 12 Russians
-- Names:
-	- "Organization 1" = Wikileaks
-- Defendants: 
-	1. Viktor Borisovich Netyksho (Unit 26165 - Commanding officer)
-	2. Boris Alekseyevich Antonov (Unit 26165 - Phishing department supervisor)
-	3. Dmitriy Sergeyevich Badin (Unit 26165 - Assistant Supervisor to Antonov)
-	4. Ivan Sergeyevich Yermakov (Unit 26165 - Hacker in Antonov's department)
-		1. Alternative names: Kate S. Milton, James McMorgans,and Karen W. Millen
-		2. Hacks
-			1. March 2016: hacked two email accounts, stole campaign documents released through DCLeaks
-			2. May 2016: stole DNC emails released through Wikileaks
-	5. Aleksey Viktorovich Lukashev (Unit 26165 - Hacker in Antonov's department)
-		1. Alternative names: Den Katenberg and Yuliana Martynova
-		2. Hacks
-			1. In 2016: sent spearphishing emails to Clinton Campaign
-	6. Sergey Aleksandrovich Morgachev (Unit 26165 - Malware department supervisor)
-	7. Nikolay Yuryevich Kozachek (Unit 26165 - Hacker in Morgachev's department)
-		1. Alternative names: "kazak" and "blablabla1234565"
-		2. Hacks
-			1. April 2016: X-Agent malware developer
-	8. Pavel Vyacheslavovich Yershov (Unit 26165 - Hacker in Morgachev's department)
-		1. Hacks
-			1. 2016: X-Agent tester
-	9. Artem Andreyevich Malyshev (Unit 26165 - Hacker in Morgachev's department)
-		1. Alternative names: 'djangomagicdev' and 'realblatr'
-		2. Hacks
-			1. 2016: monitored X-Agent malware on DCCC/DNC networks
-	10. Aleksandr Vladimirovich Osadchuk (Unit 74455 - Commanding officer)
-	11. Aleksey Aleksandrovich Potemkin (Unit 74455 - Network admin and infrastructure department supervisor)
-	12. Anatoliy Sergeyevich Kovalev
+### Names
+- "Organization 1" = Wikileaks
+### Defendants
+#### Fancy Bear
+1. **Viktor Borisovich Netyksho** (Unit 26165 - Commanding officer)
+2. **Boris Alekseyevich Antonov** (Unit 26165 - Phishing department supervisor)
+3. **Dmitriy Sergeyevich Badin** (Unit 26165 - Assistant Supervisor to Antonov)
+4. **Ivan Sergeyevich Yermakov** (Unit 26165 - Hacker in Antonov's department)
+	1. Alternative names: Kate S. Milton, James McMorgans,and Karen W. Millen
+	2. Hacks
+		1. March 2016: hacked two email accounts, stole campaign documents released through DCLeaks
+		2. May 2016: stole DNC emails released through Wikileaks
+5. **Aleksey Viktorovich Lukashev** (Unit 26165 - Hacker in Antonov's department)
+	1. Alternative names: Den Katenberg and Yuliana Martynova
+	2. Hacks
+		1. In 2016: sent spearphishing emails to Clinton Campaign
+6. **Sergey Aleksandrovich Morgachev** (Unit 26165 - Malware department supervisor)
+7. **Nikolay Yuryevich Kozachek** (Unit 26165 - Hacker in Morgachev's department)
+	1. Alternative names: "kazak" and "blablabla1234565"
+	2. Hacks
+		1. April 2016: X-Agent malware developer
+8. **Pavel Vyacheslavovich Yershov** (Unit 26165 - Hacker in Morgachev's department)
+	1. Hacks
+		1. 2016: X-Agent tester
+9. **Artem Andreyevich Malyshev** (Unit 26165 - Hacker in Morgachev's department)
+	1. Alternative names: 'djangomagicdev' and 'realblatr'
+	2. Hacks
+		1. 2016: monitored X-Agent malware on DCCC/DNC networks
+#### Sandworm
+1. **Aleksandr Vladimirovich Osadchuk** (Unit 74455 - Commanding officer)
+2. **Aleksey Aleksandrovich Potemkin** (Unit 74455 - Network admin and infrastructure department supervisor)
+3. **Anatoliy Sergeyevich Kovalev**
 - Laws: 18 U.S.C. §§ 2, 371, 1030, 1028A, 1956 and 3551 et seq.
 	- 18 U.S.C. § 2: Aiding and Abetting
 	- 18 U.S.C. § 371: Conspiracy
@@ -48,6 +50,10 @@
 	- 18 U.S.C. § 1028A: Aggravated Identity Theft
 	- 18 U.S.C. § 1956: Money Laundering
 	- 18 U.S.C. § 3551: General Sentencing Provisions
+
+
+
+
 - Date: July 13, 2018
 - Operation:
 	- **Who**: 
@@ -63,6 +69,12 @@
 		- DCCC/DNC Hack: "By in or around April 2016"
 		- First document release: "Beginning in or around June 2016"
 		- Continued operations: "through in or around November 2016"
+	- **How**:
+		- **Spearfishing**: Antonov, Badin, Yermakov, Lukashev used spearfishing to steal victims passwords, targeting over 300 individuals in the Clinton campaign, DCCC, and DNC.
+			- Lukashev:
+				- March 19, 2016: Lukashev sent a spearphishing email to John Podesta (chairman of the Clinton Campaign). Lukashev used the account "john356gh" on a URL shortening site (Bitly registered using hi.mymail@yandex.com) to create a fake Google security password reset link he embedded in the email. On March 21, the group gained access to Podesta's account after he clicked the link and stole over 50,000 emails from him.
+				- March 19, 2016: Lukashev sent a spearphishing email to Robby Mook (Clinton campaign manager) and Jake Sullivan (Clinton senior foreign policy advisor). Lukashev used the account "john356gh" again. 
+				- Lukashev sent these emails from the Russia-based email account hi.mymail@yandex.com that he spoofed to appear to be from Google.
 	- Document releases
 		- Used fictitious online personas, including DCLeaks and Guccifer 2.0.
 		

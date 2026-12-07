@@ -48,3 +48,5 @@
 - November 15:  Saudi-backed forces retreat from Houthis at Bab el-Mandeb Strait and Iran itself fires ​drones at US bases in Bahrain.
 - [November 18](https://www.reuters.com/world/middle-east/bahrain-warns-potential-threat-urges-residents-seek-safety-2026-11-17/): Iran targets US drone and missile sites in Kuwait after the United States struck Qeshm Island ​in the Strait of Hormuz, marking Tehran's first attack on the US-allied Gulf state since September as hostilities continue to uptick.
 - [November 30](https://www.reuters.com/business/media-telecom/iran-calls-seized-starlink-gear-lawful-spoils-does-not-address-reported-military-2026-11-30/): Washington Post reports that Iran used Starlink satellite internet terminals, that were smuggled into Iran during their protests, to support its attacks on US regional bases.
+## December
+- [December 4](https://www.reuters.com/business/aerospace-defense/another-american-aircraft-brought-down-us-f-16-jet-near-strait-hormuz-us-2026-12-06/): US shoots down F-16 jet near Strait of Hormuz in friendly fire event.
