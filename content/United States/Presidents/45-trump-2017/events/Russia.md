@@ -74,7 +74,11 @@
 			- Lukashev:
 				- March 19, 2016: Lukashev sent a spearphishing email to John Podesta (chairman of the Clinton Campaign). Lukashev used the account "john356gh" on a URL shortening site (Bitly registered using hi.mymail@yandex.com) to create a fake Google security password reset link he embedded in the email. On March 21, the group gained access to Podesta's account after he clicked the link and stole over 50,000 emails from him.
 				- March 19, 2016: Lukashev sent a spearphishing email to Robby Mook (Clinton campaign manager) and Jake Sullivan (Clinton senior foreign policy advisor). Lukashev used the account "john356gh" again. 
+				- March 25, 2016: Lukashev used his same Bitly account to shorten URLs included in spear phishing emails sent to Victim 1 (Billy Rinehart - Clinton campaign volunteer) and Victim 2 (unnamed Clinton campaign aide).
 				- Lukashev sent these emails from the Russia-based email account hi.mymail@yandex.com that he spoofed to appear to be from Google.
+			- Yermakov: 
+				- March 28, 2016: Lukashev and Yermakov researched the names of Victim 1 and 2 on social media sites. On April 6, they use this research to create an email account in the name of a known Clinton campaign member and use this account to send more spear phishing emails to the work account accounts of 30+ Clinton campaign employees. The email contained a link to a purported document titled "hillary-clinton-favorable-rating.xlsx" that redirected to a GRU website.
+				- Continued operations: The Antonov group continued spearfishing throughout the summer including an attempt on July 27 for the first time targeting email accounts at a domain hosted by a 3rd party provider and used by Clinton's personal office. Around the same time they targeted 76 email addresses of the Clinton campaign domain.
 	- Document releases
 		- Used fictitious online personas, including DCLeaks and Guccifer 2.0.
 		

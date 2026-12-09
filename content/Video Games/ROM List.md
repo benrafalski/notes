@@ -1,0 +1,255 @@
+## PS2 (Retro Pocket 5)
+- [x] Grand Theft Auto III
+- [x] Grand Theft Auto Vice City
+- [x] Grand Theft Auto San Andreas
+- [x] Bully
+- [x] Red Dead Revolver
+- [x] Metal Gear Solid 2: Sons of Liberty
+- [x] Metal Gear Solid 3: Snake Eater
+- [x] Resident Evil 4
+- [x] Silent Hill 2
+- [x] Silent Hill 3
+- [x] Final Fantasy X
+- [x] Final Fantasy XII
+- [x] Gran Turismo 3
+- [x] Gran Turismo 4
+- [x] Tony Hawk's Pro Skater 3
+- [x] Tony Hawk's Pro Skater 4
+- [x] Tony Hawk Underground
+- [ ] NCAA Football 06
+- [x] NCAA Football 11
+- [x] SSX 3
+- [x] SSX Tricky
+- [x] Hitman 2
+- [x] Hitman: Blood Money
+- [x] Lego Batman
+- [x] Lego Indiana Jones
+- [x] Star Wars: Battlefront
+- [x] Star Wars: Battlefront II
+- [x] Kingdom Hearts
+- [x] Kingdom Hearts II
+- [x] Outrun 2006: Coast 2 Coast
+- [x] Simpson's Hit and Run
+- [x] Need for Speed Underground
+- [x] God of War
+- [x] God of War 2
+- [x] Spider Man 2
+- [x] Burnout Revenge
+- [x] Ico
+- [x] Shadow of Colossus 
+- [x] Okami
+## PS1 (Retro Pocket 5)
+- [x] Resident Evil 3: Nemesis
+- [x] Resident Evil 2 (1998)
+- [x] Tony Hawk's Pro Skater 2
+- [x] Gran Turismo
+- [x] Final Fantasy IX
+- [x] Metal Gear Solid
+- [x] Gran Turismo 2
+- [x] Tony Hawk's Pro Skater
+- [x] Final Fantasy VII
+- [x] Final Fantasy VIII
+- [x] Spyro 2
+- [x] Colin McRae Rally 2.0
+- [x] Need for Speed III: Hot Pursuit
+- [x] Need for Speed: High Stakes
+- [x] Silent Hill (1999)
+- [x] Metal Slug X
+- [x] Supercross (2000)
+- [x] Championship Motocross 2001 Featuring Ricky Carmichael
+- [x] Castlevania: Symphony of the Night
+- [x] Alone in the Dark: The New Nightmare
+- [x] R4: Ridge Racer Type 4
+## PSP (Retro Pocket 5)
+- [x] Final Fantasy Tactics
+- [x] God of War: Ghost of Sparta
+- [x] Tactics Ogre: Let Us Cling Together
+- [x] Monster Hunter Freedom Unite
+- [x] Burnout Legends
+- [x] Grand Theft Auto: Vice City Stories
+- [x] Grand Theft Auto: Liberty City Stories
+- [x] Final Fantasy IV: The Complete Collection
+- [x] LittleBigPlanet
+- [x] Ridge Racer
+## PS Vita (Retro Pocket 5)
+- [x] Persona 4 Golden
+- [x] Hotline Miami
+- [x] Terraria
+- [x] MLB 15: The Show
+- [x] Super Meat Boy
+- [x] Killzone: Mercenary 
+- [x] Gravity Rush
+- [x] Call of Duty: Black Ops Declassified
+## GameCube (Retro Pocket 5)
+- [x] Super Mario Strikers
+- [x] Burnout 2
+- [x] Mario Power Tennis 
+- [x] Wave race: blue storm
+- [x] Super Monkey Ball
+- [x] Super Monkey Ball 2
+- [x] Mario Golf
+- [x] Pikmin
+- [x] Pikmin 2
+- [x] Eternal darkness insanity's requiem
+- [x] Super Mario Sunshine
+- [x] Luigi's Mansion
+- [x] Resident Evil (Remake)***
+- [x] Metroid Prime
+- [x] Mario Kart: double Dash
+- [x] Super Mario Smash Melee
+- [x] The Legend of Zelda: Twilight Princess
+- [x] The Legend of Zelda: The Wind Waker
+- [x] F-Zero GX
+## Dreamcast (Retro Pocket 5)
+- [x] Daytona USA 2001
+- [x] Crazy Taxi
+- [x] Phantasy Star Online
+- [x] Rez
+- [x] Sonic Adventure 2
+- [x] Quake 3 Arena
+- [x] Resident Evil - Code: Veronica***
+- [x] Skies of Arcadia
+## DS (Retro Pocket 5)
+- [x] N+
+- [x] Tony Hawk's American Sk8land 
+- [x] Peggle Dual Shot
+- [x] Metroid Prime Hunters
+- [x] Nintendogs 
+- [x] New Super Mario Bros.
+- [x] Kirby Canvas Curse
+- [x] The Legend of Zelda: Phantom Hourglass
+- [x] Castlevania: Dawn of Sorrow
+- [x] Grand Theft Auto: Chinatown Wars
+- [x] Pokémon HeartGold and SoulSilver
+- [x] Mario & Luigi: Bowser's Inside Story
+- [x] Advance Wars: Dual Strike
+- [x] Pokemon White Version
+- [x] Pokemon Black Version
+- [x] Pokemon Pearl Version
+- [x] Pokemon Diamond Version
+- [x] Pokemon Platinum Version
+- [x] Call of Duty 4: Modern Warfare
+## 3DS (Retro Pocket 5)
+- [ ] The Legend of Zelda: Ocarina of Time 3D
+- [x] The Legend of Zelda: A Link Between Worlds
+- [ ] The Legend of Zelda: Majora's Mask 3D
+- [x] Shovel Knight
+- [x] Super Mario 3D Land
+- [ ] Pokemon Y
+- [ ] Pokemon X
+- [ ] Pokemon Sun
+- [ ] Pokemon Moon
+- [x] Monster Hunter 4 Ultimate
+- [x] Metroid: Samus Returns
+- [ ] Super Smash Bros. for Nintendo 3DS / Wii U
+- [x] New Super Mario Bros. 2
+- [ ] Pokémon Ultra Sun and Ultra Moon 
+- [x] Pokemon Omega Ruby
+- [ ] Pokemon Alpha Sapphire
+- [ ] Resident Evil: Revelations
+- [x] Phoenix Wright: Ace Attorney Trilogy
+- [x] Kirby: Planet Robobot
+## Wii (Retro Pocket 5)
+- [x] Wii Sports Resort
+- [x] Wii Sports
+- [x] Monster Hunter Tri
+- [x] Metroid Prime 3
+- [x] Super Mario Galaxy 2
+- [x] Super Mario Galaxy
+- [x] Xenoblade Chronicles
+- [x] LEGO Star Wars: The Complete Saga
+## N64 (Retro Pocket 5)
+- [x] Quake II
+- [x] Doom 64
+- [x] Excitebike 64
+- [x] Harvest Moon 64 
+- [x] Star Wars Episode I: Racer
+- [x] Mario Party 3
+- [x] 1080° Snowboarding 
+- [x] Wave Race 64
+- [x] Star Wars: Rogue Squadron
+- [x] Paper Mario
+- [x] Super Smash Bros.
+- [x] F-Zero X
+- [x] Perfect Dark
+- [x] GoldenEye 007 
+- [x] Star Fox 64
+- [x] Beetle Adventure Racing
+## Saturn (Retro Pocket 5)
+- [x] Sega Rally Championship
+- [x] Panzer Dragoon Saga
+## GBA (RG34XXSP)
+- [x] The Legend of Zelda: A Link to the Past / Four Swords
+- [x] Tony Hawk's Pro Skater 2
+- [x] Super Mario Advance 4: Super Mario Bros. 3
+- [x] Mario Kart: Super Circuit
+- [x] Advance Wars
+- [x] Metroid Fusion
+- [x] Final Fantasy VI
+- [x] Castlevania: Aria of Sorrow
+- [x] Final Fantasy Tactics Advance
+- [x] Mario Golf: Advance Tour
+- [x] V-Rally 3
+- [x] Mario Tennis: Power Tour
+- [x] Pokemon FireRed Version
+- [x] Pokemon LeafGreen Version
+- [x] Metal Slug Advance
+- [x] Pokemon Emerald Version
+- [x] Golden Sun
+- [x] Metroid: Zero Mission
+- [x] Kirby: Nightmare in Dream Land
+- [x] Pokemon Ruby Version
+- [x] Pokemon Sapphire Version
+- [x] Pokemon Mystery Dungeon: Red Rescue Team
+- [x] Kirby and the Amazing Mirror
+## GBC (RG34XXSP)
+- [x] Wetrix 
+- [x] TOCA Touring Car Championship
+- [x] Mario Tennis
+- [x] Kirby Tilt 'n' Tumble
+- [x] Mario Golf 
+- [x] Metal Gear Solid 
+- [x] Super Mario Bros. Deluxe
+- [x] Pokémon Gold
+- [x] Pokémon Silver
+- [x] Pokémon Crystal
+- [x] The Legend of Zelda: Oracle of Ages and Oracle of Seasons
+- [x] Bionic Commando: Elite Forces
+## NES (RG34XXSP) 
+- [x] Dr. Mario
+- [x] Klax
+- [x] Blades of Steel
+- [x] Metal Gear 
+- [x] R.C. Pro-Am
+- [x] Final Fantasy 
+- [x] Super Mario Bros. 2
+- [x] Batman: The Video Game
+- [x] Castlevania 
+- [x] Metroid
+- [x] Kirby's Adventure
+- [x] Super Mario Bros.
+- [x] The Legend of Zelda
+- [x] Super Mario Bros. 3
+## SNES (RG34XXSP)
+- [x] Pilot Wings
+- [x] SimCity 
+- [x] Lufia 2: Rise of the Sinistrals
+- [x] Kirby Super Star
+- [x] Rock n' Roll Racing
+- [x] NBA Jam Tournament Edition
+- [x] Super Mario RPG: Legend of the Seven Stars
+- [x] F-Zero
+- [x] Super Mario Kart
+- [x] Super Mario World
+- [x] Final Fantasy VI
+- [x] The Legend of Zelda: A Link to the Past
+- [x] Super Metroid
+## Genesis (RG34XXSP)
+- [x] Madden NFL 96
+- [x] Cool Spot
+- [x] Syndicate 
+- [x] Panorama Cotton
+- [x] OutRun 
+- [x] Ecco the Dolphin
+- [x] NBA Jam: Tournament Edition 
+- [x] Sonic the Hedgehog 3 
