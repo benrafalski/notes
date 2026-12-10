@@ -23,7 +23,7 @@ In September 2026, Anthropic's Amodei [urges regulations](https://www.reuters.co
 - In December 2026 Huang [testified](https://www.reuters.com/world/china/key-takeaways-nvidias-testimony-congress-2026-12-03/) before Congress. 
 	- Export controls: During the testimony Huang Huang and Nvidia's top lawyer Tim Meeks Tedder Teeter blamed each other For their lack of export control compliance
 	- Alice Huang: Jensen said he did not believe he shared sensitive or confidential information with her and did not believe she was a spy and that Alice had asked for a job at at Nvidia's government relations team covering China. Jensen also said he was unaware that his security clearance required him to disclose his relationship with Alice Huang.
-	- Chip diversion: Jensen Huang also claimed that he had no knowledge Alice Huang's Megaspeed company was funneling chips to China.
+	- Chip diversion: Jensen Huang also claimed that he had no knowledge Alice Huang's Megaspeed company was funneling chips to China. Despite the testimony, the week after, the [DOJ alleged in an indictment](https://www.reuters.com/technology/three-people-charged-with-conspiring-divert-nvidia-technology-china-justice-2026-12-08/) that Megaspeed diverted computer servers with Nvidia chips to China in violation of US export laws through an affiliated company (Shanghai-listed Jiangsu Lettall Electronic) led by Chinese businessman Shuwei Shao. Shao conspired with Liaw, a co-founder of Super Micro, and Ruei-Tsang Chang, a former sales manager at the firm, in a scheme to illegally divert over $2.5 billion worth of Super Micro servers containing Nvidia chips to China, according to the indictment.
 
 
 
