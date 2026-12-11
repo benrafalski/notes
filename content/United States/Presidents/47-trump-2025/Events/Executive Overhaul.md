@@ -101,6 +101,9 @@ In December 2026, Trump renamed San Bernardino National Forest (in California) t
 ### Indirect Research
 - **DOD Funds**: Twelve universities and three academic trade groups, including ​the Association of American Universities , sued the DOD in May 2025 after the department said ​it would cap reimbursed for "indirect ⁠costs" of funded research at 15%. U.S. District Judge Brian Murphy in ‌Boston, declared the reimbursement cap illegal in December and further awarded [$450,000 in legal fees](https://www.reuters.com/legal/government/us-must-pay-university-groups-legal-fees-case-over-pentagon-research-funds-2026-08-05/) to the AAU since the DOD implemented the policy after judges already ruled against similar policies in the NIH and DOE.
 
+### Accreditation
+#### American Bar Association
+In December 2026, Trump [stripped](https://www.reuters.com/world/american-bar-association-stripped-ability-accredit-law-schools-wsj-reports-2026-12-09/) the American Bar Association of its role as the primary federal accreditor of US law schools, saying they lacked independence and had been slow to revoke diversity requirements. The decision left law schools without ​a dedicated federal accreditor, a role the ABA filled for 74 years.
 ## Targeting Schools
 - **Admissions Practices**: In August 2026 the Trump admin claimed their [probe into admissions practices](https://www.reuters.com/legal/government/us-scrutinizes-more-schools-over-admissions-practices-diversity-pro-palestinian-2026-08-06/) and DEI at Duke were biased in favor of Black and Hispanic applicants.
 - **Antisemitism**: Former DOJ attorney Haley Van Erem says Trump admin probes of ​U.S. universities over accusations of antisemitism [lacked evidence and had predetermined outcomes](https://www.reuters.com/legal/government/trump-administration-antisemitism-probes-into-universities-lacked-evidence-ex-2026-08-19/).
@@ -168,28 +171,6 @@ On [August 6, 2025](https://www.reuters.com/legal/government/ucla-says-trump-adm
 	- [November 16](https://www.reuters.com/world/supreme-court-rejects-trump-appeal-defending-diversity-related-grant-cuts-2026-11-16/): US Supreme Court denies Trump appeal against Lin's order.
 ## Targeting Anti-Israel Protestors
 ### Mahmoud Khalil
-
-
-          
-
-
-
-        
-
-          
-
-          <sup><a href=" target="_blank">[6]</a></sup>
-
-          On 
-
-          <sup><a href="" target="_blank">[8]</a></sup>
-
-          On 
-
-          <sup><a href="" target="_blank">[9]</a></sup>
-
-          
-          <sup><a href="" target="_blank">[10]</a></sup>
 
           On June 11, Farbiarz ruled that Trump cannot use US foreign policy intrests to justify Khalil's detention but stopped short of ordering his release.
 
