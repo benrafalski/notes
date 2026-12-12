@@ -1,66 +1,63 @@
-# Stormy Daniels Case
-- Case:
-	- Prosecutors alleged, and the jury found that, Trump and others falsely recorded hush-money payments as "legal fees" to cover up an alleged affair and prevent that information from leaking to the press. [[1](https://www.politifact.com/article/2023/apr/05/trumps-indictment-explained-falsifying-business-re/?utm_source=chatgpt.com)]
-		- Said Layer A (Michael Cohen) paid $130,000 to an adult film actor (Stormy Daniels) shortly before the 2016 election to prevent her from publicizing a sexual encounter with Trump.
+# Hush Money Case
+## Overview
+- Jury found that, Trump and others falsely recorded hush-money payments as "legal fees" to [cover up](https://www.politifact.com/article/2023/apr/05/trumps-indictment-explained-falsifying-business-re) an alleged affair and prevent that information from leaking to the press.
+### Payments
+- Lawyer A (Michael Cohen) paid $130,000 to an adult film actor (Stormy Daniels) shortly before the 2016 election to prevent her from publicizing a sexual encounter with Trump.
 	- Cohen:
-		- previously pleaded guilty to making an illegal campaign contribution and served time in prison
-		- made the payment through a shell corporation he set up and funded at a bank in Manhattan
-	- After the election, Trump reimbursed Cohen through a series of monthly checks, first from a Trump trust connected to his business and then from Trump’s bank account.
-	- Each check was processed by the Trump Organization and the records produced were false.
-	
-- Catch and kill scheme: [[1](https://www.politifact.com/article/2023/apr/05/trumps-indictment-explained-falsifying-business-re/?utm_source=chatgpt.com)]
-	- The National Enquirer tabloid worked with Trump to keep "damaging" stories about Trump from being published before the 2016 presidential election
-	- American Media, the company that owned the National Enquirer, said in a non-prosecution agreement that it paid a source of a story to ensure that the source "did not publicize damaging allegations" about Trump before the election that might swing the outcome.
-	- In August 2015, two months after Trump announced his candidacy, Trump met with Cohen and the American Media CEO (David Pecker) at Trump Tower.
-		- Pecker agreed to watch for negative stories about Trump and alert Cohen before publishing.
-	- In summer of 2017, Trump "invited the (American Media) CEO to the White House for a dinner to thank him for his help during the campaign,"
-	- Stories:
-		- In fall 2015, American Media agreed to pay $30,000 for a story, peddled by a former Trump Tower doorman, that alleged Trump had fathered a child out of wedlock.
-			- The company later learned the story was false.
+		1. Previously pleaded guilty to making an illegal campaign contribution and served time in prison
+		2. Made the payment through a shell corporation he set up and funded at a bank in Manhattan
+### Reimbursing Cohen
+- After the election, Trump reimbursed Cohen through a series of monthly checks, first from a Trump trust connected to his business and then from Trump’s bank account.
+- Each check was processed by the Trump Organization and the records produced were false.
+### Catch and kill scheme
+- The National Enquirer tabloid [worked with Trump](https://www.politifact.com/article/2023/apr/05/trumps-indictment-explained-falsifying-business-re) to keep "damaging" stories about Trump from being published before the 2016 presidential election
+- American Media, the company that owned the National Enquirer, said in a non-prosecution agreement that it paid a source of a story to ensure that the source "did not publicize damaging allegations" about Trump before the election that might swing the outcome.
+- In August 2015, two months after Trump announced his candidacy, Trump met with Cohen and the American Media CEO (David Pecker) at Trump Tower -> Pecker agreed to watch for negative stories about Trump and alert Cohen before publishing.
+- In summer of 2017, Trump "invited the (American Media) CEO to the White House for a dinner to thank him for his help during the campaign,"
+- **Stories:**
+	- In fall 2015, American Media agreed to pay $30,000 for a story, peddled by a former Trump Tower doorman, that alleged Trump had fathered a child out of wedlock (company later learned the story was false).
 	- In June 2016, the editor-in-chief of the National Enquirer and American Media’s chief content officer contacted Cohen about an unnamed woman, believed to be McDougal, who said she had a sexual relationship with Trump. American Media paid the woman $150,000 for her silence and for two cover features about her.
 		- In a September 2016 conversation captured on audio, Trump and Cohen discussed how to obtain the rights to the unnamed woman’s account from American Media and reimburse American Media for its payment.
 		- On the recording, Trump asked, "So what do we got to pay for this? One fifty?" and suggested paying by cash. Trump mentioned payment by check and Cohen created a shell company and later paid the woman $125,000.
+### Criminal case
 - Each of the 34 counts represents a check, invoice, and ledger entry that was falsified and that the grand jury found to have contained a "critical false statement" related to the payments.
 - Prosecutors alleged Trump and others made the false business entries with the intent of committing, aiding, or concealing election law crimes.
 	- New York law makes it a crime to influence an election to public offense by unlawful means.
 	- Trump's lawyer made the hush-money payments to keep Stormy Daniels quiet and increase Trump's chances of winning the 2016 presidential election.
-- Penalties:
-	- Falsifying business records is a Class A misdemeanor in New York
-	- The crime becomes a felony if the defendant made the false statements (or omissions) with the intent to commit, conceal, or aid another crime.
-	- In that situation, the crime becomes a Class E felony with a possible penalty of one to four years in prison.
-- Timeline:
-	- Investigation opened:
-		- January 2018: SDNY DOJ opens criminal investigation into hush money payments involving Michael Cohen [cite]
-		- August 21, 2018: Michael Cohen pleads guilty and directly implicates Trump [cite]
-		- February–March 2019: Manhattan District Attorney's Office under DA Cyrus Vance Jr. begins investigating Trump-related financial matters, including the hush money payments (state level case) [cite]
-		- January 1, 2022: Bragg inherits the ongoing investigation, refocuses and narrows the case specifically on the hush money / falsified business records angle
-	- Charged: March 30, 2023
-		- Indictment: [https://www.manhattanda.org/wp-content/uploads/2023/04/Donald-J.-Trump-Indictment.pdf](https://www.manhattanda.org/wp-content/uploads/2023/04/Donald-J.-Trump-Indictment.pdf)
-		- Statement of facts: [https://manhattanda.org/wp-content/uploads/2023/04/2023-04-04-SOF.pdf](https://manhattanda.org/wp-content/uploads/2023/04/2023-04-04-SOF.pdf)
-	- Arraigned: April 4, 2023
-	- Bragg says the "other law" making it a felony was New York Election Law § 17-152 (conspiracy to promote a candidacy by unlawful means) [[1](https://www.factcheck.org/2023/04/whats-in-trumps-indictment/?utm_source=chatgpt.com)]
-		- The unlawful means were: campaign-finance violations, tax-related conduct, and false business records.
-	- Trial: April–May 2024
-		- Gag order (March 26, 2024): Trump can't talk about witnesses, prosecutors (except Bragg), court staff + families, jurors. Could still criticize Merchan and Bragg. [cite]
-		- Trump attacks Merchan and his daughter (March 27-31, 2024): daughter was a political consultant [cite]
-		- Merchan expands gag (April 1, 2024): prohibits attacks on Merchan's and Bragg's families due to harassment concerns
-		- Trump’s lawyers file for Merchan’s recusal again (April 2, 2024): Merchan refuses [cite]
-		- Trump's emergency appeal to delay trial, end gag, and venue change (April 8, 2024): denied by NY judge [cite]
-		- Another appellate effort to halt the trial/gag (April 9, 2024): Appellate Judge Cynthia Kern denied Trump’s request [cite]
-		- Trial starts (April 15, 2026): [cite]
-		- Merchan held hearings on alleged violations of gag order (April 23-30, 2024): Merchan gives Trump $9,000 fine, ordered removal of offending posts/comments [cite]
-		- Additional contempt ruling (May 6, 2024): additional $1,000 fine [cite]
-	- Convicted: May 30, 2024
-		- Gag order partially lifted (June 25, 2024): removed trial witnesses + jurors since trial was done [cite]
-		- New York appellate panel rejected Trump’s effort to eliminate the remaining restrictions (August 1, 2024) [cite]
-	- Sentenced: January 10, 2025
-		- Merchan [denied](https://www.nycourts.gov/LegacyPDFs/press/PDFs/CPL330.30Dec.pdf) the Trump's motion to toss out the verdict in December 2024.
-		- Trump took the issue all the way up to the U.S. Supreme Court, asking the Court to stop his sentencing but was denied in a 5-4 decision [cite]
-		- Judge Merchan sentenced Trump to an unconditional discharge, meaning his felony convictions still stand but Trump received no incarceration, fines, or probation. [[1](https://www.nolo.com/news/understanding-the-criminal-case-against-former-president-donald-trump.html?utm_source=chatgpt.com)]
-	- Convictions:
-		- 34 counts of falsifying business records in the first degree
-		- Each count corresponded to a separate falsified entry (invoices, ledger entries, checks)
-		- Related to hush-money payments to Stormy Daniels to conceal information from voters during the 2016 election
+### Penalties
+- Falsifying business records is a Class A misdemeanor in New York
+- The crime becomes a felony if the defendant made the false statements (or omissions) with the intent to commit, conceal, or aid another crime.
+- In that situation, the crime becomes a Class E felony with a possible penalty of one to four years in prison.
+
+## Timeline:
+### Investigation (January 2018 - March 2023)
+- January 2018: SDNY DOJ opens criminal investigation into hush money payments involving Michael Cohen [cite]
+- August 21, 2018: Michael Cohen pleads guilty and directly implicates Trump [cite]
+- February–March 2019: Manhattan District Attorney's Office under DA Cyrus Vance Jr. begins investigating Trump-related financial matters, including the hush money payments (state level case) [cite]
+- January 1, 2022: Bragg inherits the ongoing investigation, refocuses and narrows the case specifically on the hush money / falsified business records angle
+### Charged: March 30, 2023
+- [Indictment](https://www.manhattanda.org/wp-content/uploads/2023/04/Donald-J.-Trump-Indictment.pdf)
+- [Statement of facts](https://manhattanda.org/wp-content/uploads/2023/04/2023-04-04-SOF.pdf)
+### Arraigned: April 4, 2023
+- Bragg [says](https://www.factcheck.org/2023/04/whats-in-trumps-indictment/) the "other law" making it a felony was New York Election Law § 17-152 (conspiracy to promote a candidacy by unlawful means)
+	- The unlawful means were: campaign-finance violations, tax-related conduct, and false business records.
+### Trial: April–May 2024
+- Gag order (March 26, 2024): Trump can't talk about witnesses, prosecutors (except Bragg), court staff + families, jurors. Could still criticize Merchan and Bragg. [cite]
+- Trump attacks Merchan and his daughter (March 27-31, 2024): daughter was a political consultant [cite]
+- Merchan expands gag (April 1, 2024): prohibits attacks on Merchan's and Bragg's families due to harassment concerns
+- Trump’s lawyers file for Merchan’s recusal again (April 2, 2024): Merchan refuses [cite]
+- Trump's emergency appeal to delay trial, end gag, and venue change (April 8, 2024): denied by NY judge [cite]
+- Another appellate effort to halt the trial/gag (April 9, 2024): Appellate Judge Cynthia Kern denied Trump’s request [cite]
+- Trial starts (April 15, 2024): [cite]
+- Merchan held hearings on alleged violations of gag order (April 23-30, 2024): Merchan gives Trump $9,000 fine, ordered removal of offending posts/comments [cite]
+- Additional contempt ruling (May 6, 2024): additional $1,000 fine [cite]
+### Convicted: May 30, 2024
+- Gag order partially lifted (June 25, 2024): removed trial witnesses + jurors since trial was done [cite]
+- New York appellate panel rejected Trump’s effort to eliminate the remaining restrictions (August 1, 2024) [cite]
+### Sentenced: January 10, 2025
+- Merchan [denied](https://www.nycourts.gov/LegacyPDFs/press/PDFs/CPL330.30Dec.pdf) the Trump's motion to toss out the verdict in December 2024.
+- Trump took the issue all the way up to the U.S. Supreme Court, asking the Court to stop his sentencing but was denied in a 5-4 decision [cite]
+- Judge Merchan sentenced Trump to an [unconditional discharge](https://www.nolo.com/news/understanding-the-criminal-case-against-former-president-donald-trump.html), meaning his felony convictions still stand but Trump received no incarceration, fines, or probation.
 ## Alvin Bragg
 - Timeline
 	- February–March 2019: Manhattan District Attorney's Office under DA Cyrus Vance Jr. begins investigating Trump-related financial matters, including the hush money payments (state level case) [cite]

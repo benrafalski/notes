@@ -225,13 +225,18 @@ Congress created the Continuum of Care program in 1987 to provide resources for 
 	- [December 19, 2025](https://www.reuters.com/world/us-judge-blocks-trump-administration-from-altering-homelessness-funding-2025-12-19/): Judge Mary McElroy in Providence issues preliminary injunction blocking Trump's HUD from implementing new homelessness grant conditions. 
 	- [September 16, 2026](https://www.reuters.com/legal/government/trump-administration-can-proceed-with-homelessness-program-overhaul-us-court-2026-09-16/): Boston-based 1st US Circuit Court of Appeals put on hold McElroy's injunction, saying Trump was likely to win appeal.
 	- [November 20](https://www.reuters.com/legal/government/us-judge-rejects-trump-administrations-homelessness-program-revamp-2026-11-20/): Judge McElroy rules Trump unlawfully attempted to overhaul the program, but on different grounds under a renewed lawsuit (focused on HUD's plan to set aside $1.3 billion).
-## New York highway funds
-In ​April 2026, USDOT withheld $73.5 million in highway funding from New York ‌over the state's refusal to revoke some commercial driver licenses issued to foreign drivers, citing an audit that found New York had ​been routinely issuing commercial driver licenses to foreign drivers illegally.
-### Lawsuit
+## Highway funds
+ In January 2026, USDOT told California was not in compliance with federal regulations on truck driver license issued to non citizens (claimed audit showed 25% of commercial truck drivers were non-US residents) and that the department was withholding 4% of the state's federal highway funds ($31 million). In ​April 2026, USDOT withheld $73.5 million in highway funding from New York ‌over the state's refusal to revoke some commercial driver licenses issued to foreign drivers, citing an audit that found New York had ​been routinely issuing commercial driver licenses to foreign drivers illegally.
+### Lawsuit New York
 - Case:
 - Judge: 
 - Timeline 
 	- [November 13, 2026](https://www.reuters.com/world/trump-cannot-withhold-highway-funding-new-york-court-says-2026-11-13/): Second US Circuit Court of Appeals rules against USDOT for withholding New York funding for highway.
+### Lawsuit California
+- Case:
+- Judge: 
+- Timeline
+	- [December 11, 2026](https://www.reuters.com/legal/government/court-says-us-improperly-withheld-california-highway-funding-2026-12-11/): US Court of Appeals for District of Columbia Circuit ruled that California did not violate any federal regulation and that the Trump administration improperly withheld their highway funds.
 ## Counter Terrorism Funding
 - On [September 30, 2025](https://www.reuters.com/world/us/judge-blocks-trump-cutting-counterterrorism-funds-democratic-led-states-2025-09-30/), U.S. District Judge Mary S. McElroy temporarily blocked Trump from cutting $233M in counterterrorism funds to 11 Democratic states after they sued over "slapdash" funding cuts made just before fiscal year end.
 - On [October 3](https://www.reuters.com/legal/government/trump-says-he-reversed-187-million-cut-new-yorks-security-funds-2025-10-03/), Trump reversed $187 million of the cuts that were intended for New York.
