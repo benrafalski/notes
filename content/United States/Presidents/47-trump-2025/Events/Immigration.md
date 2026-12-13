@@ -559,5 +559,15 @@ In December 2026, ICE shot a man in San Antonio, Texas, leaving him hospitalized
 In October 2026 the Trump administration announced $25 million whistleblower program to reward tipsters who under uncover fraud in US government programs. The DOJ said it would award 10,000 to $30,000 for tips leading to criminal charges. At the announcement ceremony, Trump gave Youtuber [Nick Shirley](https://www.reuters.com/legal/government/trump-promises-cash-fraud-tips-he-awards-right-wing-youtuber-2026-10-20/) the first cash prize of $10,000.
 ## Sham Marriages
 - 
+# Immigrants and Benefits
+## Mixed-status HUD grants
+In November 2026, HUD adopted a rule requiring every family member residing in a subsidized housing unit to be AUS citizen or have eligible immigration status. They estimated that nearly 80,000 people living in mixed-status households would be affected.
+### Lawsuit
+- Case
+- Judge: US District Judge Brian Murphy in Boston (Biden appointee)
+- Timeline
+	- [December 11, 2026](https://www.reuters.com/world/us-judge-blocks-trump-rule-ending-housing-aid-mixed-immigration-status-families-2026-12-12/): Judge Murphy blocks HUD rule from taking effect, saying the 1980 Housing and Community Development Act unambiguously authorizes financial assistance for mixed-status families.
+
+
 # End
 
