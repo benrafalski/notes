@@ -488,3 +488,6 @@
 	- [Summary](https://www.reuters.com/legal/government/us-senate-democrats-seek-swift-move-force-release-more-epstein-files-2026-12-02/): 
 		- Would allow state attorneys general, Epstein victims and members of Congress to challenge DOJ decisions to withhold records. Would also ​give Epstein victims the right to obtain ​full, unredacted records concerning themselves or the ⁠harm they suffered, including certain FBI reports. 
 		- Republican Representative Thomas Massie of Kentucky says the Justice Department unlawfully withheld some 3 million files and heavily redacted many it released. 
+	- **Veto**: however, hours before the bill was set to take effect Trump vetoed the bill sending it back to Congress, claiming it would release sensitive information about victims and calling it unconstitutional. [^1]
+
+[^1]: https://www.reuters.com/legal/government/congress-races-override-epstein-veto-unusual-rebuke-trump-2026-12-17/

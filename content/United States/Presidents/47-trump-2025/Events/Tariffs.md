@@ -45,3 +45,9 @@ In September 2026, the [US effectively banned Canadian alcoholic beverages, moto
 
 ## Canada Shifts to other Countries
 - **EU Associate Member** ([September 18, 2026](https://www.reuters.com/world/canada-eu-face-limits-relationship-after-symbolic-eu-overture-carney-2026-09-18/)): Carney secured this week an offer to become the European Union's first associate member, a mostly symbolic ​victory in his campaign to demonstrate Canada can flourish while decreasing its reliance on the United States.
+
+
+# G20 2026
+In December 2026, Trump held the G20 summit at his personal Doral golf resort, raising questions over if he was profiting from the summit. Key takeaways include Trump inviting Putin, which angered Europe, while not inviting Zelensky. Trump said he didn't invite Zelensky because Ukraine's not part of the G20 despite inviting other countries that are not part of the G20 like Kazakhstan. Trump also moved away from the collective action approach to trade that the G20 used in the past and instead focused on bilateral deals, signing separate trade agreements with Vietnam and India, though the deals were not yet final. The summit also focused on the risk of AI, though no progress was made with Trump continuing to insist that it be called "super intelligence". [^1]
+
+[^1]: https://www.reuters.com/world/china/gold-golf-grilling-putin-takeaways-trumps-g20-summit-florida-2026-12-14/

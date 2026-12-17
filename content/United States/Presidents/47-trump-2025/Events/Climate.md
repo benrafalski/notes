@@ -31,30 +31,13 @@
 - [June 8](https://www.reuters.com/legal/litigation/us-judge-scraps-trump-policy-restricting-wind-solar-tax-breaks-2026-06-08/): Judge Colleen Kollar-Kotelly of U.S. District Court for the District of Columbia rules against IRS policy that made it harder for wind and solar energy projects to claim federal tax subsidies.
 - [Dec 7](https://www.reuters.com/legal/government/pentagon-moves-forward-33-wind-farm-agreements-it-had-held-up-2026-12-07/): Pentagon endorses 33 agreements with wind farms that project owners said they had been waiting a year or ​more for. In August, U.S. District [Judge Karin Immergut](https://www.reuters.com/legal/litigation/us-judge-orders-pentagon-lift-wind-project-freeze-2026-08-06/) in Portland, Oregon ordered the admin to restart hundreds of frozen wind ​reviews, but the industry said in an October motion that the projects remained stalled.
 
-<li><u>EPA</u>
-          In February 2025, Trump signed an EO to establish the "National Energy Dominance Council" upon which he assigned the DOJ to assist the EPA in rescinding $20 billion in grants awarded under Biden for climate and clean energy projects.
-          In connection with this, Trump asked the head of the criminal division at the AG's office, Denise Cheung, to open a criminal grand-jury investigation for wire fraud and conspiracy into one of these contracts awarded under Biden.
-          Cheung refused to open the investigation, citing lack of evidence, upon which she was ordered instead to pursue an asset seizure to prevent the recipient of the contract from getting funding.
-          Cheung consulted with the FBI before deciding to recommend a "30-day administrative freeze on certain assets," which the Trump admin told her was no adequate and again demanded a full freeze and asked her to resign.
-          On February 18, Cheung announced her resignation after 24 years with the DOJ. 
-          <sup>
-            <a href="https://www.washingtonpost.com/investigations/2025/02/18/federal-prosecutor-dc-resigns/" target="_blank">[1]</a>
-            <a href="https://www.reuters.com/world/us/senior-us-prosecutor-resigns-citing-demands-open-probe-into-biden-era-contract-2025-02-18/" target="_blank">[2]</a>
-          </sup>
-          On March 18, US District Judge Tanya Chutkan issued a TRO on the EPA's termination of three environmental nonprofit groups' grant agreements (the ones Cheung was assigned to look into) and barring Citibank from dispersing grant funding held at the bank in their accounts. 
-          Chutkan said that the EPA had asserted substantial fraud, waste, and abuse with the contracts but only provided vague assertions to back up that claim. 
-          The grants were terminated as part of Zeldin's campaign to claw back money from the Greenhouse Gas Reduction Fund, part of the Inflation Reduction Act, aimed at curbing pollution.
-          The three groups are Climate United, Coalition for Green Capital and Power Forward Communities.
-          <sup><a href="https://www.reuters.com/legal/us-judge-blocks-trumps-epa-clawing-back-climate-grants-2025-03-19/" target="_blank">[2]</a></sup>
-          On September 2, U.S. Court of Appeals for the District of Columbia Circuit ruled 2-1 to overturn Chutkan's ruling, allowing Trump to move forward with terminating more than $16 billion in grants awarded to the non-profits.
-          In their ruling, the court said Judge Chutkan lacked jurisdiction to hear the case brought by five of eight of the non-profits
-          <sup><a href="https://www.reuters.com/legal/litigation/us-appeals-court-allows-trumps-epa-nix-climate-grants-2025-09-02/" target="_blank">[4]</a></sup>
-          November 25: EPA announces $3 billion in new funding to reduce lead in drinking water.
-          EPA said updated data shows there are an estimated 4 million lead service lines in the U.S., down from 9 million previously estimated.
-          <sup><a href="https://www.reuters.com/legal/litigation/epa-provide-3-billion-us-states-reduce-lead-drinking-water-2025-11-25/" target="_blank">[5]</a></sup>
-          February 5, 2026: Just 16 DOJ complaints were filed in civil court on behalf of the EPA during Trump's first year in office, down 76% from Biden's first year, down 81% from the Trump 1.0's first year, and down 87% from the Obama 2.0's first year.
-          <sup><a href="https://www.reuters.com/legal/litigation/us-environmental-enforcement-by-trumps-epa-drops-record-low-2026-02-05/" target="_blank">[6]</a></sup>
-        </li>
+# EPA
+- In February 2025, Trump signed an EO to establish the "National Energy Dominance Council" upon which he assigned the DOJ to assist the EPA in rescinding $20 billion in grants awarded under Biden for climate and clean energy projects. In connection with this, Trump asked the head of the criminal division at the AG's office, Denise Cheung, to open a criminal grand-jury investigation for wire fraud and conspiracy into one of these contracts awarded under Biden. Cheung refused to open the investigation, citing lack of evidence, upon which she was ordered instead to pursue an asset seizure to prevent the recipient of the contract from getting funding. Cheung consulted with the FBI before deciding to recommend a "30-day administrative freeze on certain assets," which the Trump admin told her was no adequate and again demanded a full freeze and asked her to resign. [^1]
+- On February 18, Cheung announced her resignation after 24 years with the DOJ. [^2]
+- On March 18, US District Judge Tanya Chutkan issued a TRO on the EPA's termination of three environmental nonprofit groups' grant agreements (the ones Cheung was assigned to look into) and barring Citibank from dispersing grant funding held at the bank in their accounts. Chutkan said that the EPA had asserted substantial fraud, waste, and abuse with the contracts but only provided vague assertions to back up that claim. The grants were terminated as part of Zeldin's campaign to claw back money from the Greenhouse Gas Reduction Fund, part of the Inflation Reduction Act, aimed at curbing pollution. The three groups are Climate United, Coalition for Green Capital and Power Forward Communities. [^3]
+- On September 2, U.S. Court of Appeals for the District of Columbia Circuit ruled 2-1 to overturn Chutkan's ruling, allowing Trump to move forward with terminating more than $16 billion in grants awarded to the non-profits. In their ruling, the court said Judge Chutkan lacked jurisdiction to hear the case brought by five of eight of the non-profits [^4]
+- November 25: EPA announces $3 billion in new funding to reduce lead in drinking water. EPA said updated data shows there are an estimated 4 million lead service lines in the U.S., down from 9 million previously estimated. [^5]
+- February 5, 2026: Just 16 DOJ complaints were filed in civil court on behalf of the EPA during Trump's first year in office, down 76% from Biden's first year, down 81% from the Trump 1.0's first year, and down 87% from the Obama 2.0's first year. [^6]
 # Electric Vehicles
 - In [June 2025](https://www.reuters.com/legal/government/judge-blocks-trump-administration-withholding-funds-ev-charger-infrastructure-2025-06-25/), US District Judge Tana Lin in Seattle issued a TRO, blocking Trump from withholding funds awarded under Biden to 14 states for EV charger infrastructure.
 - In July, Trump signed the Big Beautiful Bill that ended the $7,500 tax credits for buying or leasing new electric vehicles on [September 30](https://www.reuters.com/sustainability/climate-energy/us-ending-electric-vehicle-carpool-lane-access-program-2025-09-10/), as well as a $4,000 used EV credit. In September, the federal government began barring states from allowing electric vehicles and other clean cars to use carpool lanes without meeting vehicle occupancy requirements starting October 1.
@@ -108,3 +91,15 @@
 - [June 24, 2026](https://www.reuters.com/legal/litigation/justice-department-says-chemours-agreed-450-million-settlement-agreement-2026-06-24/): Chemours Company agreed to a $450 million settlement with DOJ over the release of "forever chemicals" in West Virginia, North Carolina and New Jersey.
 # Utah National Monuments
 - [July 13, 2026](https://www.reuters.com/world/us/trump-slashes-size-two-utah-national-monuments-2026-07-13/): Trump signs two proclamations, slashing the size of two national monuments in southern Utah by more than 90% to allow for grazing, motorized recreation, logging and other resource development in the region. The Bears Ears National Monument was cut to 121,100 acres from 1.36 million acres, and the Grand Staircase-Escalante National Monument was cut to 181,500 acres from 1.87 million acres.
+
+[^1]: https://www.washingtonpost.com/investigations/2025/02/18/federal-prosecutor-dc-resigns/
+
+[^2]: https://www.reuters.com/world/us/senior-us-prosecutor-resigns-citing-demands-open-probe-into-biden-era-contract-2025-02-18/
+
+[^3]: https://www.reuters.com/legal/us-judge-blocks-trumps-epa-clawing-back-climate-grants-2025-03-19/
+
+[^4]: https://www.reuters.com/legal/litigation/us-appeals-court-allows-trumps-epa-nix-climate-grants-2025-09-02/
+
+[^5]: https://www.reuters.com/legal/litigation/epa-provide-3-billion-us-states-reduce-lead-drinking-water-2025-11-25/
+
+[^6]: https://www.reuters.com/legal/litigation/us-environmental-enforcement-by-trumps-epa-drops-record-low-2026-02-05/
