@@ -552,7 +552,8 @@ January 24: 8th U.S. Circuit Court of Appeals rejects DOJ bid to charge five mor
 
 # ICE Shootings
 ## Austin Shooting
-- September 2026: ICE shoots man, Wilber Rafael Garces Perez, in torso, seriously wounding him. Law enforcement said Perez is ​an undocumented immigrant from Venezuela. Perez was detained in an ICE facility following the shooting with a [bullet still in his back](https://www.reuters.com/world/man-shot-by-ice-agents-texas-says-he-is-detention-with-bullet-back-2026-09-22/). The DOJ later [charged Perez](https://www.reuters.com/legal/government/justice-department-charges-venezuelan-man-shot-by-ice-officer-austin-2026-09-29/) with assaulting, resisting, interfering, and impeding a federal officer.
+- September 2026: ICE shoots man, Wilber Rafael Garces Perez, in torso, seriously wounding him. Law enforcement said Perez is ​an undocumented immigrant from Venezuela. Perez was detained in an ICE facility following the shooting with a bullet still in his back. [^5] The DOJ later charged Perez with assaulting, resisting, interfering, and impeding a federal officer. [^4]
+- December 2026: Garces Perez plead guilty in federal court to simple assault on a federal officer. Garces Perez was initially charged with a felony, but pleaded guilty to a misdemeanor under a plea agreement. [^3]
 ## New York Shooting
 - October 2026: ICE agents shoot Dominican man, Oscar Belgal, in New York, while his child was in the car. DHS head Markwayne Mullin later [defended the shooting](https://www.reuters.com/legal/government/ice-officials-defend-shooting-new-york-man-attack-sanctuary-policies-2026-10-09/) saying the man refused to exit his car when approached by ICE. ICE also said Belgal accelerated his car and struck two ICE vehicles and appeared ​to be "going towards officers" when they began shooting. Belgal is a Dominican who is in the country illegally and had previously evaded an effort by ICE agents to apprehend him in September, according to US officials. He pleaded guilty last year to fourth-degree grand larceny for stealing something from another person, leading ​to a sentence of five years on ​probation.
 
@@ -580,3 +581,9 @@ In November 2026, HUD adopted a rule requiring every family member residing in a
 [^1]: https://www.reuters.com/legal/government/us-asks-secretive-terrorism-court-deport-iraqi-man-accused-al-qaeda-ties-2026-12-15/
 
 [^2]: https://www.reuters.com/world/us/us-border-patrol-agent-charged-with-murder-alex-pretti-killing-2026-12-15/
+
+[^3]: https://www.reuters.com/legal/government/venezuelan-man-shot-during-ice-encounter-texas-pleads-guilty-simple-assault-2026-12-16/
+
+[^4]: https://www.reuters.com/legal/government/justice-department-charges-venezuelan-man-shot-by-ice-officer-austin-2026-09-29/
+
+[^5]: https://www.reuters.com/world/man-shot-by-ice-agents-texas-says-he-is-detention-with-bullet-back-2026-09-22/
