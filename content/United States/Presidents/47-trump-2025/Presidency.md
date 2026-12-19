@@ -54,13 +54,13 @@ Served as ​the U.S. attorney for the Southern District of New York during Trum
 - Bipartisan American Affordability and Jobs Act
 	- Senate: 62-33
 	- House: 249-176
-	- [Summary](https://www.reuters.com/legal/litigation/us-house-vote-sweeping-energy-infrastructure-permitting-bill-2026-12-01/): 
+	- Summary [^2]
 		- Speed project approvals, expand transmission, shift grid costs to data centers by overhauling federal permitting by setting ​a two-year target for major environmental reviews, requiring agencies to coordinate approvals and imposing new deadlines on government decisions ​
 		- Democratic leaders urged members to vote against the bill, arguing it weakened environmental review and tribal sovereignty while failing to guarantee approval of clean-energy projects. Democrats were divided over two core constituencies: labor unions, which backed the bill as a source of jobs and infrastructure investment, and environmental and tribal groups that ​opposed provisions they said would weaken longstanding safeguards for public lands, wildlife and cultural resources.
-- ??
+- Rotorcraft Operations Transparency and Oversight Reform (ROTOR) Act
 	- Senate: unanimous consent
 	- House: 413-9
-	- Summary: [^1]
+	- Summary [^1]
 		- Follows lobbying by relatives of 67 people killed in The Reagan Airport midair collision in 2025.
 		- Will require planes to be equipped with technology showing nearby aircraft (Automatic Dependent Surveillance-Broadcast system, or ADS-B).
 ## Senate
@@ -77,3 +77,5 @@ Served as ​the U.S. attorney for the Southern District of New York during Trum
 - Banning [[Weaponization of Government#CNN, MS NOW, Politico Ban|CNN, MS NOW, Politico]]
 
 [^1]: https://www.reuters.com/world/us-lawmakers-set-vote-wednesday-aviation-safety-legislation-2026-12-16/
+
+[^2]: https://www.reuters.com/legal/litigation/us-house-vote-sweeping-energy-infrastructure-permitting-bill-2026-12-01/
