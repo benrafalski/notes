@@ -5,6 +5,8 @@
 - A few days later, U.S. Supreme Court justice [Kavanaugh declined](https://www.reuters.com/world/us-supreme-court-wont-reinstate-republican-drawn-congressional-map-missouri-2026-09-08/) to reinstate the Republican-drawn congressional map in an emergency ruling, even despite Chief U.S. District Judge Stephen Clark acting in a separate case ruling in favor of a TRO that the reconfigured boundaries must be used. However, the Supreme Court also later [blocked Judge Clark's ruling](https://www.reuters.com/world/us-supreme-court-blocks-republican-drawn-congressional-map-missouri-2026-09-10/) as well.
 - On September 21, the St. Louis, Missouri-based 8th US Circuit [Court of Appeals ruled in favor](https://www.reuters.com/legal/government/us-appeals-court-backs-missouris-republican-drawn-congressional-map-sets-up-2026-09-21/) of the Republican drawn map (upholding Clark's ruling). However, on September 25, the Supreme Court for a [third time](https://www.reuters.com/world/us-supreme-court-bars-republican-drawn-map-missouri-third-time-2026-09-25/) ruled unanimously to strike down the map
 
+## Alabama
+- In December 2026, the Supreme Court allowed Alabama Republicans disputed congressional to take effect, vacating a lower court's decision. [^1]
 # Mail-in Voting
 ## USPS Order
 - EO: orders USPS to refuse ballot delivery if states withheld eligible voter lists.
@@ -92,3 +94,4 @@ In October 2026, ahead of the midterms the Trump DOJ [sued](https://storage.cour
 
 
 
+[^1]: https://www.reuters.com/world/us-supreme-court-throws-out-ruling-against-alabama-republicans-voting-map-fight-2026-12-16/

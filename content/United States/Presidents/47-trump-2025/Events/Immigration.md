@@ -1,5 +1,6 @@
 # Overview
 - **"Worst of the worst"**: in 2026, ICE arrests soared but deportations remained stable due to them targeting a growing number of people [with no criminal conviction](https://www.reuters.com/legal/government/ice-arrests-keep-soaring-heres-why-they-are-not-leading-more-deportations-2026-09-14/) or ​charge and without deportation orders (many had pending asylum or other legal claims). In July, people with criminal convictions accounted for less than a quarter of arrests compared to being 60% in December 2024.  In the first 18 months of Trump's presidency he oversaw [980,000 deportations](https://www.reuters.com/legal/government/trump-administration-oversaw-980000-deportations-during-first-18-months-2026-10-22/), with only 20% of those deportations involving individuals with a criminal conviction and of immigrants with two or more years of residence, 71% did not have a criminal conviction.
+- **Net migration loss**: US population grew 0.15% between mid-2025 and mid-2026 with 17 states and District of Columbia losing population in 2026 (previous negative net migration came in 1954). [^6]
 
 
 # Refugees
@@ -587,3 +588,5 @@ In November 2026, HUD adopted a rule requiring every family member residing in a
 [^4]: https://www.reuters.com/legal/government/justice-department-charges-venezuelan-man-shot-by-ice-officer-austin-2026-09-29/
 
 [^5]: https://www.reuters.com/world/man-shot-by-ice-agents-texas-says-he-is-detention-with-bullet-back-2026-09-22/
+
+[^6]: https://www.reuters.com/world/us/us-records-first-net-migration-loss-more-than-70-years-census-bureau-says-2026-12-17/

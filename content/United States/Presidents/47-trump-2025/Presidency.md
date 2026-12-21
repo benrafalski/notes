@@ -51,18 +51,29 @@ Served as ​the U.S. attorney for the Southern District of New York during Trum
 
 
 # Congress
-- Bipartisan American Affordability and Jobs Act
-	- Senate: 62-33
-	- House: 249-176
-	- Summary [^2]
-		- Speed project approvals, expand transmission, shift grid costs to data centers by overhauling federal permitting by setting ​a two-year target for major environmental reviews, requiring agencies to coordinate approvals and imposing new deadlines on government decisions ​
-		- Democratic leaders urged members to vote against the bill, arguing it weakened environmental review and tribal sovereignty while failing to guarantee approval of clean-energy projects. Democrats were divided over two core constituencies: labor unions, which backed the bill as a source of jobs and infrastructure investment, and environmental and tribal groups that ​opposed provisions they said would weaken longstanding safeguards for public lands, wildlife and cultural resources.
-- Rotorcraft Operations Transparency and Oversight Reform (ROTOR) Act
-	- Senate: unanimous consent
-	- House: 413-9
-	- Summary [^1]
-		- Follows lobbying by relatives of 67 people killed in The Reagan Airport midair collision in 2025.
-		- Will require planes to be equipped with technology showing nearby aircraft (Automatic Dependent Surveillance-Broadcast system, or ADS-B).
+## Legislation
+### FISA Section 702
+- April 16, 2026: House and Senate pass bill to extend FISA Section 702 government spy powers for two weeks, after Republicans pushed for a longer five-year extension, which was not approved. Trump called upon Republican lawmakers to extend the law that allows American spy agencies to surveil foreigners abroad using data drawn from U.S. digital infrastructure before the authorization expired. [^4]
+- April 29-30: Congress passes 45 day extension to FISA Section 702. [^5][^6]
+- June 11: US Congress rejects short-term FISA extension as expiration set in 24 hours after standoff over Trump's appointment of Pulte as interim DNI. [^7]
+- June 17: Congress spends another week failing on the FISA extension after Trump doubled down on keeping Pulte as interim DNI and demanded his voter ID bill, the SAVE America Act, be attached to the FISA renewal. [^8]
+- 
+### Bipartisan American Affordability and Jobs Act (BAAJA)
+- Senate: 62-33; House: 249-176
+- **Date**: December 2026
+- **Summary** [^2]
+	- Speed project approvals, expand transmission, shift grid costs to data centers by overhauling federal permitting by setting ​a two-year target for major environmental reviews, requiring agencies to coordinate approvals and imposing new deadlines on government decisions ​
+	- Democratic leaders urged members to vote against the bill, arguing it weakened environmental review and tribal sovereignty while failing to guarantee approval of clean-energy projects. Democrats were divided over two core constituencies: labor unions, which backed the bill as a source of jobs and infrastructure investment, and environmental and tribal groups that ​opposed provisions they said would weaken longstanding safeguards for public lands, wildlife and cultural resources.
+### Rotorcraft Operations Transparency and Oversight Reform (ROTOR) Act
+- Senate: unanimous consent; House: 413-9
+- **Date**: December 2026
+- **Summary** [^1]
+	- Follows lobbying by relatives of 67 people killed in The Reagan Airport midair collision in 2025.
+	- Will require planes to be equipped with technology showing nearby aircraft (Automatic Dependent Surveillance-Broadcast system, or ADS-B).
+### Connected Vehicle Security Act (CVSA)
+- Senate: unanimous consent; House: 405-7
+- **Date**: December 2026
+- **Summary**: bans Chinese cars until ​at least 2042 over national security and job concerns [^3]
 ## Senate
 ## House
 
@@ -79,3 +90,15 @@ Served as ​the U.S. attorney for the Southern District of New York during Trum
 [^1]: https://www.reuters.com/world/us-lawmakers-set-vote-wednesday-aviation-safety-legislation-2026-12-16/
 
 [^2]: https://www.reuters.com/legal/litigation/us-house-vote-sweeping-energy-infrastructure-permitting-bill-2026-12-01/
+
+[^3]: https://www.reuters.com/world/us-house-votes-overwhelmingly-approve-chinese-car-ban-2026-12-17/
+
+[^4]: https://www.reuters.com/world/us-house-republicans-close-extending-surveillance-act-with-small-reforms-2026-04-17/
+
+[^5]: https://www.reuters.com/legal/government/us-house-tees-up-surveillance-law-overnight-passage-after-two-hour-vote-2026-04-29/
+
+[^6]: https://www.reuters.com/legal/litigation/us-congress-passes-45-day-surveillance-law-extension-2026-04-30/
+
+[^7]: https://www.reuters.com/world/us-house-rejects-short-term-fisa-extension-expiration-looms-2026-06-11/
+
+[^8]: https://www.reuters.com/legal/government/trump-blows-up-spy-bill-after-senate-republicans-say-no-voter-id-legislation-2026-06-17/
