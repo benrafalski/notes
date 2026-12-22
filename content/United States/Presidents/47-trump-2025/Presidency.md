@@ -57,7 +57,6 @@ Served as ​the U.S. attorney for the Southern District of New York during Trum
 - April 29-30: Congress passes 45 day extension to FISA Section 702. [^5][^6]
 - June 11: US Congress rejects short-term FISA extension as expiration set in 24 hours after standoff over Trump's appointment of Pulte as interim DNI. [^7]
 - June 17: Congress spends another week failing on the FISA extension after Trump doubled down on keeping Pulte as interim DNI and demanded his voter ID bill, the SAVE America Act, be attached to the FISA renewal. [^8]
-- 
 ### Bipartisan American Affordability and Jobs Act (BAAJA)
 - Senate: 62-33; House: 249-176
 - **Date**: December 2026

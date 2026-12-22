@@ -330,5 +330,8 @@ In July 2026, Chief Judge Stanley Bastian of the federal court in Yakima, Washin
 	- On July 3, the U.S. Court of Appeals in DC [paused](https://www.reuters.com/legal/litigation/us-court-says-trump-can-remove-democrat-labor-board-now-2025-07-03/) Sooknanan's order pending the appeal, saying the law shielding members of the FLRA from being removed at will likely violated Trump's broad powers to control the executive branch.
 - **NLRB member Gwynne Wilcox**: In October 2025 the [Supreme Court denied to hear](https://www.reuters.com/world/us-supreme-court-wont-review-trumps-firing-labor-board-member-2026-10-19/) Wilcox's bid to appeal her ruling after the court previously reversed 1935 Humphrey's Executor precedent in June.
 - **Maurene Comey**: In October 2026 US District Judge Jesse Furman [ruled Trump's firing of Comey was unlawful](https://www.reuters.com/legal/litigation/trump-administrations-firing-prosecutor-maurene-comey-was-unlawful-judge-rules-2026-10-26/) and said centuries of legal precedent affirmed the authority of Congress to place limits ​on the executive branch's ability to remove so-called "inferior officers." The judge granted her request to retroactively reinstate her as a prosecutor through December 2025 so ‌she could get ⁠back pay and qualify for retirement benefits.
+# Planned Parenthood cuts
+- In December 2026, US District Judge Deborah Brodmann ruled the Trump administration legally cut family planning funds to States and providers that opposes his agenda on DEI, transgender issues, and encouraging abstinence and "natural family planning" rather than contraception. [^1]
 # End
 
+[^1]: https://www.reuters.com/legal/government/us-judge-blocks-trump-efforts-restrict-family-planning-funding-2026-12-21/
