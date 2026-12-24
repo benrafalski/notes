@@ -4,6 +4,7 @@
 ## Supreme Court Strike Down
 ### Refunds
 - By August 5, 2026, the Trump admin had [refunded](https://www.reuters.com/legal/government/us-refunds-100-billion-tariffs-struck-down-by-supreme-court-filing-shows-2026-08-05/) about $100 billion from tariffs ruled illegal by the Supreme Court (of the $166 billion collected).
+- In December 2026, Judge Richard Eaton in Manhattan ordered the government to update its electronic refund system and allow access to more importers within 60 days. Could allow smaller importers to recover ​as much as $30 billion in illegally collected tariffs. The system that the government created favored large companies with the resources to file ​the refund applications. As of November 24, customs officials said they had returned $138 billion ​of an estimated $166 billion in illegal tariffs that were collected. [^2]
 
 
 # Beef Tariffs
@@ -46,8 +47,14 @@ In September 2026, the [US effectively banned Canadian alcoholic beverages, moto
 ## Canada Shifts to other Countries
 - **EU Associate Member** ([September 18, 2026](https://www.reuters.com/world/canada-eu-face-limits-relationship-after-symbolic-eu-overture-carney-2026-09-18/)): Carney secured this week an offer to become the European Union's first associate member, a mostly symbolic ​victory in his campaign to demonstrate Canada can flourish while decreasing its reliance on the United States.
 
+# Coal tariffs
+In December 2026, Trump announced a new 100 percent tariff on anthracite coal imports, citing national security concerns tied to domestic steelmaking and increased imports in recent years. Domestic anthracite, a specialty high-carbon coal ‌that ⁠is often converted to fuel steel mill blast furnaces, is only produced in Pennsylvania. [^3]
 
 # G20 2026
 In December 2026, Trump held the G20 summit at his personal Doral golf resort, raising questions over if he was profiting from the summit. Key takeaways include Trump inviting Putin, which angered Europe, while not inviting Zelensky. Trump said he didn't invite Zelensky because Ukraine's not part of the G20 despite inviting other countries that are not part of the G20 like Kazakhstan. Trump also moved away from the collective action approach to trade that the G20 used in the past and instead focused on bilateral deals, signing separate trade agreements with Vietnam and India, though the deals were not yet final. The summit also focused on the risk of AI, though no progress was made with Trump continuing to insist that it be called "super intelligence". [^1]
 
 [^1]: https://www.reuters.com/world/china/gold-golf-grilling-putin-takeaways-trumps-g20-summit-florida-2026-12-14/
+
+[^2]: https://www.reuters.com/legal/government/us-agrees-extend-trump-tariff-refunds-smaller-importers-2026-12-18/
+
+[^3]: https://www.reuters.com/world/us/trump-imposes-100-tariff-us-anthracite-coal-imports-2026-12-21/

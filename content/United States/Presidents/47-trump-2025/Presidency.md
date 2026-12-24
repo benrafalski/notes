@@ -59,20 +59,36 @@ Served as ​the U.S. attorney for the Southern District of New York during Trum
 - June 17: Congress spends another week failing on the FISA extension after Trump doubled down on keeping Pulte as interim DNI and demanded his voter ID bill, the SAVE America Act, be attached to the FISA renewal. [^8]
 ### Bipartisan American Affordability and Jobs Act (BAAJA)
 - Senate: 62-33; House: 249-176
-- **Date**: December 2026
-- **Summary** [^2]
+- **Date:** December 2026
+- **Summary:** [^2]
 	- Speed project approvals, expand transmission, shift grid costs to data centers by overhauling federal permitting by setting ​a two-year target for major environmental reviews, requiring agencies to coordinate approvals and imposing new deadlines on government decisions ​
 	- Democratic leaders urged members to vote against the bill, arguing it weakened environmental review and tribal sovereignty while failing to guarantee approval of clean-energy projects. Democrats were divided over two core constituencies: labor unions, which backed the bill as a source of jobs and infrastructure investment, and environmental and tribal groups that ​opposed provisions they said would weaken longstanding safeguards for public lands, wildlife and cultural resources.
 ### Rotorcraft Operations Transparency and Oversight Reform (ROTOR) Act
 - Senate: unanimous consent; House: 413-9
-- **Date**: December 2026
-- **Summary** [^1]
+- **Date:** December 2026
+- **Summary:** [^1]
 	- Follows lobbying by relatives of 67 people killed in The Reagan Airport midair collision in 2025.
 	- Will require planes to be equipped with technology showing nearby aircraft (Automatic Dependent Surveillance-Broadcast system, or ADS-B).
 ### Connected Vehicle Security Act (CVSA)
 - Senate: unanimous consent; House: 405-7
-- **Date**: December 2026
-- **Summary**: bans Chinese cars until ​at least 2042 over national security and job concerns [^3]
+- **Date:** December 2026
+- **Summary:** bans Chinese cars until ​at least 2042 over national security and job concerns [^3]
+### Protect College Sports Act
+- Senate: 71-27; House: 218-205
+- **Date:** December 2026
+- **Summary:** [^9] 
+	- Limits how much schools can pay athletes via personal brand deals known as "name, image and likeness" (NIL) agreements
+	- Restrict athletes' ability to ​switch schools. 
+	- Caps buyouts for coaches at ​less than one year of average annual base salary,.
+	- Limits how conferences can change their membership
+	- Restrict the share ​of international athletes on a team
+### Farm, Food, and National Security Act
+- Senate: 88-9; House: 376-43
+- **Date:** December 2026
+- **Summary:** [^10]
+	- Sets farm and nutrition policy through fiscal 2031, reauthorizing the ​SNAP (the largest share of spending), while delaying till October 2029 a requirement that states ​share benefit costs.
+	- Strengthens protections against steep drops in crop prices, raises federal farm loan limits, expands trade promotion funding, and allows ​year-round nationwide sales of E15 (15% ethanol blend).
+
 ## Senate
 ## House
 
@@ -101,3 +117,7 @@ Served as ​the U.S. attorney for the Southern District of New York during Trum
 [^7]: https://www.reuters.com/world/us-house-rejects-short-term-fisa-extension-expiration-looms-2026-06-11/
 
 [^8]: https://www.reuters.com/legal/government/trump-blows-up-spy-bill-after-senate-republicans-say-no-voter-id-legislation-2026-06-17/
+
+[^9]: https://www.reuters.com/world/us/us-senate-sends-college-sports-overhaul-trump-2026-12-20/
+
+[^10]: https://www.reuters.com/legal/government/trump-sign-first-farm-bill-since-2018-mar-a-lago-2026-12-23/

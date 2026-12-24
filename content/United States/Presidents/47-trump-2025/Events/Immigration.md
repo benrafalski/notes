@@ -23,6 +23,8 @@ In October 2026, US District Judge Julia Kobick in Boston issued in order [putti
 # ICE Tactics
 ## Detention centers
 - [California City detention center](https://www.reuters.com/legal/government/californias-largest-ice-facility-did-not-provide-adequate-medical-care-monitor-2026-07-28/): court-appointed monitor has found that California's largest ​immigration detention facility did not provide adequate medical care to detainees and violated an ‌earlier court order to do so
+### Guantanamo Bay
+- In December 2026, US District Judge Sparkle Sooknanan (Biden appointee) blocked the DHS from holding migrants detained for deportation at the US Navy base at Guantanamo Bay. Sooknanan ​said US immigration law does not allow for the use of Guantanamo ​as a "general-purpose immigration-detention location" for noncitizens who have deportation orders. ‌[^7]
 ## Militarization
 - [Shock Gloves](https://www.reuters.com/world/us-immigration-agency-plans-buy-electric-shock-gloves-raising-alarm-among-rights-2026-08-13/): AP reports that ICE plans to buy electric shock gloves for officers in the field. ICE granted a $16.7 million contract to buy [​6,000 pairs of electric shock gloves](https://www.reuters.com/world/us-ice-grants-167-million-contract-buy-thousands-electric-shock-gloves-2026-08-28/) soon after the AP report.
 ## Deportations
@@ -552,12 +554,13 @@ January 24: 8th U.S. Circuit Court of Appeals rejects DOJ bid to charge five mor
 
 
 # ICE Shootings
+## Maine & Houston Shootings
+- In July 2026, an ICE agent shot and killed a Colombian born driver in Biddeford, Maine during a traffic stop. His death ​came six days after an ICE agent in Houston shot and ​killed a Mexican-born ⁠man in a traffic stop. Federal officials acknowledged that neither of the men killed were targets of immigration enforcement operations being conducted at the time. The shootings led White House ⁠border czar ​Tom Homan to call for a "temporary pause" in vehicle ​stops by ICE agents as an arrest tactic, but Trump reversed that suspension the next day. The New York Times later reported that the officer involved in the Maine shooting was hired on during Trump's hiring surge and was fast tracked through relaxed vetting, The agent was said to have a hatred for migrants, especially Colombians. In December 2026, the agent in the Maine shooting was fired. [^8]
 ## Austin Shooting
 - September 2026: ICE shoots man, Wilber Rafael Garces Perez, in torso, seriously wounding him. Law enforcement said Perez is ​an undocumented immigrant from Venezuela. Perez was detained in an ICE facility following the shooting with a bullet still in his back. [^5] The DOJ later charged Perez with assaulting, resisting, interfering, and impeding a federal officer. [^4]
 - December 2026: Garces Perez plead guilty in federal court to simple assault on a federal officer. Garces Perez was initially charged with a felony, but pleaded guilty to a misdemeanor under a plea agreement. [^3]
 ## New York Shooting
 - October 2026: ICE agents shoot Dominican man, Oscar Belgal, in New York, while his child was in the car. DHS head Markwayne Mullin later [defended the shooting](https://www.reuters.com/legal/government/ice-officials-defend-shooting-new-york-man-attack-sanctuary-policies-2026-10-09/) saying the man refused to exit his car when approached by ICE. ICE also said Belgal accelerated his car and struck two ICE vehicles and appeared ​to be "going towards officers" when they began shooting. Belgal is a Dominican who is in the country illegally and had previously evaded an effort by ICE agents to apprehend him in September, according to US officials. He pleaded guilty last year to fourth-degree grand larceny for stealing something from another person, leading ​to a sentence of five years on ​probation.
-
 ## San Antonio shooting
 In December 2026, ICE shot a man in San Antonio, Texas, leaving him hospitalized. ICE was pursuing the man, [Jose Marcos Izaguirre](https://www.reuters.com/world/us/ice-agent-shoots-man-texas-leaving-him-hospitalized-2026-12-05/), when one of them fired and hit the man in the back. Bystanders says the shooting happened when Izaguirre attempted to flee.
 # Fraud Obsession
@@ -590,3 +593,7 @@ In November 2026, HUD adopted a rule requiring every family member residing in a
 [^5]: https://www.reuters.com/world/man-shot-by-ice-agents-texas-says-he-is-detention-with-bullet-back-2026-09-22/
 
 [^6]: https://www.reuters.com/world/us/us-records-first-net-migration-loss-more-than-70-years-census-bureau-says-2026-12-17/
+
+[^7]: https://www.reuters.com/legal/government/us-judge-strikes-down-trump-policy-holding-migrants-guantanamo-bay-2026-12-18/
+
+[^8]: https://www.reuters.com/legal/government/ice-fires-agent-who-fatally-shot-motorist-maine-traffic-stop-2026-12-23/

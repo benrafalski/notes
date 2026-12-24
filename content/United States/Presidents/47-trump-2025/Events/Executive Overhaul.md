@@ -4,6 +4,487 @@
 - June 3: Trump signs EO <a href="https://www.federalregister.gov/d/2026-11594" target="_blank">14410</a> making it [easier to fire](https://www.reuters.com/world/trump-signs-order-make-it-easier-fire-8000-federal-workers-2026-06-03/) 8,000 of some of the best-paid government workers as part of his broader effort to overhaul the federal workforce. The order strips job protections from a mostly senior group of federal workers earning up to almost $200,000 a year and who are deemed to be "influencing" government policy.
 
 # DOGE 
+## CFPB
+- On Feb 7, 2025, DOGE gained "read-only" admin access to CFPB computer systems, Musk soon after tweeted out "CFPB RIP." Musk has previously vowed to destroy the CFPB, at the same time he is seeking to enter the consumer financial marketplace. On the same day, Trump made OMB director Russ Vought to take control of the CFPB, after Trump fired the previous CFPB head Rohit Chopra the week before. Vought was a co-author of Project 2025, a chapter of which calls for the CFPB to be dismantled. [^2]
+- On Feb 9, Vought ordered all CFPB staff to suspend all activities, including the supervising of companies they oversee, leaving the banking sector without any government oversight; Vought was later sued by the National Treasury Employees Union for his action. [^3]
+- Days later, the Enforcement Director Eric Halperin and Supervision Director Lorelei Salas both reigned from the CFPB, citing Vaught's pause order. Vought also announced he was zeroing out all CFPB funding for the next quarter, saying the $700 million in cash they had on hand was sufficient. [^4] 
+- On Feb 12, the Trump admin fired 70 probationary staff members from the CFPB and a few days later began firing "term employees," full-time workers on contracts with end dates. [^5][^6]
+- On Feb 14, the Trump admin temporarily agreed not to fire anymore CFPB staff after an employee union and other organizations including the National Association for the Advancement of Colored People filed a case to protect CFPB jobs. [^7]
+- On Feb 20, the CFPB signs at their headquarters were taken down. [^8] 
+- On Feb 21, the CFPB dropped their case against Solo Funds who they accused of deceiving borrowers about the cost of loans, this was their first case dropped under Trump [^9]
+- Following this, the CFPB began a mass dismissal of cases including against TransUnion (deceptive marketing) and 5 other cases including CapitolOne. [^10]
+- On Mar 4, the CFPB dropped their case JPMorgan Chase, Bank of America, and Wells Fargo over their handling of the Zelle payment service that allowed for hundreds of millions of dollars in fraud. [^11] 
+- On Mar 14, US District Judge Matthew Maddox ruled against a Baltimore city bid to halt Trump's CFPB defunding with a preliminary injunction, saying they didn't prove the CFPB made or acted upon a "discrete and final" decision to defund itself.  [^12]
+- On Mar 28, US District Judge Amy Berman Jackson blocked Trump and Musk from dismantling the CFPB. [^13]
+- On April 3, an appeals court paused Jackson's order while they ruled on the Trump administration's appeal.  [^14]
+- The appeals court later ruled Trump could lay off CFPB workers but no abolish the agency. [^15]
+- On April 11, the CFPB dismissed its lawsuit against Comerica Bank, the agency previously accused Comerica of disconnecting customer service phone calls and charging illegal fees to participants in the "Direct Express" program (millions of mostly disabled and older customers). [^16] 
+- On April 16, the CFPB sent out a memo that they would continue supervision operations but were cutting the number of cases they had by 50% by focusing on threats to military personnel and turning away from areas like student loans, medical debt, digital payments and consumer data. [^17] 
+- They also fired 90% of the CFPB staff (1500 people cut, 200 remain) that same day.
+
+          <sup><a href="https://www.reuters.com/world/us/us-consumer-watchdog-says-it-will-lay-off-most-remaining-staff-2025-04-17/" target="_blank">[17]</a></sup>
+
+          On April 18, Judge Jackson issued another TRO halting the 1500 firings, due to it possibly violating her previous TRO.
+
+          <sup><a href="https://www.reuters.com/world/us/doge-cfpb-disregarded-court-orders-mass-firings-statement-says-2025-04-18/" target="_blank">[18]</a></sup>
+
+          On May 14, the CFPB scrapped a Biden policy of limiting the sale of Americans' private information by "data brokers" and pulled some other protections related to crypto and online payments.
+
+          <sup><a href="https://www.reuters.com/sustainability/boards-policy-regulation/trump-administration-scraps-biden-era-plan-limit-sale-americans-personal-data-2025-05-14/" target="_blank">[19]</a></sup>
+
+          On June 12, US District Judge Franklin Valderrama blocked Trump from vacating a 2024 racial discrimination settlement reached with mortgage lender Townstone Financial due to there being no legal basis for the request.
+
+          In March 2025, Trump claimed they were seeking redress for Townstone, saying had been baselessly "persecuted" without evidence, despite Trump having originally brought the case in 2020 during his first term.
+
+          <sup><a href="https://www.reuters.com/sustainability/boards-policy-regulation/us-court-blocks-cfpb-move-scrap-racial-discrimination-settlement-2025-06-12/" target="_blank">[20]</a></sup>
+
+          On June 24, the Student Borrower Protection Center and the Consumer Federation of America released an analysis saying Trump's CFPB cuts have cost Americans $18 billion.
+
+          This includes $15 billion from Trump's scrapping of a Biden policy to cap credit card late fees at $8 and overdraft fees at $5.
+
+          It also included $3 billion from dropping 22 enforcement cases including against JP Morgan, Bank of America, Wells Fargo, and Capital One.
+
+          Another $50 million came from the CFPB scrapping an already concluded settlement with Toyota.
+
+          <sup><a href="https://www.reuters.com/legal/litigation/trumps-cfpb-rollback-has-cost-americans-18-billion-consumer-groups-say-2025-06-24/" target="_blank">[21]</a></sup>        
+
+          On July 1, the CFPB canceled a $95 million settlement reached in 2024 with Navy Federal Credit Union over illegally charging surprise overdraft fees and another settlement with Fay Servicing over alleged violations of mortgage servicing laws.
+
+          <sup><a href="https://www.reuters.com/legal/government/us-consumer-watchdog-scraps-95-million-illegal-fees-settlement-with-navy-federal-2025-07-01/" target="_blank">[22]</a></sup>
+
+          On July 8, Trump fired Frank Vespa-Papaleo, CFPB assistant director for fair lending and equal opportunity, without providing a reason.
+
+          <sup><a href="https://www.reuters.com/legal/transactional/consumer-agency-sidelines-top-fair-lending-official-sources-say-2025-07-08/" target="_blank">[23]</a></sup>
+
+          On August 15, the U.S. Court of Appeals for the District of Columbia Circuit ruled in a 2-1 decision to lift Judge Jackson's TRO preventing Trump from mass firing CFPB employees, saying despite factual findings that the Trump admin intended to unlawfully destroy the CFPB, the lower court had acted outside its jurisdiction.
+
+          <sup><a href="https://www.reuters.com/legal/government/split-decision-court-clears-trump-restart-cfpb-mass-firings-2025-08-15/" target="_blank">[24]</a></sup>
+
+          October 16: CFPB terminates 2023 case against Citibank for alleged discrimination against Armenian Americans in California.
+
+          In 2023, the bank agreed to pay nearly $26 million in fines and consumer redress over allegations they had intentionally discriminated against credit card applicants based on their last names and then illegally fabricated records to cover this up.
+
+          Russell Vought said the CFPB had terminated the consent order, noting that the bank had paid the settlement costs and taken steps to prevent future violations.
+
+          <sup><a href="https://www.reuters.com/legal/government/us-cfpb-scraps-citibank-discrimination-case-three-years-early-2025-10-16/" target="_blank">[25]</a></sup>
+
+          November 12: CFPB proposes ending disparate-impact liability rules and narrowing the permissible uses of Special Purpose Credit Programs, which allow lenders to offer targeted credit assistance to specific classes of individuals without falling foul of the equal credit law.
+
+          <sup><a href="https://www.reuters.com/legal/transactional/us-consumer-finance-watchdog-proposes-ending-key-anti-discrimination-2025-11-12/" target="_blank">[26]</a></sup>
+
+          November 21: CFPB reaches $1.75 million settlement with MoneyLion to settle charges, with MoneyLion saying they were happy to settle and did not admit or deny wrongdoing.
+
+          MoneyLion had been accused in a September 2022 lawsuit of imposing more than the legally permitted 36% on loans to active service members and their families.
+
+          <sup><a href="https://www.reuters.com/legal/government/us-cfpb-settles-with-moneylion-enforcement-activity-winds-down-2025-11-21/" target="_blank">[27]</a></sup>
+
+          November 21: CFPB announces they will continue supervising financial institutions on a limited basis in 2026, signaling a shift from Trump's previous pledge to completely dismantle the agency.
+
+          <sup><a href="https://www.reuters.com/sustainability/boards-policy-regulation/us-consumer-bureau-shifts-limited-oversight-instead-dismantling-agency-2025-11-21/" target="_blank">[28]</a></sup>
+
+          December 17: U.S. Circuit Court for the District of Columbia tossed lower court ruling that allowed Trump to resume mass firings.
+
+          <sup><a href="https://www.reuters.com/world/us-appeals-court-tosses-decision-allowing-trump-mass-firings-consumer-bureau-2025-12-17/" target="_blank">[29]</a></sup>
+
+          December 30: U.S. District Judge Amy Berman Jackson rules that Trump must fund the CFPB, as the agency faced the imminent exhaustion of funds.
+
+          The Trump admin has argued under the agency's governing statute, it could not seek additional funding from the Federal Reserve so long as the central bank is losing money.
+
+          Jackson said this was a legally baseless pretext to get around her original order, finding that "the defendants are unabashedly trying to shut the agency down again, through different means."
+
+          <sup><a href="https://www.reuters.com/sustainability/boards-policy-regulation/trump-administrations-failure-fund-consumer-watchdog-will-violate-court-order-us-2025-12-30/" target="_blank">[30]</a></sup>
+
+          January 9, 2026: Russell Vought requests $145 million in funding from the Fed to fund the CFPB from January to March, in line with Berman Jackson's order.
+
+          <sup><a href="https://www.reuters.com/world/us/under-court-order-trump-administration-agrees-fund-beleaguered-consumer-2026-01-09/" target="_blank">[31]</a></sup>
+
+          January 12: CFPB and DOJ withdrew Biden 2023 guidance expressly prohibiting lenders from discriminating against immigrants and non-citizens, denting immigrants' legal ability to access loans.
+
+          <sup><a href="https://www.reuters.com/legal/government/us-withdraws-policy-expressly-barring-lending-bias-against-immigrants-2026-01-12/" target="_blank">[32]</a></sup>
+
+          March 13: U.S. District Judge Edward Davila of the Northern District of California orders Trump to continue funding the CFPB indefinitely.
+
+          In 2025, the Trump admin declined to fund the agency and in November, it said legal guidance prohibited it from financing the CFPB with money drawn from the Federal Reserve, as designed by Congress, because the Fed was losing money.
+
+          Judge Davila found that acting CFPB Director Russell Vought solicited a legal opinion from the DOJ as a part of a "transparent attempt" to shut the CFPB by relying on a faulty interpretation of the Fed's finances and the law -- an end run around Congress's intent to shield the CFPB "from this exact transparent display of partisanship."
+
+          <sup><a href="https://www.reuters.com/world/us-judge-orders-trump-administration-continue-funding-consumer-watchdog-agency-2026-03-13/" target="_blank">[33]</a></sup>
+
+          April 1: Trump admin presents new plan where the CFPB workforce would fall to 556 workers (1/3 cut), a step back from the 90% reduction originally proposed.
+
+          <sup><a href="https://www.reuters.com/legal/litigation/trump-admin-presents-new-plan-slash-two-thirds-consumer-watchdog-workforce-2026-04-01/" target="_blank">[34]</a></sup>
+
+          April 15: Trump admin terminates lease for CFPB Washington headquarters and transfers it to the General Services Administration, which manages government real estate.
+
+          <sup><a href="https://www.reuters.com/legal/litigation/trump-administration-ends-lease-consumer-protection-bureaus-headquarters-records-2026-04-15/" target="_blank">[35]</a></sup>
+
+          April 21: CFPB ends certain civil-rights-era antidiscrimination requirements for the lending industry.
+
+          Under the changes, federal regulations no longer require that, under the 1974 Equal Credit Opportunity Act, lenders prevent policies and practices with unintentionally discriminatory results for borrowers, known as "disparate impacts" while prohibitions against explicit and intentional discrimination remain in place.
+
+          Disparate impact legal doctrine is rooted in Supreme Court precedent but the White House argues that the doctrine undermines equal opportunity, and that it hinders businesses from making hiring and other employment decisions based on merit and skill.
+
+          <sup><a href="https://www.reuters.com/world/trump-consumer-finance-watchdog-ends-key-civil-rights-era-anti-discrimination-2026-04-21/" target="_blank">[36]</a></sup>
+
+          April 30: Trump admin substantially narrows Biden-era regulations intended to combat discrimination in lending to small businesses, reducing the number of banks that will be required to collect data on race and gender data from borrowers.
+
+          Under the new version, only banks that originate 1,000 or more small business loans in each of the prior two years will be required to comply with the anti-discrimination rule, an increase from the prior level of 100 loans.
+
+          The new rule also removes references to gender identity or the business ownership's LGBTQI+ status.
+
+          <sup><a href="https://www.reuters.com/world/us-consumer-financial-bureau-finalizes-new-rule-small-business-census-2026-04-30/" target="_blank">[37]</a></sup>
+
+          May 12-17: CFPB recalls staff from former regional offices in San Francisco, Atlanta, Chicago and New York and end remote work arrangements after previously shuttering its Washington headquarters, a move likely to accelerate the recent pace of resignations.
+
+          <sup>
+
+            <a href="https://www.reuters.com/sustainability/boards-policy-regulation/us-consumer-finance-agency-bring-staff-back-office-year-after-closure-2026-05-12/" target="_blank">[38]</a>
+
+            <a href="https://www.reuters.com/legal/litigation/us-consumer-watchdog-recalls-all-staff-nationwide-washington-headquarters-2026-05-28/" target="_blank">[39]</a>
+
+          </sup>
+
+          June 19: U.S. Court of Appeals for the District of Columbia Circuit blocks Trump from enacting new plans to slash CFPB staff.
+
+          <sup><a href="https://www.reuters.com/legal/litigation/us-appeals-court-blocks-trump-admin-enacting-new-plans-slash-consumer-watchdog-2026-06-19/" target="_blank">[40]</a></sup>
+
+          July 10: U.S. District Judge Amy Berman Jackson pauses union lawsuit seeking to block Trump from shutting down the CFPB, agreeing to resume the case after lawmakers decide on the nomination of a new director.
+
+          <sup><a href="https://www.reuters.com/legal/litigation/us-court-pauses-union-lawsuit-against-trump-consumer-watchdog-2026-07-10/" target="_blank">[41]</a></sup>
+
+        </li>
+
+        <li><u>Young DOGE Techies</u>
+
+            After the creation of DOGE, Musk relied on about a dozen young tech engineers with little government experience to takeover the agency.
+
+            These engineers include Gavin Klinger, Luke Farritor, and Edward Coristine.  
+
+            Gavin Klinger is a Electrical Engineering and Computer Science Major grad from Berkeley in 2020, he was previously a senior Software Engineer at San Francisco, California-based AI Startup Databrinks, he also has a substack where he wrote an article "the Curious Case of Matt Gaetz: How the Deep State Destroys its Enemies"; Klinger was later found to have retweeted post from Nick Fuentes and Andrew Tate in the past.  
+
+            Luke Forritor is a former intern at SpaceX, where he worked 10 hour days writing software for rocket fuel parts, he graduated from the University of Nebraska-Lincoln with a CS major, he was previously part of an award-winning team that deciphered portions of an ancient Greek scroll.
+
+            Edward Coristine is only a highschool grad having been enrolled at Northeastern University, he previously spent 3 weeks at Musk's Neuralink last summer, he also previously created 3 tech firms in Connecticut that are valued at $2.4 million by Zillow; it was later disclosed that Coristine had been fired from his previous job at Path Network amid a leaking investigation.
+
+            <sup><a href="https://www.reuters.com/world/us/young-techies-underpin-musks-drive-slash-size-us-government-2025-02-05/" target="_blank">[1]</a></sup>
+
+            In Feb 2025, one of engineers, Marko Elez, resigned from DOGE after he was linked to a deleted social-media account that advocated racism and eugenics.
+
+            <sup><a href="https://www.reuters.com/world/us/staffer-with-elon-musks-doge-amplified-white-supremacists-online-2025-02-07/" target="_blank">[2]</a></sup>
+
+            In Mar 2025, it was revealed that Coristine (also called "bigballs"), had ran a network company called DiamondCDN that provided services to cybercriminal group "EGodly,"
+
+            <sup><a href="https://www.reuters.com/world/us/doge-staffer-big-balls-provided-tech-support-cybercrime-ring-records-show-2025-03-26/" target="_blank">[3]</a></sup>
+
+            In April 2025, it was revealed that Christopher Stanley, a former engineer for X and SpaceX, and became a senior advisor in the Deputy Attorney General's office, had previously ran sites that distributed pirated ebooks, bootleg software and video game cheats.
+
+            After Stanely's past was reported by Reuters, his old sites were scrubbed from the Internet Archive, despite DOGE claiming they are for "radical transparency."
+
+            <sup><a href="https://www.reuters.com/technology/cybersecurity/doge-official-doj-bragged-about-hacking-distributing-pirated-software-2025-04-02/" target="_blank">[4]</a></sup>
+
+            In June 2025, Coristine ("Big Balls") resigned from DOGE.
+
+            <sup><a href="https://www.reuters.com/world/us/doge-employee-big-balls-has-resigned-white-house-official-says-2025-06-25/" target="_blank">[5]</a></sup>
+
+        </li>
+
+        <li><u>DOGE Data Access</u>
+
+          On February 18, 2025, a Washington US district judge ruled that DOGE was allowed to access Department of Education systems.
+
+          However, on February 24, a different district judge, Deborah Boardman, issued a TRO on DOGE and Musk from accessing Dept of Education and OPM data, saying the Privacy Act of 1974 was likely violated.
+
+          But on April 7, an appeals court paused Boardman's TRO while the appeal case plays out.
+
+          On August 12, the appeals court ruled in a 2-1 decision to fully lift Boardman's TRO, saying that the unions were unlikely to prevail on claims that DOGE would violate federal privacy laws by accessing data at the Department of Education, Treasury, and OPM.
+
+          <sup>
+
+              <a href="https://www.reuters.com/legal/musks-team-may-access-us-education-department-systems-judge-rules-2025-02-18/" target="_blank">[1]</a>
+
+              <a href="https://www.reuters.com/world/us/us-judge-blocks-musks-doge-team-accessing-education-department-opm-data-2025-02-24/" target="_blank">[2]</a>
+
+              <a href="https://www.reuters.com/world/us/musks-doge-team-can-access-government-data-now-appeals-court-rules-2025-04-07/" target="_blank">[3]</a>
+
+              <a href="https://www.reuters.com/legal/government/us-court-says-trumps-doge-team-can-access-sensitive-data-2025-08-12/" target="_blank">[4]</a>
+
+          </sup>
+
+        </li>
+
+        <li><u>Musk-Trump feud</u>
+
+            On May 28, 2025, Musk left the Trump admin and DOGE.
+
+            He did not have a formal conversation with Trump before announcing his exit and his departure was decided "at a senior staff level."
+
+            His exit came a day after he criticized Trump's tax bill, calling it too expensive and a measure that would undermine DOGE.
+
+            <sup><a href="https://www.reuters.com/world/us/elon-musk-leaving-trump-administration-white-house-official-confirms-2025-05-29/" target="_blank">[1]</a></sup>
+
+            On June 6, Trump and Musk had a public falling out on social media after Musk called Trump's tax bill as fiscally reckless and a "disgusting abomination."
+
+            The back-and-forth included Trump threatening to cut Tesla/SpaceX contracts (causing Tesla stock to drop 14%) and Musk calling for Trump's impeachment.
+
+            According to WH sources, the breaking point was over personnel: Trump's decision to pull his nomination of Jared Isaacman, Musk's hand-picked candidate to be NASA administrator.
+
+            <sup><a href="https://www.reuters.com/world/us/bros-foes-how-unlikely-trump-musk-relationship-imploded-2025-06-06/" target="_blank">[2]</a></sup>
+
+            On June 11, Musk said he regretted some of his posts about Trump and that he went "too far."
+
+            <sup><a href="https://www.reuters.com/world/us/musk-says-he-regrets-some-posts-he-made-about-trump-2025-06-11/" target="_blank">[3]</a></sup>
+
+            On July 1, Trump suggested DOGE review Musk's subsidies for savings after Musk renewed criticism of Trump's "big beautiful bill" and called for a new "America Party".
+
+            <sup><a href="https://www.reuters.com/business/autos-transportation/elon-musk-renews-criticism-trump-spending-bill-calls-new-political-party-2025-06-30/" target="_blank">[4]</a></sup>
+
+            On July 5, Musk formed the 'America Party' after Trump signed his tax and spending bill, with Trump calling the move 'ridiculous'.
+
+            On August 19, the WSJ reported that Musk is quietly putting the brakes on plans to start his new political party, telling allies he wants to focus on his companies.
+
+            Musk, without commenting further on the report, said in an X post: "Nothing @WSJ says should ever be thought of as true".
+
+            <sup>
+
+              <a href="https://www.reuters.com/world/us/musk-says-america-party-is-formed-us-2025-07-05/" target="_blank">[5]</a>
+
+              <a href="https://www.reuters.com/business/retail-consumer/musk-quietly-puts-brakes-plans-new-political-party-wsj-says-2025-08-20/" target="_blank">[7]</a>
+
+            </sup>
+
+            On July 24, Trump posted on Truth Social, "Everyone is stating that I will destroy Elon's companies by taking away some, if not all, of the large scale subsidies he receives from the U.S. Government. This is not so!," and "I want Elon, and all businesses within our Country, to THRIVE."
+
+            Trump's comments came after Musk said during a Tesla earnings call that U.S. government cuts in support for EV makers could lead to a "few rough quarters" for the company.
+
+            Earlier in the week, the Trump admin also expanded its search for partners to build Trump's $175 billion Golden Dome.
+
+            <sup><a href="https://www.reuters.com/business/autos-transportation/trump-says-he-wants-musk-his-companies-thrive-us-2025-07-24/" target="_blank">[6]</a></sup>
+
+            November 4: Trump re-nominates Jared Isaacman as NASA chief.
+
+            <sup><a href="https://www.reuters.com/science/trump-nominates-musk-ally-jared-isaacman-position-nasa-chief-2025-11-04/" target="_blank">[7]</a></sup>
+
+        </li>
+
+        <li><u>Fraud</u>:
+
+          On June 30, 2025, the DOJ says it halted a US healthcare fraud scheme worth $14.6 billion (actual loss to the govt of $2.9 billion), with criminal charges against 324 defendants and the seizure of more than $245 million in cash, luxury cars and other assets.
+
+          <sup><a href="https://www.reuters.com/legal/government/us-says-it-halts-healthcare-fraud-schemes-worth-nearly-15-billion-2025-06-30/" target="_blank">[1]</a></sup>
+
+        </li>
+
+        <li><u>Buyout Packages</u>
+
+          On January 29, 2025, the White House offered 2 million federal full-time employees financial incentives to quit in a "deferred resignation program" to further shrink the government.
+
+          The offer went to all employees except those in immigration, national security, or the US Postal Service, and warned that a majority of agencies are likely to be downsized through restructurings and layoffs and that their jobs were not guaranteed.
+
+          <sup><a href="https://www.reuters.com/world/us/trump-administration-exempts-safety-workers-air-traffic-controllers-resignation-2025-02-02/" target="_blank">[1]</a></sup>
+
+          By the following week, it was reported that 20,000 federal employees had already taken the offer.
+
+          <sup><a href="https://www.reuters.com/world/us/more-than-20000-us-government-employees-willing-quit-source-says-2025-02-04/" target="_blank">[2]</a></sup>
+
+          Following the Reagan airport plane crash, Trump exempted air traffic controllers and federal employees involved in public safety programs from the resignation offer incentives, the exemption came after ATCs already had received early retirement offers.
+
+          The TSA also said their 65,000 workforce was exempt from the offer.
+
+          <sup><a href="https://www.reuters.com/world/us/tsa-says-airport-security-personnel-excluded-buyout-offer-2025-02-06/" target="_blank">[3]</a></sup>
+
+          On February 5, the CIA offered buyouts to its entire workforce, citing that it wanted to bring the agency in line with Trump's EO.
+
+          <sup><a href="https://www.reuters.com/world/us/cia-offers-buyouts-entire-workforce-align-with-trump-priorities-wsj-reports-2025-02-05/" target="_blank">[4]</a></sup>
+
+          The Office of the Director of National Intelligence, National Security Agency, National Geospatial-Intelligence Agency and the National Reconnaissance Office were also offered buyouts in addition to the CIA.
+
+          <sup><a href="https://www.reuters.com/world/us/trump-administration-expands-buyout-offers-more-spy-agencies-officials-say-2025-02-05/" target="_blank">[5]</a></sup>
+
+          By the end of July, roughly 154,000 federal emloyees (6.7% of the civilian federal workforce) had taken Trump's buyout offer.
+
+          <sup><a href="https://www.reuters.com/legal/litigation/about-154000-federal-workers-took-trump-administrations-buyout-offers-source-2025-07-31/" target="_blank">[6]</a></sup>
+
+        </li>
+
+  
+
+        </li>
+
+        <li><u>Firing then Rehiring</u>
+
+          On February 17, 2025, 1000 probationary workers at the FDA were laid off, including the staff working on reviewing safety trials for Musk's Neuralink.
+
+          <sup><a href="https://www.reuters.com/world/us/fda-staff-reviewing-musks-neuralink-were-included-doge-employee-firings-sources-2025-02-17/" target="_blank">[1]</a></sup>
+
+          Also in February 17, the FAA fired 400 probationary workers despite increased scrutiny due to recent plane crashes.
+
+          <sup><a href="https://www.reuters.com/world/us/faa-fires-fewer-than-400-workers-transportation-chief-says-2025-02-18/" target="_blank">[2]</a></sup>
+
+          Many workers at the FDA, CFPB, and FDIC, were fired despite their jobs being funded by fees from banks and companies, not taxpayers, which wouldn't reduce government spending.
+
+          The mass firings were also done hastily, with many nuclear workers, bird flu scientists, veterans affairs employees, and hydroelectric dam workers being rehired after being fired.
+
+          <sup><a href="https://www.reuters.com/world/us/fired-rehired-dizzying-confusion-trumps-government-overhaul-2025-02-21/" target="_blank">[3]</a></sup>
+
+          Despite the chaos that the firings caused, a US District judge ruled on February 20, that the firings were not illegal and could continue, saying unions suing Trump didn't have standing.
+
+          <sup><a href="https://www.reuters.com/world/us/trump-administration-can-continue-mass-firings-federal-workers-us-judge-rules-2025-02-20/" target="_blank">[4]</a></sup>
+
+          On February 22, the FDA rehired 300 workers they had fired, including some that worked on regulating Musk's Neuralink.
+
+          <sup><a href="https://www.reuters.com/world/us/us-fda-asks-fired-scientists-return-including-some-reviewing-musks-neuralink-2025-02-22/" target="_blank">[5]</a></sup>
+
+          On June 11, the CDC rehired 450 workers previously fired.
+
+          <sup><a href="https://www.reuters.com/business/world-at-work/us-cdc-restores-jobs-450-laid-off-employees-2025-06-11/" target="_blank">[6]</a></sup>
+
+          On June 24, RFK Jr said he rehired 722 people from the CDC and 220 from the NIH
+
+          <sup><a href="https://www.reuters.com/business/healthcare-pharmaceuticals/us-health-secretary-kennedy-says-he-brought-back-722-cdc-employees-220-nih-2025-06-24/" target="_blank">[7]</a></sup>
+
+          On August 7, amid the wake of the Texas flash floods, the National Weather Service restored 450 of te 550 jobs cut by DOGE, including meteorologists, hydrologists and radar technicians.
+
+          <sup><a href="https://www.reuters.com/world/us/us-national-weather-service-restore-hundreds-jobs-cut-under-trump-2025-08-08/" target="_blank">[8]</a></sup>
+
+          ON September 24, the GSA offered 400 previously fired real estate workers their jobs back, while simultaneously firing 126 other employees at the agency's Public Buildings Service.
+
+          <sup><a href="https://www.reuters.com/legal/litigation/us-offers-400-real-estate-workers-fired-by-doge-option-return-jobs-reports-say-2025-09-24/" target="_blank">[9]</a></sup>
+
+        </li>
+
+        <li><u>Five Things Email</u>
+
+          On August 5, the Trump Admin formally rescinded Musk's weekly "five things" emails via a memo.
+
+          <sup><a href="https://www.reuters.com/legal/litigation/trump-administration-formally-axes-elon-musks-five-things-email-2025-08-05/" target="_blank">[1]</a></sup>
+
+        </li>
+
+        <li><u>USDA Cuts</u>
+
+          On March 10, 2025, the USDA cut the $660 million Local Food for Schools program and the Local Food Purchase Assistance Cooperative Agreement Program, which would have funded about $500 million in 2025 to support food banks.
+
+          <sup><a href="https://www.reuters.com/world/us/usda-cuts-over-1-billion-funding-schools-local-food-purchases-2025-03-11/" target="_blank">[1]</a></sup>
+
+          The cuts further strained US food banks, which help fight hunger in the US, who had already been strained by inflation and COVID.
+
+          <sup><a href="https://www.reuters.com/world/us/trump-cuts-hit-struggling-food-banks-risking-hunger-low-income-americans-2025-03-25/" target="_blank">[2]</a></sup>
+
+          On April 30, the USDA said that new farm loans over $500,000 will require DOGE approval.
+
+          Farmers who have trouble accessing credit normally go to the USDA for loans for operational expenses including seeds, fertilizers and pesticides, or to buy land.
+
+          The USDA services about 8% to 10% of farms with loans.
+
+          <sup><a href="https://www.reuters.com/world/us/us-farm-agency-require-doge-approval-some-loans-2025-04-30/" target="_blank">[3]</a></sup>
+
+          On July 15, the USDA announced funding cuts to the Regional Food Business Centers program, a national network of centers that have supported thousands of small- and mid-sized farm and food businesses, because they were not financially sustainable.
+
+          The USDA spent $400 million under Biden to open the centers as part of its effort to increase resilience and competition in the U.S. food supply chain.
+
+          The centers have provided training or technical assistance to more than 5,500 farms and businesses, according to a 2024 progress report.
+
+          <sup><a href="https://www.reuters.com/world/us/us-farm-agency-ends-program-support-small-businesses-2025-07-15/" target="_blank">[4]</a></sup>
+
+        </li>
+
+        <li><u>DOGE-USIP Standoff</u>
+
+          On March 19, 2025, US District Judge Beryl Howell allowed Musk and DOGE to take over the US Institute of Peace (USIP).
+
+          The emergency ruling came after DOGE gained access using armed police to the USIP, an independent, nonprofit organization funded by Congress.
+
+          Howell strongly criticized how DOGE had entered the building but said she was not going issue a TRO.
+
+          DOGE had a standoff on March 17 in which a handful of USIP staff locked the doors to the building, after which DOGE and the local police, expelled the USIP's president, several staffers, and an attorney from the building.
+
+          Trump subsequently fired the USIP president and installed a loyalist to replace him.
+
+          Trump had also previously fired most of the USIP board on March 14, which they claimed was unlawful due to Trump not giving a reason for the terminations.
+
+          <sup><a href="https://www.reuters.com/legal/government/us-institute-peace-sues-trump-doge-over-executive-order-firings-2025-03-19/" target="_blank">[1]</a></sup>
+
+          On May 19, US District Judge Beryl Howell ruled that Trump used a "gross usurpation of power" to illegally fire 5 USIP board members without cause.
+
+          <sup><a href="https://www.reuters.com/world/us/us-judge-rules-trump-unlawfully-ousted-board-members-institute-peace-2025-05-19/" target="_blank">[2]</a></sup>
+
+          On July 26, State Department official and right-wing ideologue Darren Beattie was appointed as Acting President of the USIP by its board of directors (which includes Hegseth and Rubio).
+
+          <sup><a href="https://www.reuters.com/world/us/us-institute-peace-taps-state-dept-official-right-wing-ideologue-top-post-2025-07-26/" target="_blank">[3]</a></sup>
+
+          December 3: Trump's name added to the sign outside the United States Institute of Peace building, claiming he ended eight wars in 2025.
+
+          <sup><a href="https://www.reuters.com/world/trumps-name-added-us-institute-peace-ahead-peace-deal-signing-2025-12-04/" target="_blank">[4]</a></sup>
+
+        </li>
+
+        <li><u>DOGE Report Card</u>
+
+          Musk originally claimed on the campaign trail that he would be able to cut $2 trillion from the deficit due to waste, fraud, and abuse.
+
+          He later revised this to $1 tillion after Trump took office, then to $150 billion a few months into the presidency.
+
+          At the end of May 2025 when Musk left, DOGE claimed $170 billion in savings on their "Wall of Receipts," but this number is disputed due to many of their receipts being riddled with errors.
+
+          According to Treasury data from the time of Jan-May 2025, spent about $250 billion more than the same period the previous year, mostly due to the intrest on debt and Social Security increases.
+
+          Among the agencies DOGE targeted including the State Dept, Dept of Education, USAID, NIH, and the CDC, Treasury data shows their spending was down $19 billion compared to the previous year.
+
+          Also, the BBC did an analysis of the savings and could only verify $32.5 billion in savings due to the remainder of the claimed savings not having receipts attached.
+
+          CBS also reported that DOGE efforts so far have offsetting costs of $135 billion from rehiring mistakenly fired workers, layoff packages, lawsuits against DOGE, etc.
+
+          <sup>
+
+            <a href="https://youtu.be/BjQUPiT-vmQ?t=1429&rel=0" target="_blank">[1]</a>
+
+            <a href="https://www.reuters.com/sustainability/sustainable-finance-reporting/musk-said-he-was-chainsawing-government-spending-it-was-more-like-trim-2025-05-30/" target="_blank">[2]</a>
+
+          </sup>
+
+          By July, 2025, the budget deficit was up 19%, or $47 billion, from July 2024 to $291 billion despite a nearly $21 billion jump in customs duty collections from tariffs.
+
+          <sup><a href="https://www.reuters.com/world/us/us-deficit-grows-291-billion-july-despite-tariff-revenue-surge-2025-08-12/" target="_blank">[3]</a></sup>
+
+          In the first 3 months of FY2026, receipts totaled $1.225 trillion, up $142 billion or 13% from a year earlier and a record for the period.
+
+          Outlays for the first three months of fiscal 2026 were also a record, reaching $1.827 trillion, up $33 billion or 2% from the year-earlier period.
+
+          <sup><a href="https://www.reuters.com/business/us-posts-record-145-billion-december-deficit-outlays-outpace-receipts-2026-01-13/" target="_blank">[4]</a></sup>
+
+        </li>
+
+        <li><u>End of DOGE</u>
+
+          November 23, 2025: OPM says DOGE 'doesn't exist' anymore, despite its charter lasting till July 2026.
+
+          DOGE claimed to have slashed tens of billions of dollars in spending, but it was impossible to verify since they did not provide detailed public accounting of its work.
+
+          OPM also said the DOGE government wide hiring freeze was over and that many DOGE staff have taken on other roles in the admin.
+
+          <sup><a href="https://www.reuters.com/world/us/doge-doesnt-exist-with-eight-months-left-its-charter-2025-11-23/" target="_blank">[1]</a></sup>
+
+        </li>
+
+        <li><u>Fraud Taskforce</u>
+
+          March 16, 2026: Trump signs EO <a href="https://www.federalregister.gov/d/2026-05497">14395</a> creating an anti-fraud task force to be led by Vance aimed at proving Trump's claims that federal funds intended for social-welfare programs are being stolen in some states.
+
+          <sup><a href="https://www.reuters.com/world/trump-formally-launch-fraud-task-force-white-house-says-2026-03-16/" target="_blank">[1]</a></sup>
+
+        </li>
+
+        <li><u>Humanities Grants</u>
+
+          May 7, 2026: U.S. District Judge Colleen McMahon rules DOGE violated First and Fifth Amendments when they terminated more than 1,400 grants, representing over $100 million in congressionally appropriated funds awarded to scholars, writers, research institutions and other humanities organizations.
+
+          McMahon said DOGE engaged in "blatant viewpoint discrimination" by targeting grants for termination based on if the grant concerned a 'minority group'.
+
+          <sup><a href="https://www.reuters.com/legal/government/us-judge-rules-humanities-grant-terminations-by-doge-were-unlawful-2026-05-08/" target="_blank">[1]</a></sup>
+
+        </li>
+
+      </ul>
 ## Mass Layoffs
 In February 2025, Trump signed an executive order ordering agencies to begin preparation with DOGE for mass layoffs.
 ### Lawsuit
@@ -332,6 +813,46 @@ In July 2026, Chief Judge Stanley Bastian of the federal court in Yakima, Washin
 - **Maurene Comey**: In October 2026 US District Judge Jesse Furman [ruled Trump's firing of Comey was unlawful](https://www.reuters.com/legal/litigation/trump-administrations-firing-prosecutor-maurene-comey-was-unlawful-judge-rules-2026-10-26/) and said centuries of legal precedent affirmed the authority of Congress to place limits ​on the executive branch's ability to remove so-called "inferior officers." The judge granted her request to retroactively reinstate her as a prosecutor through December 2025 so ‌she could get ⁠back pay and qualify for retirement benefits.
 # Planned Parenthood cuts
 - In December 2026, US District Judge Deborah Brodmann ruled the Trump administration legally cut family planning funds to States and providers that opposes his agenda on DEI, transgender issues, and encouraging abstinence and "natural family planning" rather than contraception. [^1]
+
+# "Trump Accounts"
+- May 28, 2026: Treasury launches Trump Accounts on app stores nationwide. The accounts, created under Trump's One Big Beautiful Bill Act and set to roll out on July 4, will see the Treasury deposit $1,000 in seed money for children born between 2025 and 2028 who have a valid Social Security number. U.S. banking giants JPMorgan Chase, Wells Fargo and Bank of America and payments company Visa are among the firms that have pledged contributions to the accounts of their U.S. employees' children. [^18]
+- In December 2026, Elon Musk and SpaceX began depositing shares worth $2.8 billion into the 9.2 million Trump accounts. Musk had pledged to donate share of SpaceX to each account with him personally matching the contribution. [^19]
 # End
 
 [^1]: https://www.reuters.com/legal/government/us-judge-blocks-trump-efforts-restrict-family-planning-funding-2026-12-21/
+
+[^2]: https://www.reuters.com/world/us/russell-vought-takes-over-cfpb-musks-doge-gains-access-2025-02-08/
+
+[^3]: https://www.reuters.com/world/us/trumps-acting-cfpb-chief-halts-all-supervision-companies-2025-02-09/
+
+[^4]: https://www.reuters.com/world/us/us-consumer-watchdogs-enforcement-supervision-heads-announce-resignation-2025-02-11/
+
+[^5]: https://www.reuters.com/world/us/us-consumer-watchdog-fires-some-probationary-staff-sources-say-2025-02-12/
+
+[^6]: https://www.reuters.com/world/us/us-consumer-watchdog-broadens-layoffs-beyond-probationary-staff-sources-say-2025-02-14/
+
+[^7]: https://www.reuters.com/world/us/trump-administration-agrees-not-fire-more-cfpb-staff-now-court-order-says-2025-02-14/
+
+[^8]: https://www.reuters.com/world/us/us-consumer-watchdog-signs-come-down-washington-hq-2025-02-20/
+
+[^9]: https://www.reuters.com/business/finance/under-trump-consumer-watchdog-drops-case-against-online-lender-2025-02-21/
+
+[^10]: https://www.reuters.com/world/us/us-cfpb-drops-enforcement-action-against-trans-union-2025-02-28/
+
+[^11]: https://www.reuters.com/legal/us-cfpb-drops-zelle-case-against-jpmorgan-bofa-wells-fargo-2025-03-04/
+
+[^12]: https://www.reuters.com/legal/baltimore-bid-halt-us-cfpb-defunding-rejected-by-judge-2025-03-14/
+
+[^13]: https://www.reuters.com/world/us/federal-judge-orders-halt-trump-administration-efforts-dismantle-consumer-agency-2025-03-28/
+
+[^14]: https://www.reuters.com/world/us/us-appeals-court-pauses-order-reversing-trump-actions-cfpb-2025-04-03/
+
+[^15]: https://www.reuters.com/world/us/us-appeals-court-allows-layoffs-not-dismantling-consumer-watchdog-2025-04-12/
+
+[^16]: https://www.reuters.com/business/finance/us-consumer-bureau-dismisses-case-against-comerica-bank-filing-says-2025-04-11/
+
+[^17]: https://www.reuters.com/world/us/cfpb-focus-less-imposing-penalties-companies-wsj-reports-2025-04-16/
+
+[^18]: https://www.reuters.com/business/finance/us-treasury-rolls-out-trump-accounts-app-nationwide-2026-05-28/
+
+[^19]: https://www.reuters.com/business/finance/musk-spacex-begin-distributing-shares-millions-children-us-2026-12-21/
