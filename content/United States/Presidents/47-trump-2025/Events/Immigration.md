@@ -8,7 +8,15 @@
 ## White South Africans
 - [September 22, 2026](https://www.reuters.com/legal/government/trump-administration-admit-primarily-afrikaners-under-new-refugee-proposal-2026-09-22/): Trump admin sets refugee admissions ceiling at 17,500 over next 12 months with admissions consisting 'primarily' of Afrikaners from South Africa. All but three of the nearly ​3,000 people admitted ​as refugees in ⁠the current fiscal year ending September 30, 2026, were South Africans.
 ## Contest end of status rule change
-In October 2026, US District Judge Julia Kobick in Boston issued in order [putting on hold](https://www.reuters.com/legal/government/us-judge-blocks-trump-rule-cutting-time-refugees-have-contest-end-status-2026-10-27/) a rule issued by a USCIS that would cut the amount of time refugees had to contest decisions to strip them of their legal status to 10 days from 30 days.
+In October 2026, US District Judge Julia Kobick in Boston issued in order [putting on hold](https://www.reuters.com/legal/government/us-judge-blocks-trump-rule-cutting-time-refugees-have-contest-end-status-2026-10-27/) a rule issued by a USCIS that would cut the amount of time refugees had to contest decisions to strip them of their legal status to 10 days from 30 days
+
+## Somalian refugees
+In December 2026, Rubio invoked the Immigration and Nationality Act to claim that "a persistent terrorist threat emanates from Somalia's territory" and gave any Somali refugees until mid-February to ​leave the country voluntarily or face deportation. The policy applies to 4,400 Somali immigrants who had entered ​the US as refugees since 2021 but who had yet to acquire lawful permanent residency, also known as a green card. While federal ‌law requires ⁠refugees to apply for a green card after one year in the US, the USCIS under Trump has severely delayed processing these applications, according to migrant advocates.
+### Lawsuit
+ - **Case**
+ - **Judge:** US District Judge Myong Joun in Boston (Biden appointee)
+ - **Timeline**
+	 - December 23, 2026: Judge temporarily block Trump's Somalian deportation policy. [^9]
 # Diverting Resources
 - [Sex trafficking](https://www.reuters.com/legal/government/trump-promised-sex-trafficking-crackdown-his-justice-department-hasnt-delivered-2026-08-13/): Sex-trafficking prosecutions were down significantly in 2026 as probes are hampered by staffing shortages, funding cuts and Trump's immigration focus. Federal sex-trafficking ‌charges dropped to the slowest pace since 2010 with only 73 charged through June, about 22% lower than the number of people charged during the first half of the past three years. Charges for related crimes also declined with 1,230 people charged for child pornography, 3% less than three year average and 318 charged people with violating the Mann Act, which targets interstate prostitution, 18% less than average. In November 2026, Senator Richard Blumenthal sent a letter to the DOJ saying they had [delayed roughly 75%](https://www.reuters.com/legal/government/trumps-justice-department-has-failed-award-75-anti-trafficking-grants-senator-2026-11-09/) of congressionally approved grants to combat human trafficking in FY2025 and FY2026, resulting in a delay in more than $130 million in funding. The DOJ's Office for Victims of Crime has historically awarded roughly $90 ​million in anti-trafficking grants, typically distributed in three-year cycles that begin October 1 but more than half of ⁠the grants appropriated for FY2025 and all FY2026 grants have yet to be awarded. Organizations say the funding lapse has already inflicted lasting damage, including ​closing legal services, laying off workers and turning children away for lack of funding, and law enforcement agencies have less financial support to investigate and ​prosecute trafficking crimes.
 
@@ -597,3 +605,5 @@ In November 2026, HUD adopted a rule requiring every family member residing in a
 [^7]: https://www.reuters.com/legal/government/us-judge-strikes-down-trump-policy-holding-migrants-guantanamo-bay-2026-12-18/
 
 [^8]: https://www.reuters.com/legal/government/ice-fires-agent-who-fatally-shot-motorist-maine-traffic-stop-2026-12-23/
+
+[^9]: https://www.reuters.com/world/us-judge-temporarily-blocks-trump-effort-deport-somali-refugees-2026-12-23/

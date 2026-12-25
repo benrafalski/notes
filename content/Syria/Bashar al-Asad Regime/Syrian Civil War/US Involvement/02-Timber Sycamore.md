@@ -12,11 +12,32 @@ Other:
 ## Todo Research:
 - "Saudi Arabia and Jordan recently cut the United States out of a new rebel training program, a decision that American officials said came from the belief in Riyadh and Amman that the United States has only a tepid commitment to supporting rebel groups."
 - "The State Department has authorized $15 million in nonlethal aid, like medical supplies and communications equipment, to civilian opposition groups in Syria."
+- https://www.washingtonpost.com/opinions/what-the-demise-of-the-cias-anti-assad-program-means/2017/07/20/f6467240-6d87-11e7-b9e2-2056e768a7e5_story.html
+
+
+# From wiki
+- Covert CIA program aimed at removing Syrian President Bashar al-Assad by supplying money, weapons, and training to opposition fighters during the Syrian Civil War
+- supported primarily by the United Kingdom, Jordan and Saudi Arabia.
+- June 13, 2013 US publicly announced it was sending weapons to the rebels
+- Saudi Arabia provides more money and weaponry, the United States leads training in military equipment. The program was based in Jordan
+- The existence of Timber Sycamore was revealed by The New York Times and Al Jazeera in June 2016, after Jane's Defence Weekly reported, in late 2015, that the US Federal Business Opportunities website was soliciting contracts to ship thousands of tons of weapons from Eastern Europe to Taşucu, Turkey and Aqaba, Jordan
+- According to American officials, the program was highly effective, training and equipping thousands of US-backed fighters to make substantial battlefield gains. American officials stated that the program began to lose effectiveness after Russia intervened militarily
+- In July 2017, anonymous officials stated that President Donald Trump, in consultation with National Security Adviser H. R. McMaster and CIA Director Mike Pompeo, had decided to phase out support for anti-Assad Syrian rebel forces, possibly redirecting resources to fighting ISIL, to offering rebel forces defensive capabilities, or to other operations in the region.
+- In December 2017, Max Abrahms of the Council on Foreign Relations and John Glaser of the Cato Institute observed in the Los Angeles Times that "ISIL imploded right after external support for the 'moderate' rebels dried up," which is consistent with studies demonstrating that "external support for the opposition tends to exacerbate and extend civil wars, which usually peter out not through power-sharing agreements among fighting equals, but when one side—typically, the incumbent—achieves dominance.
+- Operations
+	- Command & Logistics: Coordinated through the Military Operations Command (MOC) in Amman, Jordan, with CIA paramilitary operatives training rebels and Jordanian security services helping route gear.
+	- Equipment: Supplied Kalashnikov rifles, mortars, RPGs, TOW anti-tank guided missiles, night vision goggles, pickup trucks, and other hardware—much of it sourced in the Balkans and Eastern Europe.
+	- Reach: Estimates cited in press reporting pointed to at least 50 vetted rebel groups receiving support after late 2012, though exact totals weren't public.
+- Blowback & Fallout
+	- Diversion & Trafficking: Weapons supplied through the pipeline were sometimes seized by, allied alongside, or resold to factions including al-Qaeda's al-Nusra Front and ISIL, fueling black-market trafficking across Jordan and southern Syria.
+	- Shifting War: Following Russia's aerial intervention in support of Damascus, U.S.-backed rebels lost ground in late 2016.
+	- Wind-Down: Reporting on the program notes it was phased out in July 2017 under President Donald Trump
+
 
 # Overview
 - Covert operation to arm Syrian rebels
 - Lifespan
-	- Started: 2012
+	- Started: 2012, 
 	- Ended: June-December 2017 [1]
 - Reasoning
 	- Strengthen the rebels and force Assad to the negotiating table
