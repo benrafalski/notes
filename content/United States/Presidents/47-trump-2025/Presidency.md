@@ -88,12 +88,16 @@ Served as ​the U.S. attorney for the Southern District of New York during Trum
 - **Summary:** [^10]
 	- Sets farm and nutrition policy through fiscal 2031, reauthorizing the ​SNAP (the largest share of spending), while delaying till October 2029 a requirement that states ​share benefit costs.
 	- Strengthens protections against steep drops in crop prices, raises federal farm loan limits, expands trade promotion funding, and allows ​year-round nationwide sales of E15 (15% ethanol blend).
+### Export Controls Modernization Act
+- Senate: unanimous consent; House: 331-0 roll-call
+- **Date:** December 2026
+- **Summary:** gives Congress more power over advanced chip exports, requires companies to track their chips to prevent smuggling and mandates tighter restrictions on exports of chipmaking equipment to China by US allies. [^11]
 
 ## Senate
 ## House
 
 # Post-presidency and Legacy
-- De-Trumpanization: started ahead of the 2026 midterms, Republican candidates in 41 of 62 competitive congressional races [distanced themselves from Trump](https://www.reuters.com/world/us/most-republicans-tight-midterm-distance-themselves-trump-reuters-review-finds-2026-10-07/) due to his massive unpopularity from the Iran conflict. This included a dozen candidates removing his name, image or endorsements from campaign websites, most after securing their party's nomination.
+- **De-Trumpanization:** started ahead of the 2026 midterms, Republican candidates in 41 of 62 competitive congressional races distanced themselves from Trump due to his massive unpopularity from the Iran conflict. This included a dozen candidates removing his name, image or endorsements from campaign websites, most after securing their party's nomination. [^12]
 
 
 
@@ -101,6 +105,14 @@ Served as ​the U.S. attorney for the Southern District of New York during Trum
 ## First Amendment
 - Suing [[Weaponization of Government#Iowa Pollster|Ann Selzer Pollster]]
 - Banning [[Weaponization of Government#CNN, MS NOW, Politico Ban|CNN, MS NOW, Politico]]
+## MAHA
+### Vaccines
+- EO limiting the child inoculation schedule to [[MAHA#August 2026|11 immunizations]]
+### Disease Outbreaks
+- [[MAHA#Measles|Measles]] 
+	- Record breaking measles cases, refusing to count measles deaths, and losing measles free status
+	- Outbreaks in Pennsylvania, New York, Wisconsin
+- Summer 2026 [[MAHA#Cyclosporiasis|cyclosporiasis]] and [[MAHA#Salmonella|salmonella]] outbreaks
 
 [^1]: https://www.reuters.com/world/us-lawmakers-set-vote-wednesday-aviation-safety-legislation-2026-12-16/
 
@@ -121,3 +133,7 @@ Served as ​the U.S. attorney for the Southern District of New York during Trum
 [^9]: https://www.reuters.com/world/us/us-senate-sends-college-sports-overhaul-trump-2026-12-20/
 
 [^10]: https://www.reuters.com/legal/government/trump-sign-first-farm-bill-since-2018-mar-a-lago-2026-12-23/
+
+[^11]: https://www.reuters.com/world/trump-sign-chip-export-controls-into-law-soon-nbc-news-reports-2026-12-24/
+
+[^12]: https://www.reuters.com/world/us/most-republicans-tight-midterm-distance-themselves-trump-reuters-review-finds-2026-10-07/

@@ -51,6 +51,15 @@ Upon returning to the White House, Trump rescinded a 2021 policy from Biden limi
 - In October 2026 ICE Officer Mario Alberto Morales was [charged with aggravated assaul](https://www.reuters.com/legal/government/grand-jury-issues-indictment-ice-related-crash-texas-officials-say-2026-10-30/)t for hitting Miguel Parra Hernandez with his vehicle. Morales was indicted by a Texas grand jury Prosecuted by the Harris County District Attorney's office.
 ## ICE tracking apps
 - In November 2026 the US government agreed to [end their efforts to force](https://www.reuters.com/legal/litigation/free-speech-nonprofit-says-us-end-efforts-curb-facebook-group-app-reporting-ice-2026-11-14/) Apple and Facebook to restrict ICE tracking on their platforms. This included the Facebook group "ICE Sightings – Chicagoland"​ and the App Store app Eyes Up.
+## ICE detainees location data
+In September 2026, ICE started removing detainees from an online locator system after the detainees were subject to final orders of removal from the US. The ​policy was ⁠not announced or publicly explained, and resulted in the removal of thousands of ​detainees from the online locator system. It significantly ​impaired attorneys’ ⁠ability to provide legal services to current and prospective clients.
+### Lawsuit
+- **Case:** 
+- **Judge:** [[Article III federal judges#Allison Burroughs|Allison Burroughs]]
+- **Timeline:**
+	- December 24 2026: Judge Burroughs temporarily blocks ICE from removing migrants location data from the detention database.
+
+---
 # TPS
 ## Trump Changes
 - **July 21, 2026**: U.S. District Judge Nathaniel Gorton in Boston temporarily blocks Trump admin implement new immigration-related restrictions enacted under his Big Beautiful Bill that would strip TPS holders of their [ability to work in the US](https://www.reuters.com/legal/government/us-judge-blocks-trump-administration-stripping-immigrants-work-permits-2026-07-21/).
