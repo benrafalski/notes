@@ -91,7 +91,9 @@ Served as ​the U.S. attorney for the Southern District of New York during Trum
 ### Export Controls Modernization Act
 - Senate: unanimous consent; House: 331-0 roll-call
 - **Date:** December 2026
-- **Summary:** gives Congress more power over advanced chip exports, requires companies to track their chips to prevent smuggling and mandates tighter restrictions on exports of chipmaking equipment to China by US allies. [^11]
+- **Summary:** 
+	- Gives Congress more power over advanced chip exports, requires companies to track their chips to prevent smuggling and mandates tighter restrictions on exports of chipmaking equipment to China by US allies. [^11]
+	- Trump refused to sign the bill, saying it would harm trade relations with Beijing, but also did not veto it and allowed it to become law. [^13]
 
 ## Senate
 ## House
@@ -137,3 +139,5 @@ Served as ​the U.S. attorney for the Southern District of New York during Trum
 [^11]: https://www.reuters.com/world/trump-sign-chip-export-controls-into-law-soon-nbc-news-reports-2026-12-24/
 
 [^12]: https://www.reuters.com/world/us/most-republicans-tight-midterm-distance-themselves-trump-reuters-review-finds-2026-10-07/
+
+[^13]: https://www.reuters.com/world/us/trump-says-he-will-let-export-control-bill-become-law-without-his-signature-2026-12-27/
