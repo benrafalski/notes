@@ -99,7 +99,7 @@ Served as ​the U.S. attorney for the Southern District of New York during Trum
 ## House
 
 # Post-presidency and Legacy
-- **De-Trumpanization:** started ahead of the 2026 midterms, Republican candidates in 41 of 62 competitive congressional races distanced themselves from Trump due to his massive unpopularity from the Iran conflict. This included a dozen candidates removing his name, image or endorsements from campaign websites, most after securing their party's nomination. [^12]
+- **De-Trumpization:** started ahead of the 2026 midterms, Republican candidates in 41 of 62 competitive congressional races distanced themselves from Trump due to his massive unpopularity from the Iran conflict. This included a dozen candidates removing his name, image or endorsements from campaign websites, most after securing their party's nomination. [^12]
 
 
 

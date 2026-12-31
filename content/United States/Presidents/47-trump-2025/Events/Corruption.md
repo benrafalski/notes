@@ -67,4 +67,13 @@ In October 2026 the DHS Inspector General referred Corey Lewandowski, a former p
 ## Red Cross headquarters
 - In late December 2026, the Trump administration agreed to sell the Washington-based Red Cross headquarters to Trump's library foundation for $25 million (less than a quarter of the property's ​assessed value). [^1]
 
+## Paid access to Truth Social posts
+### Lawsuit
+- Case 
+- Judge: US District Judge Paul Oetken in Manhattan 
+- Timeline
+	- December 29, 2026: Judge Oetken rules against Donald Trump for charging users $100,000 for access to his social media posts, saying it they likely violated the First and Fifth Amendments. However, Oetken said he would need additional ​briefing before he would issue an injunction. [^2]
+
 [^1]: https://www.reuters.com/world/us/trump-administration-agrees-sell-red-cross-hq-to-trumps-library-foundation-2026-12-22/
+
+[^2]: https://www.reuters.com/legal/government/judge-says-paid-access-trumps-social-media-posts-likely-unconstitutional-2026-12-29/
